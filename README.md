@@ -87,6 +87,6 @@ QR mới nằm ở assets/presentation-qr.png, hiện trên trang đầu và tra
 
 Chuyển trang, các bước animation, Compare, Replay và bật/tắt chuyển động của Part 3 được đồng bộ. Phím chuyển slide trong cửa sổ Audience cũng cập nhật Presenter. Nếu đóng cửa sổ Audience, bấm Open audience để mở lại đúng vị trí. Exit Presenter kết thúc chế độ hai cửa sổ. Cơ chế hoạt động khi mở file HTML trực tiếp và khi chạy trên web.
 
-QR do người dùng cung cấp được sao chép nguyên trạng vào assets/presentation-qr.png, hiển thị ở trang đầu và trang cảm ơn. Trang cuối có diagram trang trí Event → Function → Cloud; mã QR không chuyển động.
+QR do người dùng cung cấp được sao chép nguyên trạng vào assets/presentation-qr.png, hiển thị ở trang đầu và trang cảm ơn. Trang cuối có hình ba con bò trên mây theo ảnh mẫu, với chuyển động lơ lửng nhẹ; mã QR không chuyển động.
 
 Điều khiển bằng chuột trên vùng slide: chuột trái tiến một bước, chuột phải lùi về trang trước. Áp dụng cả Presenter và Audience, đồng bộ từng bước animation. Các nút, liên kết, vùng notes và thao tác chọn chữ vẫn giữ chức năng thông thường.
