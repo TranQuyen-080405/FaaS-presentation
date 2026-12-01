@@ -29,7 +29,7 @@ Xác định chủ đề và mạch trình bày: hiểu abstraction, phân tích
 
 ### Speaker Script
 
-Nhóm trình bày về Serverless Computing và Function as a Service. Bài bắt đầu từ các tài liệu về kiến trúc, khảo sát và phân tích chi phí trong project, sau đó mở rộng sang các nghiên cứu mới về stateful serverless, runtime, AI và cách tổ chức workflow.
+Nhóm 03 cows on the cloud trình bày về Serverless Computing và Function as a Service. Bài bắt đầu từ các tài liệu về kiến trúc, khảo sát và phân tích chi phí trong project, sau đó mở rộng sang các nghiên cứu mới về stateful serverless, runtime, AI và cách tổ chức workflow.
 
 Trước hết, chúng ta tìm hiểu developer triển khai gì và platform thực thi function như thế nào. Sau đó, chúng ta phân tích các giới hạn cùng những yếu tố tạo ra chi phí. Phần cuối đi xuống cách quản lý tài nguyên và scheduling để giải thích các hướng tối ưu.
 

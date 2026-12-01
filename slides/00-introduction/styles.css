@@ -20,3 +20,7 @@
 #introduction .presentation-qr figcaption{font-size:14px;line-height:20px;white-space:nowrap;margin-left:-35px;margin-right:-35px}#introduction .presentation-qr a{color:var(--compute);text-decoration:underline;text-underline-offset:3px}
 
 #introduction .cover-qr img{image-rendering:pixelated}#introduction .cover-qr figcaption{font-size:14px;line-height:20px;white-space:nowrap;margin-left:-40px;margin-right:-40px}#introduction .cover-qr a{color:var(--compute);text-decoration:underline;text-underline-offset:3px}
+
+#introduction .cover-title-copy{flex:1;min-width:0}#introduction .cover-group{font:600 32px/40px var(--font);color:var(--ink);margin:0 0 20px}
+
+#introduction .cow-label{display:block;font:500 18px/24px var(--font);color:var(--muted);margin-bottom:4px}
