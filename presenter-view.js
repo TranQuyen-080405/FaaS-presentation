@@ -158,7 +158,7 @@
   function command(action) {
     if (!ready) return;
     if (action === 'next') deck.next();
-    else if (action === 'next-slide' && deck.getIndices().h < slides.length - 1) deck.slide(deck.getIndices().h + 1, 0, -1);
+    else if (action === 'previous-slide' && deck.getIndices().h > 0) deck.slide(deck.getIndices().h - 1, 0, -1);
     else if (action === 'previous') deck.prev();
     else if (action === 'first') deck.slide(0, 0, -1);
     else if (action === 'last') deck.slide(slides.length - 1, 0, 999);
@@ -270,7 +270,7 @@
     get audience() { return audienceWindow; },
     get connected() { return connected; },
     navigate(action) {
-      if (!['next', 'previous', 'next-slide'].includes(action)) return;
+      if (!['next', 'previous', 'previous-slide'].includes(action)) return;
       if (role === 'audience') send(owner, 'command', { action });
       else command(action);
     },

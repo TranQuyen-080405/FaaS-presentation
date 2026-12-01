@@ -308,14 +308,14 @@
     event.preventDefault();
     if (window.presenterSession?.navigate) window.presenterSession.navigate(action);
     else if (action === 'next') deck.next();
-    else if (action === 'next-slide' && deck.getIndices().h < slides.length - 1) deck.slide(deck.getIndices().h + 1, 0, -1);
+    else if (action === 'previous-slide' && deck.getIndices().h > 0) deck.slide(deck.getIndices().h - 1, 0, -1);
     else if (action === 'previous') deck.prev();
   }
   slideCanvas.addEventListener('click', event => {
     if (event.button === 0) mouseNavigation(event, 'next');
   });
   slideCanvas.addEventListener('contextmenu', event => {
-    if (event.button === 2) mouseNavigation(event, 'next-slide');
+    if (event.button === 2) mouseNavigation(event, 'previous-slide');
   });
 
   window.presentationUI = { setNotes: toggleNotes, notify };

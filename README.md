@@ -89,4 +89,4 @@ Chuyển trang, các bước animation, Compare, Replay và bật/tắt chuyển
 
 QR do người dùng cung cấp được sao chép nguyên trạng vào assets/presentation-qr.png, hiển thị ở trang đầu và trang cảm ơn. Trang cuối có diagram trang trí Event → Function → Cloud; mã QR không chuyển động.
 
-Điều khiển bằng chuột trên vùng slide: chuột trái tiến một bước, chuột phải sang thẳng trang kế tiếp và bỏ qua các bước còn lại của trang hiện tại. Áp dụng cả Presenter và Audience, đồng bộ từng bước animation. Các nút, liên kết, vùng notes và thao tác chọn chữ vẫn giữ chức năng thông thường.
+Điều khiển bằng chuột trên vùng slide: chuột trái tiến một bước, chuột phải lùi về trang trước. Áp dụng cả Presenter và Audience, đồng bộ từng bước animation. Các nút, liên kết, vùng notes và thao tác chọn chữ vẫn giữ chức năng thông thường.
