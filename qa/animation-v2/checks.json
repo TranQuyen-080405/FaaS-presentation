@@ -1,0 +1,1985 @@
+{
+  "slides": 32,
+  "states": 212,
+  "failures": [],
+  "errors": [],
+  "requests": [],
+  "controls": {
+    "home": true,
+    "opener": true,
+    "contentEntry": true,
+    "reveal": true,
+    "back": true,
+    "notes": true,
+    "end": true
+  },
+  "reduced": {
+    "dots": 0,
+    "held": 0,
+    "enabled": false
+  },
+  "visibility": {
+    "stopped": true,
+    "resumed": true
+  },
+  "printMotion": 0,
+  "noteCheck": [
+    {
+      "folder": "00-introduction",
+      "match": true
+    },
+    {
+      "folder": "01-part-01-overview",
+      "match": true
+    },
+    {
+      "folder": "01-serverless-abstraction",
+      "match": true
+    },
+    {
+      "folder": "02-platforms-use-cases",
+      "match": true
+    },
+    {
+      "folder": "03-execution-flow",
+      "match": true
+    },
+    {
+      "folder": "04-request-serving-architectures",
+      "match": true
+    },
+    {
+      "folder": "05-isolation-autoscaling",
+      "match": true
+    },
+    {
+      "folder": "06-concurrency-model",
+      "match": true
+    },
+    {
+      "folder": "07-function-lifecycle",
+      "match": true
+    },
+    {
+      "folder": "08-part-02-overview",
+      "match": true
+    },
+    {
+      "folder": "08-service-model-comparison",
+      "match": true
+    },
+    {
+      "folder": "09-architectural-trade-offs",
+      "match": true
+    },
+    {
+      "folder": "10-technical-limitations",
+      "match": true
+    },
+    {
+      "folder": "12-distributed-benchmark",
+      "match": true
+    },
+    {
+      "folder": "13-economic-model",
+      "match": true
+    },
+    {
+      "folder": "16-invocation-fee-rounding",
+      "match": true
+    },
+    {
+      "folder": "17-part-03-overview",
+      "match": true
+    },
+    {
+      "folder": "25-vision-and-research",
+      "match": true
+    },
+    {
+      "folder": "26-stateful-data-locality",
+      "match": true
+    },
+    {
+      "folder": "27-rtsfaas-leasing",
+      "match": true
+    },
+    {
+      "folder": "28-specialized-orchestration",
+      "match": true
+    },
+    {
+      "folder": "29-serverless-ai-lifecycle",
+      "match": true
+    },
+    {
+      "folder": "30-serverlessllm-startup",
+      "match": true
+    },
+    {
+      "folder": "31-torpor-gpu-sharing",
+      "match": true
+    },
+    {
+      "folder": "32-alloystack-isolation",
+      "match": true
+    },
+    {
+      "folder": "33-research-levels",
+      "match": true
+    },
+    {
+      "folder": "34-cidre-scheduling",
+      "match": true
+    },
+    {
+      "folder": "35-dataflower-orchestration",
+      "match": true
+    },
+    {
+      "folder": "36-locality-load-balancing",
+      "match": true
+    },
+    {
+      "folder": "37-selective-function-fusion",
+      "match": true
+    },
+    {
+      "folder": "38-adafuse-adaptation",
+      "match": true
+    },
+    {
+      "folder": "39-intelligent-execution",
+      "match": true
+    }
+  ],
+  "motion": [
+    {
+      "slide": 2,
+      "id": "part-01",
+      "held": 3,
+      "running": 3,
+      "dots": 2,
+      "moved": true,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 3,
+      "id": "topic-01",
+      "held": 10,
+      "running": 10,
+      "dots": 0,
+      "moved": false,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 4,
+      "id": "topic-02",
+      "held": 8,
+      "running": 8,
+      "dots": 0,
+      "moved": false,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 5,
+      "id": "topic-03",
+      "held": 2,
+      "running": 2,
+      "dots": 3,
+      "moved": true,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 6,
+      "id": "topic-04",
+      "held": 8,
+      "running": 8,
+      "dots": 10,
+      "moved": true,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 7,
+      "id": "topic-05",
+      "held": 2,
+      "running": 2,
+      "dots": 0,
+      "moved": false,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 8,
+      "id": "topic-06",
+      "held": 3,
+      "running": 3,
+      "dots": 6,
+      "moved": true,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 9,
+      "id": "topic-07",
+      "held": 2,
+      "running": 2,
+      "dots": 0,
+      "moved": false,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 10,
+      "id": "part-02",
+      "held": 3,
+      "running": 3,
+      "dots": 2,
+      "moved": true,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 11,
+      "id": "topic-08",
+      "held": 11,
+      "running": 11,
+      "dots": 0,
+      "moved": false,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 12,
+      "id": "topic-09",
+      "held": 4,
+      "running": 4,
+      "dots": 6,
+      "moved": true,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 13,
+      "id": "topic-10",
+      "held": 3,
+      "running": 3,
+      "dots": 2,
+      "moved": true,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 14,
+      "id": "topic-12",
+      "held": 2,
+      "running": 2,
+      "dots": 4,
+      "moved": true,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 15,
+      "id": "topic-13",
+      "held": 8,
+      "running": 8,
+      "dots": 0,
+      "moved": false,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 16,
+      "id": "topic-16",
+      "held": 2,
+      "running": 2,
+      "dots": 0,
+      "moved": false,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 17,
+      "id": "part-03",
+      "held": 3,
+      "running": 3,
+      "dots": 2,
+      "moved": true,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 18,
+      "id": "topic-25",
+      "held": 1,
+      "running": 1,
+      "dots": 0,
+      "moved": false,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 19,
+      "id": "topic-26",
+      "held": 2,
+      "running": 2,
+      "dots": 1,
+      "moved": true,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 20,
+      "id": "topic-27",
+      "held": 2,
+      "running": 2,
+      "dots": 0,
+      "moved": false,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 21,
+      "id": "topic-28",
+      "held": 2,
+      "running": 2,
+      "dots": 0,
+      "moved": false,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 22,
+      "id": "topic-29",
+      "held": 1,
+      "running": 1,
+      "dots": 1,
+      "moved": true,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 23,
+      "id": "topic-30",
+      "held": 1,
+      "running": 1,
+      "dots": 0,
+      "moved": false,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 24,
+      "id": "topic-31",
+      "held": 1,
+      "running": 1,
+      "dots": 0,
+      "moved": false,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 25,
+      "id": "topic-32",
+      "held": 1,
+      "running": 1,
+      "dots": 0,
+      "moved": false,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 26,
+      "id": "topic-33",
+      "held": 3,
+      "running": 3,
+      "dots": 0,
+      "moved": false,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 27,
+      "id": "topic-34",
+      "held": 1,
+      "running": 1,
+      "dots": 0,
+      "moved": false,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 28,
+      "id": "topic-35",
+      "held": 2,
+      "running": 2,
+      "dots": 0,
+      "moved": false,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 29,
+      "id": "topic-36",
+      "held": 3,
+      "running": 3,
+      "dots": 0,
+      "moved": false,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 30,
+      "id": "topic-37",
+      "held": 4,
+      "running": 4,
+      "dots": 0,
+      "moved": false,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 31,
+      "id": "topic-38",
+      "held": 2,
+      "running": 2,
+      "dots": 0,
+      "moved": false,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    },
+    {
+      "slide": 32,
+      "id": "topic-39",
+      "held": 4,
+      "running": 4,
+      "dots": 1,
+      "moved": true,
+      "stableGeometry": true,
+      "oldDots": 0,
+      "oldHolds": 0
+    }
+  ],
+  "snapshots": [
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 1,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-01-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 2,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-02-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 3,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-03-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 3,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-03-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 3,
+      "step": 2,
+      "file": "qa\\animation-v2\\1280x720\\slide-03-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 3,
+      "step": 3,
+      "file": "qa\\animation-v2\\1280x720\\slide-03-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 4,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-04-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 4,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-04-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 4,
+      "step": 2,
+      "file": "qa\\animation-v2\\1280x720\\slide-04-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 4,
+      "step": 3,
+      "file": "qa\\animation-v2\\1280x720\\slide-04-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 5,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-05-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 5,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-05-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 5,
+      "step": 2,
+      "file": "qa\\animation-v2\\1280x720\\slide-05-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 5,
+      "step": 3,
+      "file": "qa\\animation-v2\\1280x720\\slide-05-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 6,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-06-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 6,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-06-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 6,
+      "step": 2,
+      "file": "qa\\animation-v2\\1280x720\\slide-06-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 6,
+      "step": 3,
+      "file": "qa\\animation-v2\\1280x720\\slide-06-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 7,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-07-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 7,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-07-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 7,
+      "step": 2,
+      "file": "qa\\animation-v2\\1280x720\\slide-07-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 8,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-08-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 8,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-08-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 8,
+      "step": 2,
+      "file": "qa\\animation-v2\\1280x720\\slide-08-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 8,
+      "step": 3,
+      "file": "qa\\animation-v2\\1280x720\\slide-08-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 9,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-09-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 9,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-09-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 9,
+      "step": 2,
+      "file": "qa\\animation-v2\\1280x720\\slide-09-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 9,
+      "step": 3,
+      "file": "qa\\animation-v2\\1280x720\\slide-09-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 10,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-10-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 11,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-11-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 11,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-11-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 11,
+      "step": 2,
+      "file": "qa\\animation-v2\\1280x720\\slide-11-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 11,
+      "step": 3,
+      "file": "qa\\animation-v2\\1280x720\\slide-11-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 12,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-12-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 12,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-12-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 12,
+      "step": 2,
+      "file": "qa\\animation-v2\\1280x720\\slide-12-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 12,
+      "step": 3,
+      "file": "qa\\animation-v2\\1280x720\\slide-12-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 13,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-13-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 13,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-13-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 13,
+      "step": 2,
+      "file": "qa\\animation-v2\\1280x720\\slide-13-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 13,
+      "step": 3,
+      "file": "qa\\animation-v2\\1280x720\\slide-13-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 14,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-14-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 14,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-14-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 14,
+      "step": 2,
+      "file": "qa\\animation-v2\\1280x720\\slide-14-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 14,
+      "step": 3,
+      "file": "qa\\animation-v2\\1280x720\\slide-14-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 15,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-15-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 15,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-15-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 15,
+      "step": 2,
+      "file": "qa\\animation-v2\\1280x720\\slide-15-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 15,
+      "step": 3,
+      "file": "qa\\animation-v2\\1280x720\\slide-15-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 16,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-16-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 16,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-16-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 17,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-17-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 18,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-18-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 18,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-18-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 18,
+      "step": 2,
+      "file": "qa\\animation-v2\\1280x720\\slide-18-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 18,
+      "step": 3,
+      "file": "qa\\animation-v2\\1280x720\\slide-18-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 19,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-19-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 19,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-19-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 19,
+      "step": 2,
+      "file": "qa\\animation-v2\\1280x720\\slide-19-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 20,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-20-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 20,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-20-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 20,
+      "step": 2,
+      "file": "qa\\animation-v2\\1280x720\\slide-20-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 20,
+      "step": 3,
+      "file": "qa\\animation-v2\\1280x720\\slide-20-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 21,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-21-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 21,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-21-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 21,
+      "step": 2,
+      "file": "qa\\animation-v2\\1280x720\\slide-21-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 21,
+      "step": 3,
+      "file": "qa\\animation-v2\\1280x720\\slide-21-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 22,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-22-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 22,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-22-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 22,
+      "step": 2,
+      "file": "qa\\animation-v2\\1280x720\\slide-22-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 22,
+      "step": 3,
+      "file": "qa\\animation-v2\\1280x720\\slide-22-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 23,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-23-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 23,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-23-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 23,
+      "step": 2,
+      "file": "qa\\animation-v2\\1280x720\\slide-23-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 23,
+      "step": 3,
+      "file": "qa\\animation-v2\\1280x720\\slide-23-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 24,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-24-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 24,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-24-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 24,
+      "step": 2,
+      "file": "qa\\animation-v2\\1280x720\\slide-24-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 24,
+      "step": 3,
+      "file": "qa\\animation-v2\\1280x720\\slide-24-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 25,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-25-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 25,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-25-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 25,
+      "step": 2,
+      "file": "qa\\animation-v2\\1280x720\\slide-25-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 25,
+      "step": 3,
+      "file": "qa\\animation-v2\\1280x720\\slide-25-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 26,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-26-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 27,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-27-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 27,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-27-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 27,
+      "step": 2,
+      "file": "qa\\animation-v2\\1280x720\\slide-27-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 27,
+      "step": 3,
+      "file": "qa\\animation-v2\\1280x720\\slide-27-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 28,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-28-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 28,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-28-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 28,
+      "step": 2,
+      "file": "qa\\animation-v2\\1280x720\\slide-28-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 29,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-29-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 29,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-29-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 29,
+      "step": 2,
+      "file": "qa\\animation-v2\\1280x720\\slide-29-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 29,
+      "step": 3,
+      "file": "qa\\animation-v2\\1280x720\\slide-29-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 30,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-30-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 30,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-30-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 30,
+      "step": 2,
+      "file": "qa\\animation-v2\\1280x720\\slide-30-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 30,
+      "step": 3,
+      "file": "qa\\animation-v2\\1280x720\\slide-30-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 31,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-31-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 31,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-31-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 31,
+      "step": 2,
+      "file": "qa\\animation-v2\\1280x720\\slide-31-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 31,
+      "step": 3,
+      "file": "qa\\animation-v2\\1280x720\\slide-31-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 32,
+      "step": 0,
+      "file": "qa\\animation-v2\\1280x720\\slide-32-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 32,
+      "step": 1,
+      "file": "qa\\animation-v2\\1280x720\\slide-32-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 1,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-01-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 2,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-02-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 3,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-03-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 3,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-03-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 3,
+      "step": 2,
+      "file": "qa\\animation-v2\\1920x1080\\slide-03-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 3,
+      "step": 3,
+      "file": "qa\\animation-v2\\1920x1080\\slide-03-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 4,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-04-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 4,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-04-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 4,
+      "step": 2,
+      "file": "qa\\animation-v2\\1920x1080\\slide-04-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 4,
+      "step": 3,
+      "file": "qa\\animation-v2\\1920x1080\\slide-04-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 5,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-05-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 5,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-05-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 5,
+      "step": 2,
+      "file": "qa\\animation-v2\\1920x1080\\slide-05-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 5,
+      "step": 3,
+      "file": "qa\\animation-v2\\1920x1080\\slide-05-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 6,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-06-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 6,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-06-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 6,
+      "step": 2,
+      "file": "qa\\animation-v2\\1920x1080\\slide-06-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 6,
+      "step": 3,
+      "file": "qa\\animation-v2\\1920x1080\\slide-06-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 7,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-07-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 7,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-07-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 7,
+      "step": 2,
+      "file": "qa\\animation-v2\\1920x1080\\slide-07-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 8,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-08-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 8,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-08-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 8,
+      "step": 2,
+      "file": "qa\\animation-v2\\1920x1080\\slide-08-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 8,
+      "step": 3,
+      "file": "qa\\animation-v2\\1920x1080\\slide-08-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 9,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-09-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 9,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-09-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 9,
+      "step": 2,
+      "file": "qa\\animation-v2\\1920x1080\\slide-09-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 9,
+      "step": 3,
+      "file": "qa\\animation-v2\\1920x1080\\slide-09-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 10,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-10-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 11,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-11-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 11,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-11-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 11,
+      "step": 2,
+      "file": "qa\\animation-v2\\1920x1080\\slide-11-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 11,
+      "step": 3,
+      "file": "qa\\animation-v2\\1920x1080\\slide-11-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 12,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-12-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 12,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-12-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 12,
+      "step": 2,
+      "file": "qa\\animation-v2\\1920x1080\\slide-12-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 12,
+      "step": 3,
+      "file": "qa\\animation-v2\\1920x1080\\slide-12-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 13,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-13-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 13,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-13-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 13,
+      "step": 2,
+      "file": "qa\\animation-v2\\1920x1080\\slide-13-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 13,
+      "step": 3,
+      "file": "qa\\animation-v2\\1920x1080\\slide-13-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 14,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-14-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 14,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-14-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 14,
+      "step": 2,
+      "file": "qa\\animation-v2\\1920x1080\\slide-14-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 14,
+      "step": 3,
+      "file": "qa\\animation-v2\\1920x1080\\slide-14-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 15,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-15-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 15,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-15-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 15,
+      "step": 2,
+      "file": "qa\\animation-v2\\1920x1080\\slide-15-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 15,
+      "step": 3,
+      "file": "qa\\animation-v2\\1920x1080\\slide-15-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 16,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-16-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 16,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-16-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 17,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-17-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 18,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-18-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 18,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-18-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 18,
+      "step": 2,
+      "file": "qa\\animation-v2\\1920x1080\\slide-18-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 18,
+      "step": 3,
+      "file": "qa\\animation-v2\\1920x1080\\slide-18-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 19,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-19-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 19,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-19-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 19,
+      "step": 2,
+      "file": "qa\\animation-v2\\1920x1080\\slide-19-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 20,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-20-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 20,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-20-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 20,
+      "step": 2,
+      "file": "qa\\animation-v2\\1920x1080\\slide-20-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 20,
+      "step": 3,
+      "file": "qa\\animation-v2\\1920x1080\\slide-20-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 21,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-21-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 21,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-21-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 21,
+      "step": 2,
+      "file": "qa\\animation-v2\\1920x1080\\slide-21-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 21,
+      "step": 3,
+      "file": "qa\\animation-v2\\1920x1080\\slide-21-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 22,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-22-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 22,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-22-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 22,
+      "step": 2,
+      "file": "qa\\animation-v2\\1920x1080\\slide-22-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 22,
+      "step": 3,
+      "file": "qa\\animation-v2\\1920x1080\\slide-22-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 23,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-23-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 23,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-23-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 23,
+      "step": 2,
+      "file": "qa\\animation-v2\\1920x1080\\slide-23-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 23,
+      "step": 3,
+      "file": "qa\\animation-v2\\1920x1080\\slide-23-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 24,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-24-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 24,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-24-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 24,
+      "step": 2,
+      "file": "qa\\animation-v2\\1920x1080\\slide-24-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 24,
+      "step": 3,
+      "file": "qa\\animation-v2\\1920x1080\\slide-24-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 25,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-25-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 25,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-25-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 25,
+      "step": 2,
+      "file": "qa\\animation-v2\\1920x1080\\slide-25-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 25,
+      "step": 3,
+      "file": "qa\\animation-v2\\1920x1080\\slide-25-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 26,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-26-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 27,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-27-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 27,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-27-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 27,
+      "step": 2,
+      "file": "qa\\animation-v2\\1920x1080\\slide-27-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 27,
+      "step": 3,
+      "file": "qa\\animation-v2\\1920x1080\\slide-27-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 28,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-28-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 28,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-28-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 28,
+      "step": 2,
+      "file": "qa\\animation-v2\\1920x1080\\slide-28-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 29,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-29-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 29,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-29-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 29,
+      "step": 2,
+      "file": "qa\\animation-v2\\1920x1080\\slide-29-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 29,
+      "step": 3,
+      "file": "qa\\animation-v2\\1920x1080\\slide-29-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 30,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-30-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 30,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-30-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 30,
+      "step": 2,
+      "file": "qa\\animation-v2\\1920x1080\\slide-30-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 30,
+      "step": 3,
+      "file": "qa\\animation-v2\\1920x1080\\slide-30-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 31,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-31-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 31,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-31-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 31,
+      "step": 2,
+      "file": "qa\\animation-v2\\1920x1080\\slide-31-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 31,
+      "step": 3,
+      "file": "qa\\animation-v2\\1920x1080\\slide-31-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 32,
+      "step": 0,
+      "file": "qa\\animation-v2\\1920x1080\\slide-32-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 32,
+      "step": 1,
+      "file": "qa\\animation-v2\\1920x1080\\slide-32-step-01.png"
+    }
+  ]
+}

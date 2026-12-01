@@ -1,0 +1,114 @@
+{
+  "initial": {
+    "pools": 1,
+    "width": 560,
+    "height": 160,
+    "center": 640,
+    "slideCenter": 640,
+    "extra": [
+      0,
+      0
+    ],
+    "status": [
+      "Nhu cầu thấp"
+    ],
+    "fragments": 2,
+    "tilesInside": true
+  },
+  "growing": {
+    "pools": 1,
+    "width": 624.59375,
+    "height": 205.21875,
+    "center": 640,
+    "slideCenter": 640,
+    "extra": [
+      0.387246,
+      0.387246
+    ],
+    "status": [
+      "Tạo thêm"
+    ],
+    "fragments": 2,
+    "tilesInside": false
+  },
+  "expanded": {
+    "pools": 1,
+    "width": 760,
+    "height": 300,
+    "center": 640,
+    "slideCenter": 640,
+    "extra": [
+      1,
+      1
+    ],
+    "status": [
+      "Tạo thêm"
+    ],
+    "fragments": 2,
+    "tilesInside": true
+  },
+  "shrinking": {
+    "pools": 1,
+    "width": 695.40625,
+    "height": 288.359375,
+    "center": 640,
+    "slideCenter": 640,
+    "extra": [
+      0.767709,
+      0.767709
+    ],
+    "status": [
+      "Thu hồi"
+    ],
+    "fragments": 2,
+    "tilesInside": true
+  },
+  "reclaimed": {
+    "pools": 1,
+    "width": 560,
+    "height": 264,
+    "center": 640,
+    "slideCenter": 640,
+    "extra": [
+      0.4,
+      0.4
+    ],
+    "status": [
+      "Thu hồi"
+    ],
+    "fragments": 2,
+    "tilesInside": true
+  },
+  "restored": {
+    "pools": 1,
+    "width": 760,
+    "height": 300,
+    "center": 640,
+    "slideCenter": 640,
+    "extra": [
+      1,
+      1
+    ],
+    "status": [
+      "Tạo thêm"
+    ],
+    "fragments": 2,
+    "tilesInside": true
+  },
+  "reduced": {
+    "pools": 1,
+    "width": 560,
+    "height": 264,
+    "center": 640,
+    "slideCenter": 640,
+    "extra": [
+      0.4,
+      0.4
+    ],
+    "status": [
+      "Thu hồi"
+    ],
+    "fragments": 2,
+    "tilesInside": true
+  }
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "cue": "Đọc năm thanh cùng thang ms: S3 108/106, DynamoDB 11/11, ZeroMQ 0,29; thanh dài hơn là lâu hơn.",
+    "paragraphs": [
+      1
+    ],
+    "focus": ".latency-comparison",
+    "idle": [
+      {
+        "selector": ".evidence-outline",
+        "kind": "frame",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Ô bên trái: hai máy trao đổi qua S3; phân biệt vai Write và Read.",
+    "paragraphs": [
+      2
+    ],
+    "focus": ".with-storage",
+    "idle": [
+      {
+        "selector": ".storage-outline",
+        "kind": "frame",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "storage-write"
+      ],
+      [
+        "storage-read"
+      ]
+    ]
+  },
+  {
+    "cue": "Ô bên phải: hai EC2 truyền trực tiếp qua ZeroMQ.",
+    "paragraphs": [
+      3
+    ],
+    "focus": ".without-storage",
+    "idle": [
+      {
+        "selector": ".direct-outline",
+        "kind": "frame",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "direct-outbound"
+      ],
+      [
+        "direct-return"
+      ]
+    ]
+  },
+  {
+    "cue": "So hai cách giao tiếp trên EC2; Table 1 báo khoảng 365 lần độ trễ.",
+    "paragraphs": [
+      4
+    ],
+    "focus": ".with-storage,.without-storage",
+    "idle": [
+      {
+        "selector": ".storage-outline,.direct-outline",
+        "kind": "frame",
+        "duration": 6500,
+        "stagger": 180,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "storage-write",
+        "direct-outbound"
+      ],
+      [
+        "storage-read",
+        "direct-return"
+      ]
+    ]
+  }
+]

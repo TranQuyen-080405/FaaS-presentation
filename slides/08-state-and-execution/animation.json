@@ -1,0 +1,76 @@
+[
+  {
+    "cue": "Giới thiệu graph ứng dụng và runtime; đây là tổng hợp hướng nghiên cứu.",
+    "paragraphs": [
+      1
+    ],
+    "focus": "[data-part=\"runtime\"]"
+  },
+  {
+    "cue": "Đến “Về lưu trữ”: hiện working state, durable storage và đường persist.",
+    "paragraphs": [
+      2
+    ],
+    "focus": "[data-part=\"working\"],[data-part=\"durable\"]",
+    "flows": [
+      [
+        "persist"
+      ]
+    ]
+  },
+  {
+    "cue": "Đến “Về vị trí thực thi”: hiện ranh giới placement, đường cấp phát và truy cập state gần compute.",
+    "paragraphs": [
+      3
+    ],
+    "focus": "[data-part=\"agent-a\"],[data-part=\"working\"]",
+    "flows": [
+      [
+        "allocate-a"
+      ],
+      [
+        "local-read"
+      ],
+      [
+        "local-write"
+      ]
+    ],
+    "emphasis": ".boundary"
+  },
+  {
+    "cue": "Đến “Paper cũng đề xuất”: hiện agent B, thông điệp và định danh logic.",
+    "paragraphs": [
+      4
+    ],
+    "focus": "[data-part=\"agent-a\"],[data-part=\"agent-b\"]",
+    "flows": [
+      [
+        "agent-message"
+      ]
+    ]
+  },
+  {
+    "cue": "Đến “Review 2026 tiếp tục”: hiện resource, concurrency, accounting và isolation.",
+    "paragraphs": [
+      5
+    ],
+    "focus": "[data-part=\"runtime\"]",
+    "flows": [
+      [
+        "allocate-b"
+      ]
+    ]
+  },
+  {
+    "cue": "Đến “Các số đo”: hiện telemetry quay về runtime để đánh giá hiệu năng và chi phí.",
+    "paragraphs": [
+      6
+    ],
+    "focus": "[data-part=\"runtime\"],[data-part=\"agent-b\"]",
+    "flows": [
+      [
+        "telemetry"
+      ]
+    ]
+  }
+]

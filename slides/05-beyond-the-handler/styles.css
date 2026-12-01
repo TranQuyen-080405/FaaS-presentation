@@ -1,0 +1,45 @@
+/* Slide 05: local layout and visual overrides. */
+#beyond-the-handler .node-label {
+  font-size: 20px;
+}
+
+#beyond-the-handler .serving-models .small-label {
+  font-size: 16px;
+}
+
+#beyond-the-handler .model-name {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+#beyond-the-handler .sandbox {
+  fill: none;
+  stroke: var(--line-strong);
+  stroke-width: 2;
+  stroke-dasharray: 7 6;
+}
+
+#beyond-the-handler .bracket {
+  fill: none;
+  stroke-width: 2;
+}
+
+#beyond-the-handler .overhead-stroke {
+  stroke: var(--overhead);
+}
+
+#beyond-the-handler .compute-phase {
+  fill: var(--compute-fill);
+  stroke: var(--compute);
+  stroke-width: 2;
+}
+
+#beyond-the-handler .wait-phase {
+  fill: var(--overhead-fill);
+  stroke: var(--overhead);
+  stroke-width: 2;
+}
+
+#beyond-the-handler .idle-phase {
+  fill: var(--infra-fill);
+}

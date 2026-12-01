@@ -1,0 +1,4 @@
+/* 17-cold-start-billing: shared layout in slides/content-theme.css. */
+
+#topic-17 .topic-points{grid-template-columns:1fr;gap:4px;align-content:start}
+#topic-17 .topic-points li{min-height:0;line-height:28px}

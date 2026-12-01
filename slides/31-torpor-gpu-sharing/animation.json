@@ -1,0 +1,47 @@
+[
+  {
+    "cue": "Torpor",
+    "paragraphs": [
+      1
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "Torpor: model A",
+    "paragraphs": [
+      2
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "Torpor: model B",
+    "paragraphs": [
+      3
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "GPU provisioning cost",
+    "paragraphs": [
+      4
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "Beyond simple events",
+    "paragraphs": [
+      5
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  }
+]

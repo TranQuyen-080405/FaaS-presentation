@@ -1,0 +1,58 @@
+[
+  {
+    "cue": "Giải thích tiến trình tồn tại lâu dài: bộ nhớ cục bộ và checkpoint khi cần độ bền.",
+    "paragraphs": [
+      1
+    ],
+    "focus": ".node"
+  },
+  {
+    "cue": "Đến “Ở mô hình FaaS”: hiện hai invocation độc lập và nơi lưu trạng thái bên ngoài.",
+    "paragraphs": [
+      2
+    ],
+    "focus": "[data-part]"
+  },
+  {
+    "cue": "Đến “hàm A cập nhật”: hiện đường ghi trạng thái.",
+    "paragraphs": [
+      3
+    ],
+    "focus": "[data-part=\"invocation-a\"],[data-part=\"state\"]",
+    "flows": [
+      [
+        "state-write"
+      ]
+    ]
+  },
+  {
+    "cue": "Đến “Hàm B đọc”: hiện đường đọc; tiếp tục giải thích data shipping và chi phí mạng.",
+    "paragraphs": [
+      3,
+      4
+    ],
+    "focus": "[data-part=\"invocation-b\"],[data-part=\"state\"]",
+    "flows": [
+      [
+        "state-write"
+      ],
+      [
+        "state-read"
+      ]
+    ]
+  },
+  {
+    "cue": "Đến “Các hàm vẫn có thể tận dụng”: hiện cache tùy chọn và giới hạn của việc dùng lại.",
+    "paragraphs": [
+      5
+    ],
+    "focus": "[data-part=\"invocation-a\"],[data-part=\"invocation-b\"]"
+  },
+  {
+    "cue": "Đến “Stateful serverless”: hiện managed state / workflows.",
+    "paragraphs": [
+      6
+    ],
+    "focus": "[data-part=\"state\"]"
+  }
+]

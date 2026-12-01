@@ -1,0 +1,4 @@
+/* Slide 08: local layout and visual overrides. */
+#state-and-execution .boundary {
+  stroke-dasharray: 7 6;
+}

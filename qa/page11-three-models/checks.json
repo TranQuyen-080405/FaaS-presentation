@@ -1,0 +1,142 @@
+{
+  "results": [
+    {
+      "width": 1280,
+      "k": 0,
+      "bad": [],
+      "models": 1,
+      "units": 3,
+      "allModels": [
+        "IaaS",
+        "PaaS",
+        "FaaS"
+      ],
+      "developer": 6,
+      "provider": 5
+    },
+    {
+      "width": 1280,
+      "k": 1,
+      "bad": [],
+      "models": 2,
+      "units": 6,
+      "allModels": [
+        "IaaS",
+        "PaaS",
+        "FaaS"
+      ],
+      "developer": 6,
+      "provider": 5
+    },
+    {
+      "width": 1280,
+      "k": 2,
+      "bad": [],
+      "models": 3,
+      "units": 11,
+      "allModels": [
+        "IaaS",
+        "PaaS",
+        "FaaS"
+      ],
+      "developer": 6,
+      "provider": 5
+    },
+    {
+      "width": 1280,
+      "k": 3,
+      "bad": [],
+      "models": 3,
+      "units": 11,
+      "allModels": [
+        "IaaS",
+        "PaaS",
+        "FaaS"
+      ],
+      "developer": 6,
+      "provider": 5
+    },
+    {
+      "width": 1920,
+      "k": 0,
+      "bad": [],
+      "models": 1,
+      "units": 3,
+      "allModels": [
+        "IaaS",
+        "PaaS",
+        "FaaS"
+      ],
+      "developer": 6,
+      "provider": 5
+    },
+    {
+      "width": 1920,
+      "k": 1,
+      "bad": [],
+      "models": 2,
+      "units": 6,
+      "allModels": [
+        "IaaS",
+        "PaaS",
+        "FaaS"
+      ],
+      "developer": 6,
+      "provider": 5
+    },
+    {
+      "width": 1920,
+      "k": 2,
+      "bad": [],
+      "models": 3,
+      "units": 11,
+      "allModels": [
+        "IaaS",
+        "PaaS",
+        "FaaS"
+      ],
+      "developer": 6,
+      "provider": 5
+    },
+    {
+      "width": 1920,
+      "k": 3,
+      "bad": [],
+      "models": 3,
+      "units": 11,
+      "allModels": [
+        "IaaS",
+        "PaaS",
+        "FaaS"
+      ],
+      "developer": 6,
+      "provider": 5
+    }
+  ],
+  "motion": [
+    {
+      "k": 0,
+      "held": 3,
+      "packets": 1,
+      "running": 3
+    },
+    {
+      "k": 1,
+      "held": 3,
+      "packets": 1,
+      "running": 3
+    },
+    {
+      "k": 2,
+      "held": 5,
+      "packets": 3,
+      "running": 5
+    },
+    {
+      "k": 3,
+      "held": 11,
+      "packets": 0,
+      "running": 11
+    }
+  ]
+}

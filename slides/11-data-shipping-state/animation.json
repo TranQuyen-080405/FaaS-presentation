@@ -1,0 +1,85 @@
+[
+  {
+    "cue": "Xác định vị trí code và external storage.",
+    "paragraphs": [
+      1
+    ],
+    "focus": ".diagram-unit[data-step=\"0\"]",
+    "emphasis": ".point-0",
+    "idle": [
+      {
+        "selector": ".diagram-unit[data-step=\"0\"]>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Theo đường dữ liệu đến code và hệ quả I/O.",
+    "paragraphs": [
+      2
+    ],
+    "focus": ".diagram-unit[data-step=\"0\"]",
+    "emphasis": ".point-0",
+    "idle": [
+      {
+        "selector": ".diagram-unit[data-step=\"0\"]>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "f-11-0"
+      ]
+    ]
+  },
+  {
+    "cue": "Giới thiệu đề xuất fluid code/data placement.",
+    "paragraphs": [
+      3
+    ],
+    "focus": ".diagram-unit[data-step=\"2\"]",
+    "emphasis": ".point-0",
+    "idle": [
+      {
+        "selector": ".diagram-unit[data-step=\"2\"]>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "f-11-0"
+      ]
+    ]
+  },
+  {
+    "cue": "Phân biệt logical separation với physical colocation.",
+    "paragraphs": [
+      4
+    ],
+    "focus": ".diagram-unit[data-step=\"2\"]",
+    "emphasis": ".point-1",
+    "idle": [
+      {
+        "selector": ".diagram-unit[data-step=\"2\"]>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 750,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "f-11-1"
+      ]
+    ]
+  }
+]

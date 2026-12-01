@@ -1,0 +1,254 @@
+{
+  "states": [
+    {
+      "width": 1280,
+      "k": 0,
+      "bad": [],
+      "hasDynamo": false,
+      "storageVisible": false,
+      "directVisible": false,
+      "directions": {
+        "storage-write": {
+          "from": 340,
+          "to": 800
+        },
+        "storage-read": {
+          "from": 800,
+          "to": 340
+        },
+        "direct-outbound": {
+          "from": 340,
+          "to": 800
+        },
+        "direct-return": {
+          "from": 800,
+          "to": 340
+        }
+      },
+      "storageMs": 106,
+      "directMs": 0.29
+    },
+    {
+      "width": 1280,
+      "k": 1,
+      "bad": [],
+      "hasDynamo": false,
+      "storageVisible": true,
+      "directVisible": false,
+      "directions": {
+        "storage-write": {
+          "from": 340,
+          "to": 800
+        },
+        "storage-read": {
+          "from": 800,
+          "to": 340
+        },
+        "direct-outbound": {
+          "from": 340,
+          "to": 800
+        },
+        "direct-return": {
+          "from": 800,
+          "to": 340
+        }
+      },
+      "storageMs": 106,
+      "directMs": 0.29
+    },
+    {
+      "width": 1280,
+      "k": 2,
+      "bad": [],
+      "hasDynamo": false,
+      "storageVisible": true,
+      "directVisible": true,
+      "directions": {
+        "storage-write": {
+          "from": 340,
+          "to": 800
+        },
+        "storage-read": {
+          "from": 800,
+          "to": 340
+        },
+        "direct-outbound": {
+          "from": 340,
+          "to": 800
+        },
+        "direct-return": {
+          "from": 800,
+          "to": 340
+        }
+      },
+      "storageMs": 106,
+      "directMs": 0.29
+    },
+    {
+      "width": 1280,
+      "k": 3,
+      "bad": [],
+      "hasDynamo": false,
+      "storageVisible": true,
+      "directVisible": true,
+      "directions": {
+        "storage-write": {
+          "from": 340,
+          "to": 800
+        },
+        "storage-read": {
+          "from": 800,
+          "to": 340
+        },
+        "direct-outbound": {
+          "from": 340,
+          "to": 800
+        },
+        "direct-return": {
+          "from": 800,
+          "to": 340
+        }
+      },
+      "storageMs": 106,
+      "directMs": 0.29
+    },
+    {
+      "width": 1920,
+      "k": 0,
+      "bad": [],
+      "hasDynamo": false,
+      "storageVisible": false,
+      "directVisible": false,
+      "directions": {
+        "storage-write": {
+          "from": 340,
+          "to": 800
+        },
+        "storage-read": {
+          "from": 800,
+          "to": 340
+        },
+        "direct-outbound": {
+          "from": 340,
+          "to": 800
+        },
+        "direct-return": {
+          "from": 800,
+          "to": 340
+        }
+      },
+      "storageMs": 106,
+      "directMs": 0.29
+    },
+    {
+      "width": 1920,
+      "k": 1,
+      "bad": [],
+      "hasDynamo": false,
+      "storageVisible": true,
+      "directVisible": false,
+      "directions": {
+        "storage-write": {
+          "from": 340,
+          "to": 800
+        },
+        "storage-read": {
+          "from": 800,
+          "to": 340
+        },
+        "direct-outbound": {
+          "from": 340,
+          "to": 800
+        },
+        "direct-return": {
+          "from": 800,
+          "to": 340
+        }
+      },
+      "storageMs": 106,
+      "directMs": 0.29
+    },
+    {
+      "width": 1920,
+      "k": 2,
+      "bad": [],
+      "hasDynamo": false,
+      "storageVisible": true,
+      "directVisible": true,
+      "directions": {
+        "storage-write": {
+          "from": 340,
+          "to": 800
+        },
+        "storage-read": {
+          "from": 800,
+          "to": 340
+        },
+        "direct-outbound": {
+          "from": 340,
+          "to": 800
+        },
+        "direct-return": {
+          "from": 800,
+          "to": 340
+        }
+      },
+      "storageMs": 106,
+      "directMs": 0.29
+    },
+    {
+      "width": 1920,
+      "k": 3,
+      "bad": [],
+      "hasDynamo": false,
+      "storageVisible": true,
+      "directVisible": true,
+      "directions": {
+        "storage-write": {
+          "from": 340,
+          "to": 800
+        },
+        "storage-read": {
+          "from": 800,
+          "to": 340
+        },
+        "direct-outbound": {
+          "from": 340,
+          "to": 800
+        },
+        "direct-return": {
+          "from": 800,
+          "to": 340
+        }
+      },
+      "storageMs": 106,
+      "directMs": 0.29
+    }
+  ],
+  "motion": [
+    {
+      "k": 0,
+      "held": 1,
+      "packets": 0,
+      "moved": false
+    },
+    {
+      "k": 1,
+      "held": 1,
+      "packets": 2,
+      "moved": true
+    },
+    {
+      "k": 2,
+      "held": 1,
+      "packets": 2,
+      "moved": true
+    },
+    {
+      "k": 3,
+      "held": 2,
+      "packets": 4,
+      "moved": true
+    }
+  ]
+}

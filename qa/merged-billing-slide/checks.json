@@ -1,0 +1,103 @@
+{
+  "states": [
+    {
+      "width": 1280,
+      "k": 0,
+      "bad": [],
+      "roundingWidth": 1152,
+      "coldVisible": false,
+      "fragments": 1,
+      "notes": 8,
+      "bars": [
+        {
+          "actual": 0.3699882075471698,
+          "extra": null
+        },
+        {
+          "actual": 0.3699882075471698,
+          "extra": 0.6299933667452831
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "k": 1,
+      "bad": [],
+      "roundingWidth": 552,
+      "coldVisible": true,
+      "fragments": 1,
+      "notes": 8,
+      "bars": [
+        {
+          "actual": 0.3699980945121951,
+          "extra": null
+        },
+        {
+          "actual": 0.3699980945121951,
+          "extra": 0.629954268292683
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "k": 0,
+      "bad": [],
+      "roundingWidth": 1152,
+      "coldVisible": false,
+      "fragments": 1,
+      "notes": 8,
+      "bars": [
+        {
+          "actual": 0.3699882075471698,
+          "extra": null
+        },
+        {
+          "actual": 0.3699882075471698,
+          "extra": 0.6299933667452831
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "k": 1,
+      "bad": [],
+      "roundingWidth": 552,
+      "coldVisible": true,
+      "fragments": 1,
+      "notes": 8,
+      "bars": [
+        {
+          "actual": 0.3699980945121951,
+          "extra": null
+        },
+        {
+          "actual": 0.3699980945121951,
+          "extra": 0.629954268292683
+        }
+      ]
+    }
+  ],
+  "mid": 685.703,
+  "motion": {
+    "held": 2,
+    "running": 2
+  },
+  "print": {
+    "bad": [],
+    "roundingWidth": 552,
+    "coldVisible": true,
+    "fragments": 1,
+    "notes": 8,
+    "bars": [
+      {
+        "actual": 0.3699980945121951,
+        "extra": null
+      },
+      {
+        "actual": 0.3699980945121951,
+        "extra": 0.629954268292683
+      }
+    ]
+  },
+  "pdfPages": 22
+}

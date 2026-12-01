@@ -1,0 +1,88 @@
+[
+  {
+    "cue": "Theo nhánh HTTP request qua API Gateway đến controller.",
+    "paragraphs": [
+      1
+    ],
+    "focus": ".diagram-unit[data-step=\"0\"]",
+    "idle": [
+      {
+        "selector": ".diagram-unit[data-step=\"0\"]>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "ingress"
+      ],
+      [
+        "gateway-controller"
+      ]
+    ]
+  },
+  {
+    "cue": "Phân biệt environment warm và environment phải initialization.",
+    "paragraphs": [
+      2
+    ],
+    "focus": ".diagram-unit[data-step=\"1\"]",
+    "idle": [
+      {
+        "selector": ".diagram-unit[data-step=\"1\"]>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "dispatch-1",
+        "dispatch-2",
+        "dispatch-3"
+      ]
+    ]
+  },
+  {
+    "cue": "Đọc khung Cloud Vendor Services bao quanh ba function.",
+    "paragraphs": [
+      3
+    ],
+    "focus": ".vendor-frame,.diagram-unit[data-step=\"1\"]",
+    "idle": [
+      {
+        "selector": ".vendor-boundary",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Theo chiều ghi, đọc database và đường đọc về client.",
+    "paragraphs": [
+      4
+    ],
+    "focus": ".vendor-frame,.database-node,.client-node",
+    "idle": [
+      {
+        "selector": ".database-node>.diagram-shape,.client-node>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 180,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "db-write",
+        "db-read",
+        "client-read"
+      ]
+    ]
+  }
+]

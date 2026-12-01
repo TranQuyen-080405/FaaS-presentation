@@ -1,0 +1,87 @@
+<!-- Reading stages: edit animation.json beside this slide. -->
+<section class="deck-slide" id="state-and-execution" data-duration="120" aria-labelledby="title-08">
+  <div class="slide-inner layout-hero">
+    <header>
+      <h1 id="title-08">Design for State and Efficient Execution</h1>
+      <p class="lede">Place computation near data. Manage state explicitly.</p>
+    </header>
+    <figure class="diagram">
+      <svg viewBox="0 0 1152 456" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="diagram-08-title diagram-08-desc">
+        <title id="diagram-08-title">Research directions for state, placement and efficient execution</title>
+        <desc id="diagram-08-desc">A runtime uses the application graph to place compute near working state. Durable state has a separate persistence path. Agents have logical identities and communicate. Telemetry informs resource, concurrency and accounting decisions. This is a synthesis of research goals, not a benchmarked product architecture.</desc>
+        <text class="eyebrow" x="8" y="48">APPLICATION GRAPH</text>
+        <g class="node neutral ">
+          <rect x="232" y="16" width="112" height="48" rx="8" />
+          <text class="node-label" text-anchor="middle" x="288.0" y="48.0">Task</text>
+        </g>
+        <g class="node neutral ">
+          <rect x="400" y="16" width="112" height="48" rx="8" />
+          <text class="node-label" text-anchor="middle" x="456.0" y="48.0">Task</text>
+        </g>
+        <g class="node neutral ">
+          <rect x="568" y="16" width="112" height="48" rx="8" />
+          <text class="node-label" text-anchor="middle" x="624.0" y="48.0">Task</text>
+        </g>
+        <path class="flow " d="M344 40H400" />
+        <path class="flow " d="M512 40H568" />
+        <path class="flow " d="M456 64V112" />
+        <g class="node compute " data-part="runtime">
+          <rect x="384" y="112" width="384" height="64" rx="8" />
+          <text class="node-label" text-anchor="middle" x="576.0" y="152.0">Scheduler / runtime</text>
+        </g>
+        <g class="fragment" data-fragment-index="0">
+          <g class="node compute " data-part="agent-a">
+            <rect x="192" y="272" width="208" height="72" rx="8" />
+            <text class="node-label" text-anchor="middle" x="296.0" y="305.0">Compute</text>
+            <text class="small-label" text-anchor="middle" x="296.0" y="329.0">Agent A</text>
+          </g>
+          <g class="node storage " data-part="working">
+            <rect x="464" y="272" width="224" height="72" rx="8" />
+            <text class="node-label" text-anchor="middle" x="576.0" y="305.0">Working state</text>
+            <text class="small-label" text-anchor="middle" x="576.0" y="329.0">Ephemeral / cache</text>
+          </g>
+          <g class="node storage " data-part="durable">
+            <rect x="816" y="384" width="288" height="56" rx="8" />
+            <text class="node-label" text-anchor="middle" x="960.0" y="420.0">Durable storage</text>
+          </g>
+          <path class="flow  trace" pathLength="1" d="M576 344V416H816" data-flow="persist" />
+          <text class="small-label network-text" text-anchor="middle" x="704" y="400">Persist</text>
+        </g>
+        <g class="fragment" data-fragment-index="1">
+          <rect class="boundary" x="160" y="240" width="552" height="144" rx="8" />
+          <text class="eyebrow" text-anchor="middle" x="436" y="368">PHYSICAL PLACEMENT</text>
+          <path class="flow  trace" pathLength="1" d="M400 296H464" data-flow="local-write" />
+          <path class="flow  trace" pathLength="1" d="M464 328H400" data-flow="local-read" />
+          <text class="flow-label network-text" text-anchor="middle" x="432" y="320">R/W</text>
+          <path class="flow control-flow trace" d="M416 176V192H224V272" data-flow="allocate-a" />
+        </g>
+        <g class="fragment" data-fragment-index="2">
+          <g class="node compute " data-part="agent-b">
+            <rect x="880" y="272" width="224" height="72" rx="8" />
+            <text class="node-label" text-anchor="middle" x="992.0" y="305.0">Compute</text>
+            <text class="small-label" text-anchor="middle" x="992.0" y="329.0">Agent B</text>
+          </g>
+          <path class="flow  trace" pathLength="1" d="M352 272V224H960V272" data-flow="agent-message" />
+          <text class="small-label network-text" text-anchor="middle" x="784" y="256">Agent message</text>
+          <text class="small-label" x="160" y="448">Logical identity survives remapping.</text>
+        </g>
+        <g class="fragment" data-fragment-index="3">
+          <text class="matrix-axis" x="952" y="176" text-anchor="middle">
+            <tspan x="952">Resources · Concurrency</tspan>
+            <tspan x="952" dy="24">Accounting · Isolation</tspan>
+          </text>
+          <path class="flow control-flow trace" d="M768 160H816V208H1072V272" data-flow="allocate-b" />
+        </g>
+        <g class="fragment" data-fragment-index="4">
+          <path class="flow  trace" pathLength="1" d="M1104 308H1136V144H768" data-flow="telemetry" />
+          <text class="small-label network-text" text-anchor="middle" x="952" y="112">Telemetry</text>
+        </g>
+      </svg>
+    </figure>
+    <footer class="slide-footer">
+      <p><strong>Source:</strong> Synthesis of <a href="https://www.vldb.org/cidrdb/2019/serverless-computing-one-step-forward-two-steps-back.html" target="_blank" rel="noopener">Hellerstein et al. (2019), §4</a> and <a href="https://www.sciencedirect.com/science/article/pii/S2666827026000277" target="_blank" rel="noopener">Kumari et al. (2026), §9</a>. <strong>Note:</strong> Drawing reference: <a href="https://dotnet.github.io/orleans/docs/implementation/runtime-architecture/" target="_blank" rel="noopener">Orleans runtime architecture</a>.</p>
+      <span class="page-number">{{slide_number}} / {{slide_count}}</span>
+    </footer>
+  </div>
+  {{speaker_notes}}
+</section>

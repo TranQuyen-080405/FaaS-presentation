@@ -1,0 +1,59 @@
+[
+  {
+    "cue": "FaaS built on K8s",
+    "paragraphs": [
+      1,
+      2
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "Short-lived functions",
+    "paragraphs": [
+      3
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "Orchestration bottleneck",
+    "paragraphs": [
+      4,
+      5
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "Dirigent",
+    "paragraphs": [
+      6,
+      7
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "Sandbox startup throughput",
+    "paragraphs": [
+      8
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "Specialized runtime",
+    "paragraphs": [
+      9
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  }
+]

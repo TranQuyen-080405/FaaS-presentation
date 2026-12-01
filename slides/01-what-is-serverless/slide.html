@@ -1,0 +1,84 @@
+<!-- Reading stages: edit animation.json beside this slide. -->
+<section class="deck-slide" id="what-is-serverless" data-duration="60" aria-labelledby="title-01">
+  <div class="slide-inner layout-comparison">
+    <header>
+      <h1 id="title-01">What Is Serverless Computing?</h1>
+      <p class="lede">Functions run on demand; infrastructure is managed.</p>
+    </header>
+    <figure class="diagram">
+      <svg viewBox="0 0 1152 456" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="diagram-01-title diagram-01-desc">
+        <title id="diagram-01-title">Application deployment and provider-managed function placement</title>
+        <desc id="diagram-01-desc">Adapted from Figure 6 of Kumari et al. Two applications each use a provisioned virtual machine on the left. On the right, functions from both applications can be placed on provider-managed hosts. The reduced example illustrates deployment granularity, without promising cross-customer colocation or specific scheduling.</desc>
+        <text class="group-title" x="0" y="32">Serverful</text>
+        <text class="group-title" x="600" y="32">Serverless</text>
+        <text class="eyebrow" x="0" y="56">DEVELOPER PROVISIONS APPLICATION HOSTS</text>
+        <path class="divider" d="M568 0V352" />
+        <g class="node neutral ">
+          <rect x="0" y="192" width="88" height="56" rx="8" />
+          <text class="node-label" text-anchor="middle" x="44.0" y="228.0">API</text>
+        </g>
+        <g class="node compute ">
+          <rect x="152" y="96" width="192" height="64" rx="8" />
+          <text class="node-label" text-anchor="middle" x="248.0" y="136.0">Application A</text>
+        </g>
+        <g class="node neutral ">
+          <rect x="408" y="96" width="136" height="64" rx="8" />
+          <text class="node-label" text-anchor="middle" x="476.0" y="136.0">VM 1</text>
+        </g>
+        <g class="node compute ">
+          <rect x="152" y="256" width="192" height="64" rx="8" />
+          <text class="node-label" text-anchor="middle" x="248.0" y="296.0">Application B</text>
+        </g>
+        <g class="node neutral ">
+          <rect x="408" y="256" width="136" height="64" rx="8" />
+          <text class="node-label" text-anchor="middle" x="476.0" y="296.0">VM 2</text>
+        </g>
+        <path class="flow " d="M88 212H120V128H152" />
+        <path class="flow " d="M88 228H120V288H152" />
+        <path class="flow " d="M344 128H408" />
+        <path class="flow " d="M344 288H408" />
+        <use class="technical-icon infra-text" href="#icon-server" x="464" y="180" width="24" height="24" />
+        <text class="eyebrow" x="600" y="56">DEVELOPER DEPLOYS FUNCTIONS</text>
+        <g class="node neutral ">
+          <rect x="600" y="192" width="88" height="56" rx="8" />
+          <text class="node-label" text-anchor="middle" x="644.0" y="228.0">API</text>
+        </g>
+        <rect class="boundary" x="744" y="88" width="408" height="256" rx="8" />
+        <text class="small-label" text-anchor="middle" x="948" y="120">PROVIDER-MANAGED HOSTS</text>
+        <rect class="host-boundary" x="768" y="144" width="360" height="80" rx="8" />
+        <g class="node compute ">
+          <rect x="784" y="156" width="152" height="56" rx="8" />
+          <text class="node-label" text-anchor="middle" x="860.0" y="192.0">A · f₁</text>
+        </g>
+        <g class="node compute ">
+          <rect x="960" y="156" width="152" height="56" rx="8" />
+          <text class="node-label" text-anchor="middle" x="1036.0" y="192.0">B · f₂</text>
+        </g>
+        <rect class="host-boundary" x="768" y="248" width="360" height="80" rx="8" />
+        <g class="node compute ">
+          <rect x="784" y="260" width="152" height="56" rx="8" />
+          <text class="node-label" text-anchor="middle" x="860.0" y="296.0">B · f₁</text>
+        </g>
+        <g class="node compute ">
+          <rect x="960" y="260" width="152" height="56" rx="8" />
+          <text class="node-label" text-anchor="middle" x="1036.0" y="296.0">A · f₂</text>
+        </g>
+        <path class="flow  trace" pathLength="1" d="M688 212H720V184H768" data-flow="placement" />
+        <path class="flow  trace" pathLength="1" d="M688 228H720V288H768" data-flow="placement" />
+        <text class="small-label" text-anchor="middle" x="948" y="368">Illustrative placement; no fixed host affinity</text>
+        <g class="fragment" data-fragment-index="0">
+          <text class="formula" x="576" y="416" text-anchor="middle">Serverless = <tspan class="compute-text">FaaS</tspan> + <tspan class="storage-text">BaaS</tspan>
+          </text>
+        </g>
+        <g class="fragment" data-fragment-index="1">
+          <text class="small-label" text-anchor="middle" x="576" y="448">Event-driven · Autoscaling · Usage-based billing</text>
+        </g>
+      </svg>
+    </figure>
+    <footer class="slide-footer">
+      <p><strong>Source:</strong> Adapted from <a href="https://www.sciencedirect.com/science/article/pii/S2666827026000277" target="_blank" rel="noopener">Kumari et al. (2026), Fig. 6</a>; FaaS + BaaS: <a href="https://www2.eecs.berkeley.edu/Pubs/TechRpts/2019/EECS-2019-3.html" target="_blank" rel="noopener">Jonas et al. (2019), §1</a>. <strong>Note:</strong> Illustrative placement.</p>
+      <span class="page-number">{{slide_number}} / {{slide_count}}</span>
+    </footer>
+  </div>
+  {{speaker_notes}}
+</section>

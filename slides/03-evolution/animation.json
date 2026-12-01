@@ -1,0 +1,50 @@
+[
+  {
+    "cue": "Mở đầu với máy chủ vật lý và EC2 beta 2006.",
+    "paragraphs": [
+      1
+    ],
+    "emphasis": "[data-part=\"year-208\"]"
+  },
+  {
+    "cue": "Đến “PaaS cung cấp”: hiện App Engine preview 2008.",
+    "paragraphs": [
+      2
+    ],
+    "emphasis": "[data-part=\"year-384\"]"
+  },
+  {
+    "cue": "Đến “Năm 2014”: hiện hai nhánh Kubernetes và Lambda; GA 2015.",
+    "paragraphs": [
+      3
+    ],
+    "emphasis": "[data-part=\"year-560\"]"
+  },
+  {
+    "cue": "Đến “Năm 2017”: hiện Fargate và serverless containers.",
+    "paragraphs": [
+      4
+    ],
+    "emphasis": "[data-part=\"year-728\"]"
+  },
+  {
+    "cue": "Đến “Năm 2022”: hiện Lambda SnapStart cho Java.",
+    "paragraphs": [
+      5
+    ],
+    "emphasis": "[data-part=\"year-880\"]"
+  },
+  {
+    "cue": "Đến “Mốc 2026”: hiện tổng hợp nghiên cứu về state, cost và scheduling.",
+    "paragraphs": [
+      6
+    ],
+    "emphasis": "[data-part=\"year-1040\"]"
+  },
+  {
+    "cue": "Đến “Các mô hình này vẫn cùng tồn tại”: hiện đơn vị triển khai và kết luận.",
+    "paragraphs": [
+      7
+    ]
+  }
+]

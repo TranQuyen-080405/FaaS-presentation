@@ -1,0 +1,83 @@
+[
+  {
+    "cue": "IaaS: triển khai VM và quản lý các lớp guest OS/runtime/application.",
+    "paragraphs": [
+      1
+    ],
+    "focus": ".iaas-model",
+    "idle": [
+      {
+        "selector": ".iaas-model .diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 120,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "iaas-infrastructure"
+      ]
+    ]
+  },
+  {
+    "cue": "PaaS: triển khai application lên platform do provider vận hành.",
+    "paragraphs": [
+      2
+    ],
+    "focus": ".paas-model",
+    "idle": [
+      {
+        "selector": ".paas-model .diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 120,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "paas-deploy"
+      ]
+    ]
+  },
+  {
+    "cue": "FaaS: triển khai từng function; provider bố trí môi trường thực thi.",
+    "paragraphs": [
+      3
+    ],
+    "focus": ".faas-model",
+    "idle": [
+      {
+        "selector": ".faas-model .diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 120,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "faas-deploy-1",
+        "faas-deploy-2",
+        "faas-deploy-3"
+      ]
+    ]
+  },
+  {
+    "cue": "Đọc hai màu trách nhiệm và chốt đơn vị VM → application → function.",
+    "paragraphs": [
+      4
+    ],
+    "focus": ".service-model",
+    "idle": [
+      {
+        "selector": ".service-model .diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 120,
+        "offset": 0
+      }
+    ]
+  }
+]

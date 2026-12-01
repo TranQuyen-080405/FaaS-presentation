@@ -1,0 +1,91 @@
+<!-- Reading stages: edit animation.json beside this slide. -->
+<section class="deck-slide" id="cost-metrics" data-duration="135" aria-labelledby="title-07">
+  <div class="slide-inner layout-data">
+    <header>
+      <h1 id="title-07">Read the Cost Metric First</h1>
+      <p class="lede fragment" data-fragment-index="3">Unit price ≠ billable resources ≠ total bill.</p>
+    </header>
+    <div class="benchmark-grid">
+      <figure class="benchmark price-panel" aria-labelledby="price-chart-heading">
+        <h2 id="price-chart-heading">Configured-resource price / second</h2>
+        <svg viewBox="0 0 760 296" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="chart-price-title chart-price-desc">
+          <title id="chart-price-title">Relative resource price per second</title>
+          <desc id="chart-price-desc">Lambda 100%, Fargate 47.8%, EC2 c6g.medium 41.1%. The ARM us-east-2 study comparison excludes Lambda invocation fees.</desc>
+          <text class="chart-label" x="0" y="68">Lambda</text>
+          <text class="chart-label" x="0" y="148">Fargate</text>
+          <text class="chart-label" x="0" y="220" text-anchor="start">
+            <tspan x="0">EC2</tspan>
+            <tspan x="0" dy="24">c6g.medium</tspan>
+          </text>
+          <path class="chart-grid" d="M168 24V256 M436 24V256 M704 24V256" />
+          <path class="chart-axis" d="M168 256H704" />
+          <text class="axis-tick" text-anchor="middle" x="168" y="284">0</text>
+          <text class="axis-tick" text-anchor="middle" x="436" y="284">50</text>
+          <text class="axis-tick" text-anchor="middle" x="704" y="284">100%</text>
+          <g class="fragment" data-fragment-index="0">
+            <rect class="chart-bar compute-bar" x="168" y="40" width="536" height="40" rx="4" />
+            <text class="chart-value on-bar" text-anchor="end" x="688" y="68">100%</text>
+            <rect class="chart-bar compute-bar" x="168" y="120" width="256.208" height="40" rx="4" />
+            <text class="chart-value" text-anchor="start" x="440.20799999999997" y="148">47.8%</text>
+            <rect class="chart-bar compute-bar" x="168" y="200" width="220.296" height="40" rx="4" />
+            <text class="chart-value" text-anchor="start" x="404.296" y="228">41.1%</text>
+          </g>
+        </svg>
+        <figcaption>
+          <p class="metric-label">Relative price (%); Lambda = 100</p>
+          <p>ARM · us-east-2 · 1 vCPU</p>
+          <p>Lambda: 1,769 MB RAM · 512 MB temp</p>
+          <p>EC2 / Fargate: 2 GB RAM · 1 GB storage</p>
+          <p class="qualification">Lambda invocation fee excluded.</p>
+        </figcaption>
+      </figure>
+      <figure class="benchmark memory-panel fragment" data-fragment-index="1" aria-labelledby="memory-chart-heading">
+        <h2 id="memory-chart-heading">Billable-memory distribution</h2>
+        <div class="metric-hero fragment" data-fragment-index="2">
+          <strong>4.35<span>×</span>
+          </strong>
+          <p>Reported mean inflation<br />× actual usage</p>
+        </div>
+        <svg viewBox="0 0 368 224" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="chart-memory-title chart-memory-desc">
+          <title id="chart-memory-title">Original memory CDF curves from EuroSys Figure 2</title>
+          <desc id="chart-memory-desc">Two original 101-vertex PDF curves, Actual Usage and GCP billing model, on a logarithmic GB-seconds axis and a linear CDF axis. The 4.35 times mean is separately reported in section 2.3 for 558.74 million Huawei-trace requests, not measured invoices.</desc>
+          <path class="cdf-curve actual-curve" d="M48 20H72" />
+          <text class="chart-legend" x="80" y="26">Actual usage</text>
+          <path class="cdf-curve billed-curve" d="M216 20H240" />
+          <text class="chart-legend" x="248" y="26">GCP model</text>
+          <path class="chart-grid" d="M142.386 40V160" />
+          <text class="axis-tick" x="142.386" y="184" text-anchor="middle">10<tspan baseline-shift="super" font-size="11">-3</tspan>
+          </text>
+          <path class="chart-grid" d="M223.996 40V160" />
+          <text class="axis-tick" x="223.996" y="184" text-anchor="middle">10<tspan baseline-shift="super" font-size="11">0</tspan>
+          </text>
+          <path class="chart-grid" d="M305.607 40V160" />
+          <text class="axis-tick" x="305.607" y="184" text-anchor="middle">10<tspan baseline-shift="super" font-size="11">3</tspan>
+          </text>
+          <path class="chart-grid" d="M72 154.545H352" />
+          <text class="axis-tick" text-anchor="end" x="64" y="159.5454">0.0</text>
+          <path class="chart-grid" d="M72 100H352" />
+          <text class="axis-tick" text-anchor="end" x="64" y="105.0">0.5</text>
+          <path class="chart-grid" d="M72 45.4546H352" />
+          <text class="axis-tick" text-anchor="end" x="64" y="50.4546">1.0</text>
+          <path class="chart-axis" d="M72 40V160H352" />
+          <path class="cdf-curve actual-curve" data-source-drawing="60" d="{{curve:actual-curve}}" />
+          <path class="cdf-curve billed-curve" data-source-drawing="54" d="{{curve:billed-curve}}" />
+          <text class="matrix-axis" transform="translate(20 104) rotate(-90)" text-anchor="middle">CDF</text>
+          <text class="matrix-axis" text-anchor="middle" x="192" y="212">Billable memory (GB-seconds; log scale)</text>
+        </svg>
+        <figcaption>
+          <p>558.74M Huawei-trace requests</p>
+          <p>Fig. 2 memory panel · two original curves</p>
+          <p class="fragment" data-fragment-index="2">Mean factor reported separately in §2.3.</p>
+          <p class="qualification">Not a measured invoice or total-bill ratio.</p>
+        </figcaption>
+      </figure>
+    </div>
+    <footer class="slide-footer">
+      <p><strong>Source:</strong> <a href="https://cirrus.ece.ubc.ca/papers/eurosys26_lin.pdf#page=4" target="_blank" rel="noopener">Lin et al. (2026)</a>. <strong>Note:</strong> Left: §1 values replotted; right: Fig. 2 curves, §2.3 mean; study-era pricing.</p>
+      <span class="page-number">{{slide_number}} / {{slide_count}}</span>
+    </footer>
+  </div>
+  {{speaker_notes}}
+</section>

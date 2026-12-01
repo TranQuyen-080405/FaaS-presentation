@@ -1,0 +1,70 @@
+[
+  {
+    "cue": "Bắt đầu từ execution trace và yêu cầu workload.",
+    "paragraphs": [
+      1
+    ],
+    "focus": ".diagram-unit[data-step=\"0\"]",
+    "emphasis": ".point-0",
+    "idle": [
+      {
+        "selector": ".diagram-unit[data-step=\"0\"]>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Đặt các lựa chọn platform, concurrency và rightsizing.",
+    "paragraphs": [
+      2
+    ],
+    "focus": ".diagram-unit[data-step=\"1\"]",
+    "emphasis": ".point-0",
+    "idle": [
+      {
+        "selector": ".diagram-unit[data-step=\"1\"]>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Đọc riêng kết quả giảm GB-seconds của video case.",
+    "paragraphs": [
+      3
+    ],
+    "focus": ".diagram-unit[data-step=\"2\"]",
+    "emphasis": ".point-0",
+    "idle": [
+      {
+        "selector": ".diagram-unit[data-step=\"2\"]>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Đọc actual bill rồi đánh giá tổng mục tiêu ứng dụng.",
+    "paragraphs": [
+      4
+    ],
+    "focus": ".diagram-unit[data-step=\"3\"]",
+    "emphasis": ".point-1",
+    "idle": [
+      {
+        "selector": ".diagram-unit[data-step=\"3\"]>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 750,
+        "offset": 0
+      }
+    ]
+  }
+]

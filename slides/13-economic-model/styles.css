@@ -1,0 +1,109 @@
+/* Three cumulative reveals. Existing content shrinks and stays on screen. */
+.reveal .slides section#topic-13,#topic-13 .slide-inner{background:#fff}
+#topic-13 .cost-body{display:block;height:456px;position:relative}
+#topic-13 .cost-interactive{height:456px;position:relative}
+#topic-13 .cost-trigger{position:absolute;width:0;height:0;pointer-events:none}
+#topic-13 .cost-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;height:36px;color:#64748b;font-size:21px;line-height:30px}
+#topic-13 .cost-tabs span{border-bottom:2px solid #e2e8f0;padding-bottom:4px}
+#topic-13 .cost-view{position:absolute;top:46px;height:410px;visibility:hidden;opacity:0;pointer-events:none;transition:left 750ms cubic-bezier(.2,.7,.2,1),width 750ms cubic-bezier(.2,.7,.2,1),opacity 450ms ease,visibility 450ms ease}
+#topic-13 .cost-view-1{left:0;width:1152px;display:grid;grid-template-rows:118px 150px 116px;gap:13px}
+#topic-13 .cost-view-2{left:494px;width:658px}
+#topic-13 .cost-view-3{left:698px;width:454px}
+#topic-13 .formula-block{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px;padding:10px 16px;border:1.5px solid #cbd5e1;border-radius:9px;background:#fff;min-width:0;transition:padding 750ms ease,gap 750ms ease}
+#topic-13 .formula-core{min-width:0;display:flex;flex-direction:column;justify-content:center;gap:8px}
+#topic-13 .formula-heading{display:flex;align-items:baseline;gap:18px;white-space:nowrap}
+#topic-13 .formula-heading strong{font-size:23px;color:#1d4ed8;font-weight:600}
+#topic-13 .formula-heading span{font-size:18px;color:#64748b}
+#topic-13 math{font-family:"Cambria Math","STIX Two Math",serif;font-size:36px;display:block;margin:0;color:#111827;transition:font-size 750ms ease}
+#topic-13 .formula-annotations{display:flex;flex-direction:column;justify-content:center;gap:2px;font-size:18px;line-height:24px;color:#475569}
+#topic-13 .formula-annotations p{margin:0}
+#topic-13 .formula-brief{display:none;margin:0;color:#475569;font-size:17px;line-height:22px}
+#topic-13 .formula-block.hold-active{animation-name:cost-formula-focus}
+@keyframes cost-formula-focus{0%,100%{border-color:#cbd5e1}45%{border-color:#2563eb}}
+#topic-13 .price-baseline{font-size:21px;line-height:28px;margin:0 0 12px;color:#475569}
+#topic-13 .unit-price-row{margin-bottom:12px;border-radius:5px;outline:1.5px solid transparent;outline-offset:5px}
+#topic-13 .unit-price-label{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:26px;line-height:30px;transition:font-size 750ms ease}
+#topic-13 .unit-price-label strong{font-weight:600}
+#topic-13 .price-track{height:16px;background:#eef2f7;margin:8px 0 4px}
+#topic-13 .price-bar{height:100%;background:#276cb4;transition:none}
+#topic-13 .unit-price-value{font-size:20px;line-height:24px;margin:0;color:#475569;transition:font-size 750ms ease}
+#topic-13 .price-scope{font-size:18px;line-height:25px;color:#475569;margin:0}
+#topic-13 .unit-price-row.hold-active{animation-name:cost-price-focus}
+@keyframes cost-price-focus{0%,100%{outline-color:transparent}45%{outline-color:#2563eb}}
+#billing-compact{display:block;width:454px;height:410px;overflow:visible}
+#billing-compact text{font:400 17px "Segoe UI",Arial,sans-serif;fill:#111827}
+#billing-compact .billing-context{font-size:18px}
+#billing-compact .billing-heading{font-size:17px;font-weight:600}
+#billing-compact .billing-note{font-size:15px;fill:#64748b}
+#billing-compact .billing-value{font-weight:600}
+#billing-compact .billing-utilization{font-size:17px}
+#billing-compact .billing-track{fill:#eef2f7}
+#billing-compact .billing-bar.actual{fill:#64748b}
+#billing-compact .billing-bar.cpu{fill:#347fc0}
+#billing-compact .billing-bar.memory{fill:#d47a00}
+#billing-compact .billing-outline{fill:none;stroke:#2563eb;stroke-width:1.5;stroke-opacity:0}
+#billing-compact [data-resource="memory"] .billing-outline{stroke:#b26700}
+#topic-13 .cost-intro{position:absolute;inset:46px 0 0;display:flex;align-items:center;justify-content:center;transition:opacity 250ms ease,visibility 250ms ease}
+#topic-13 .cost-intro p{max-width:800px;text-align:center;font-size:36px;line-height:1.5;color:#334155}
+#topic-13:has(.cost-trigger-1.visible) .cost-intro{opacity:0;visibility:hidden}
+#topic-13:has(.cost-trigger-1.visible) .cost-view-1,
+#topic-13:has(.cost-trigger-2.visible) .cost-view-2,
+#topic-13:has(.cost-trigger-3.visible) .cost-view-3{opacity:1;visibility:visible;pointer-events:auto}
+#topic-13:has(.cost-trigger-1.visible) .cost-tab-1,
+#topic-13:has(.cost-trigger-2.visible) .cost-tab-2,
+#topic-13:has(.cost-trigger-3.visible) .cost-tab-3{color:#1d4ed8;border-color:#2563eb;font-weight:600}
+
+#topic-13:has(.cost-trigger-2.visible) .cost-view-1{width:470px}
+#topic-13:has(.cost-trigger-2.visible) .formula-block{grid-template-columns:minmax(0,1fr);gap:0;padding:8px 12px}
+#topic-13:has(.cost-trigger-2.visible) .formula-core{gap:4px}
+#topic-13:has(.cost-trigger-2.visible) .formula-annotations{display:none}
+#topic-13:has(.cost-trigger-2.visible) .formula-brief{display:block}
+#topic-13:has(.cost-trigger-2.visible) math{font-size:29px}
+#topic-13:has(.cost-trigger-2.visible) .formula-heading strong{font-size:21px}
+#topic-13:has(.cost-trigger-2.visible) .formula-heading span{font-size:17px}
+#topic-13:has(.cost-trigger-3.visible) .cost-intro,html.print-pdf #topic-13 .cost-intro{opacity:0;visibility:hidden}
+#topic-13:has(.cost-trigger-3.visible) .cost-view-1,html.print-pdf #topic-13 .cost-view-1{left:0;width:390px;opacity:1;visibility:visible}
+#topic-13:has(.cost-trigger-3.visible) .cost-view-2,html.print-pdf #topic-13 .cost-view-2{left:414px;width:260px;opacity:1;visibility:visible}
+#topic-13:has(.cost-trigger-3.visible) .cost-view-3,html.print-pdf #topic-13 .cost-view-3{left:698px;width:454px;opacity:1;visibility:visible}
+#topic-13:has(.cost-trigger-3.visible) .formula-block,html.print-pdf #topic-13 .formula-block{grid-template-columns:minmax(0,1fr);gap:0;padding:8px 10px}
+#topic-13:has(.cost-trigger-3.visible) .formula-core,html.print-pdf #topic-13 .formula-core{gap:5px}
+#topic-13:has(.cost-trigger-3.visible) .formula-annotations,html.print-pdf #topic-13 .formula-annotations{display:none}
+#topic-13:has(.cost-trigger-3.visible) .formula-brief,html.print-pdf #topic-13 .formula-brief{display:block;font-size:16px}
+#topic-13:has(.cost-trigger-3.visible) .formula-heading,html.print-pdf #topic-13 .formula-heading{gap:12px}
+#topic-13:has(.cost-trigger-3.visible) .formula-heading strong,html.print-pdf #topic-13 .formula-heading strong{font-size:20px}
+#topic-13:has(.cost-trigger-3.visible) .formula-heading span,html.print-pdf #topic-13 .formula-heading span{font-size:16px}
+#topic-13:has(.cost-trigger-3.visible) math,html.print-pdf #topic-13 math{font-size:24px}
+#topic-13:has(.cost-trigger-3.visible) .price-baseline,html.print-pdf #topic-13 .price-baseline{font-size:17px;line-height:24px;margin-bottom:20px}
+#topic-13:has(.cost-trigger-3.visible) .unit-price-row,html.print-pdf #topic-13 .unit-price-row{margin-bottom:25px}
+#topic-13:has(.cost-trigger-3.visible) .unit-price-label,html.print-pdf #topic-13 .unit-price-label{font-size:21px;line-height:28px}
+#topic-13:has(.cost-trigger-3.visible) .unit-price-value,html.print-pdf #topic-13 .unit-price-value{font-size:16px;line-height:23px}
+#topic-13:has(.cost-trigger-3.visible) .price-track,html.print-pdf #topic-13 .price-track{height:16px;margin:8px 0 5px}
+#topic-13:has(.cost-trigger-3.visible) .price-scope,html.print-pdf #topic-13 .price-scope{font-size:16px;line-height:24px}
+html.print-pdf #topic-13 .cost-tabs span{color:#1d4ed8;border-color:#2563eb;font-weight:600}
+html.print-pdf #topic-13 *{transition:none!important}
+@media print{
+#topic-13 .cost-intro{opacity:0;visibility:hidden}
+#topic-13 .cost-view-1{left:0;width:390px;opacity:1;visibility:visible}
+#topic-13 .cost-view-2{left:414px;width:260px;opacity:1;visibility:visible}
+#topic-13 .cost-view-3{left:698px;width:454px;opacity:1;visibility:visible}
+#topic-13 .formula-block{grid-template-columns:minmax(0,1fr);gap:0;padding:8px 10px}
+#topic-13 .formula-core{gap:5px}
+#topic-13 .formula-annotations{display:none}
+#topic-13 .formula-brief{display:block;font-size:16px}
+#topic-13 .formula-heading{gap:12px}
+#topic-13 .formula-heading strong{font-size:20px}
+#topic-13 .formula-heading span{font-size:16px}
+#topic-13 math{font-size:24px}
+#topic-13 .price-baseline{font-size:17px;line-height:24px;margin-bottom:20px}
+#topic-13 .unit-price-row{margin-bottom:25px}
+#topic-13 .unit-price-label{font-size:21px;line-height:28px}
+#topic-13 .unit-price-value{font-size:16px;line-height:23px}
+#topic-13 .price-track{height:16px;margin:8px 0 5px}
+#topic-13 .price-scope{font-size:16px;line-height:24px}
+}
+@media(prefers-reduced-motion:reduce){#topic-13 *,#topic-13 .cost-view{transition:none!important;animation:none!important}}
+
+#topic-13:has(.cost-trigger-3.visible) .price-baseline,html.print-pdf #topic-13 .price-baseline{margin-bottom:12px}
+#topic-13:has(.cost-trigger-3.visible) .unit-price-row,html.print-pdf #topic-13 .unit-price-row{margin-bottom:16px}
+#topic-13:has(.cost-trigger-3.visible) .price-track,html.print-pdf #topic-13 .price-track{height:14px;margin:7px 0 3px}
+#topic-13:has(.cost-trigger-3.visible) .unit-price-value,html.print-pdf #topic-13 .unit-price-value{line-height:22px}

@@ -1,0 +1,66 @@
+<section class="deck-slide topic-slide" data-animation-version="2" data-visual-kind="diagram" id="topic-03" data-duration="50" aria-labelledby="title-topic-03">
+  <div class="slide-inner">
+    <header><h1 id="title-topic-03">Serverless Execution Flow</h1><p class="lede">PART 01. Understanding Serverless Computing</p></header>
+    <div class="topic-body"><figure class="topic-visual">
+<svg id="execution-reference" xmlns="http://www.w3.org/2000/svg" width="1152" height="456" viewBox="0 0 1152 456" role="img" aria-labelledby="execution-reference-title execution-reference-desc">
+<title id="execution-reference-title">Serverless execution model, adapted from review Figure 2</title><desc id="execution-reference-desc">An HTTP request passes through an API Gateway and controller. The controller routes to existing or newly initialized environments. Cloud Vendor Services encloses all three function instances. Separate write and read arrows connect this group to an external database; another read arrow returns from the database to the client. Colors retain warm/cold distinctions from the source; the drawing is schematic.</desc>
+<defs><marker id="execution-reference-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10" fill="none" stroke="#64748b" stroke-width="1.5"/></marker><marker id="execution-reference-blue-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10" fill="none" stroke="#2563eb" stroke-width="1.5"/></marker></defs>
+<rect width="1152" height="456" fill="#fff" aria-hidden="true"/>
+<g class="reference-stage " data-step="0" >
+<g class="diagram-unit client-node" data-step="0" >
+<rect x="376" y="2" width="400" height="44" rx="9" class="diagram-shape ref-node " />
+<text x="576" y="24" text-anchor="middle" dominant-baseline="central" class="ref-text " >Client / HTTP Request</text>
+</g>
+<path d="M576 46V70" class="ref-edge diagram-edge" data-flow="ingress" marker-end="url(#execution-reference-arrow)"/>
+<g class="diagram-unit" data-step="0" >
+<rect x="376" y="70" width="400" height="44" rx="9" class="diagram-shape ref-node " />
+<text x="576" y="92" text-anchor="middle" dominant-baseline="central" class="ref-text " >API Gateway</text>
+</g>
+<path d="M576 114V138" class="ref-edge diagram-edge" data-flow="gateway-controller" marker-end="url(#execution-reference-arrow)"/>
+<g class="diagram-unit" data-step="0" >
+<rect x="376" y="138" width="400" height="44" rx="9" class="diagram-shape ref-node " />
+<text x="576" y="160" text-anchor="middle" dominant-baseline="central" class="ref-text " >Controller</text>
+</g>
+</g>
+<g class="reference-stage fragment vendor-frame diagram-unit" data-fragment-index="1" data-step="2">
+<rect x="32" y="222" width="1088" height="124" rx="12" class="diagram-shape vendor-boundary"/>
+<text x="54" y="242" text-anchor="start" dominant-baseline="central" class="ref-text ref-small ref-title">Cloud Vendor Services</text>
+</g>
+<g class="reference-stage  fragment" data-fragment-index="0" data-step="1" >
+<path d="M576 182V206H390V260H212V270" class="ref-edge diagram-edge" data-flow="dispatch-1" marker-end="url(#execution-reference-arrow)"/>
+<g class="diagram-unit" data-step="1" >
+<rect x="64" y="270" width="296" height="64" rx="9" class="diagram-shape ref-node warm" />
+<text x="212" y="288.5" text-anchor="middle" dominant-baseline="central" class="ref-text " >Function 1</text>
+<text x="212" y="315.5" text-anchor="middle" dominant-baseline="central" class="ref-text warm ref-small" >Warm start</text>
+</g>
+<path d="M576 182V206H576V270" class="ref-edge diagram-edge" data-flow="dispatch-2" marker-end="url(#execution-reference-arrow)"/>
+<g class="diagram-unit" data-step="1" >
+<rect x="428" y="270" width="296" height="64" rx="9" class="diagram-shape ref-node cold" />
+<text x="576" y="288.5" text-anchor="middle" dominant-baseline="central" class="ref-text " >Function 2</text>
+<text x="576" y="315.5" text-anchor="middle" dominant-baseline="central" class="ref-text cold ref-small" >Cold start</text>
+</g>
+<path d="M576 182V206H940V270" class="ref-edge diagram-edge" data-flow="dispatch-3" marker-end="url(#execution-reference-arrow)"/>
+<g class="diagram-unit" data-step="1" >
+<rect x="792" y="270" width="296" height="64" rx="9" class="diagram-shape ref-node cold" />
+<text x="940" y="288.5" text-anchor="middle" dominant-baseline="central" class="ref-text " >Function 3</text>
+<text x="940" y="315.5" text-anchor="middle" dominant-baseline="central" class="ref-text cold ref-small" >Cold start</text>
+</g>
+</g>
+<g class="reference-stage  fragment" data-fragment-index="2" data-step="3" >
+<path d="M500 346V402" class="ref-edge diagram-edge blue" data-flow="db-write" marker-end="url(#execution-reference-blue-arrow)"/>
+<text x="482" y="374" text-anchor="end" dominant-baseline="central" class="ref-text ref-small blue">Write</text>
+<path d="M650 402V346" class="ref-edge diagram-edge blue" data-flow="db-read" marker-end="url(#execution-reference-blue-arrow)"/>
+<text x="668" y="374" text-anchor="start" dominant-baseline="central" class="ref-text ref-small blue">Read</text>
+<path d="M786 424H1136V24H776" class="ref-edge diagram-edge blue" data-flow="client-read" marker-end="url(#execution-reference-blue-arrow)"/>
+<text x="1120" y="382" text-anchor="end" dominant-baseline="central" class="ref-text ref-small blue">Read (client)</text>
+<g class="diagram-unit database-node" data-step="3" >
+<rect x="366" y="402" width="420" height="44" rx="9" class="diagram-shape ref-node " />
+<text x="576" y="424" text-anchor="middle" dominant-baseline="central" class="ref-text " >External Database</text>
+</g>
+</g>
+</svg>
+</figure></div>
+    <footer class="slide-footer reference-footer"><p class="slide-references"><span class="reference-entry"><a href="https://www.sciencedirect.com/science/article/pii/S2666827026000277" target="_blank" rel="noopener">Emergence of serverless computing in cloud: A state-of-the-art review of challenges and opportunities</a> (2026)</span></p><span class="page-number">{{slide_number}} / {{slide_count}}</span></footer>
+  </div>
+  {{speaker_notes}}
+</section>

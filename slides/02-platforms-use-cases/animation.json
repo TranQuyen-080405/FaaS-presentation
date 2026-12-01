@@ -1,0 +1,70 @@
+[
+  {
+    "cue": "Giới thiệu nhóm managed FaaS trong khảo sát.",
+    "paragraphs": [
+      1
+    ],
+    "focus": ".diagram-unit[data-step=\"0\"]",
+    "emphasis": ".point-0",
+    "idle": [
+      {
+        "selector": ".diagram-unit[data-step=\"0\"]>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Đối chiếu nhóm open-source frameworks.",
+    "paragraphs": [
+      2
+    ],
+    "focus": ".diagram-unit[data-step=\"1\"]",
+    "emphasis": ".point-0",
+    "idle": [
+      {
+        "selector": ".diagram-unit[data-step=\"1\"]>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Nêu các nhóm ứng dụng đã được nghiên cứu.",
+    "paragraphs": [
+      3
+    ],
+    "focus": ".diagram-unit[data-step=\"1\"]",
+    "emphasis": ".point-0",
+    "idle": [
+      {
+        "selector": ".diagram-unit[data-step=\"1\"]>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Kết nối use case với đặc điểm workload và execution model.",
+    "paragraphs": [
+      4
+    ],
+    "focus": ".diagram-unit",
+    "emphasis": ".point-1",
+    "idle": [
+      {
+        "selector": ".diagram-unit>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 750,
+        "offset": 0
+      }
+    ]
+  }
+]

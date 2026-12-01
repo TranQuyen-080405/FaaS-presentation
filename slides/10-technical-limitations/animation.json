@@ -1,0 +1,89 @@
+[
+  {
+    "cue": "Đọc timeline riêng ≤15 phút, rồi VM chưa được bảo đảm cho lần gọi sau.",
+    "paragraphs": [
+      1
+    ],
+    "focus": ".scene-lifetime",
+    "idle": [
+      {
+        "selector": ".lifetime-deadline,.state-uncertain",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 180,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Theo network dùng chung rồi đọc hai bandwidth trên mỗi function.",
+    "paragraphs": [
+      2
+    ],
+    "focus": ".scene-io",
+    "idle": [
+      {
+        "selector": ".network-shared",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "io-input"
+      ],
+      [
+        "io-fn-a",
+        "io-fn-b"
+      ]
+    ]
+  },
+  {
+    "cue": "Theo đường ghi và đọc qua storage; đường trực tiếp bị chặn.",
+    "paragraphs": [
+      3
+    ],
+    "focus": ".scene-communication",
+    "idle": [
+      {
+        "selector": ".scene-communication .storage-body",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "communication-write"
+      ],
+      [
+        "communication-read"
+      ]
+    ]
+  },
+  {
+    "cue": "Đọc CPU/RAM và đường GPU bị chặn; chốt phạm vi 2018/2019.",
+    "paragraphs": [
+      4
+    ],
+    "focus": ".scene-hardware",
+    "idle": [
+      {
+        "selector": ".cpu-resource,.ram-resource,.blocked-cross.gpu-blocked",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 180,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "hardware-cpu",
+        "hardware-ram"
+      ]
+    ]
+  }
+]

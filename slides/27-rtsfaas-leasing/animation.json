@@ -1,0 +1,55 @@
+[
+  {
+    "cue": "RTSFaaS",
+    "paragraphs": [
+      1,
+      2
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "RDMA",
+    "paragraphs": [
+      3,
+      4,
+      5
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "Affinity-aware leasing",
+    "paragraphs": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "Higher throughput",
+    "paragraphs": [
+      12
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "Towards stateful serverless",
+    "paragraphs": [
+      13
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  }
+]

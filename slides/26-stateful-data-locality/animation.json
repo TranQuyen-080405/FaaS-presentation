@@ -1,0 +1,30 @@
+[
+  {
+    "cue": "Stateless",
+    "paragraphs": [
+      1,
+      2
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "Network bottleneck",
+    "paragraphs": [
+      3
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "Solution",
+    "paragraphs": [
+      4
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  }
+]

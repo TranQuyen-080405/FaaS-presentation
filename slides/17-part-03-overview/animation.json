@@ -1,0 +1,26 @@
+[
+  {
+    "cue": "Nối giới hạn và trade-off sang tương lai serverless và các câu hỏi nghiên cứu.",
+    "paragraphs": [
+      1,
+      2
+    ],
+    "focus": ".diagram-unit",
+    "idle": [
+      {
+        "selector": ".diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 180
+      }
+    ],
+    "flows": [
+      [
+        "part3-intro-a"
+      ],
+      [
+        "part3-intro-b"
+      ]
+    ]
+  }
+]

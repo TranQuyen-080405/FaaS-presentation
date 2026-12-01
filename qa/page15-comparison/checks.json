@@ -1,0 +1,443 @@
+{
+  "states": [
+    {
+      "width": 1280,
+      "height": 720,
+      "step": 0,
+      "id": "topic-12",
+      "white": true,
+      "visibleBars": 2,
+      "references": 0,
+      "bullets": 0,
+      "bars": [
+        {
+          "service": "S3",
+          "platform": "Lambda",
+          "value": 108,
+          "width": 504,
+          "primitive": "write+read"
+        },
+        {
+          "service": "S3",
+          "platform": "EC2",
+          "value": 106,
+          "width": 494.666667,
+          "primitive": "write+read"
+        },
+        {
+          "service": "DynamoDB",
+          "platform": "Lambda",
+          "value": 11,
+          "width": 51.333333,
+          "primitive": "write+read"
+        },
+        {
+          "service": "DynamoDB",
+          "platform": "EC2",
+          "value": 11,
+          "width": 51.333333,
+          "primitive": "write+read"
+        }
+      ],
+      "referenceValues": [
+        {
+          "value": 303,
+          "primitive": "invocation"
+        },
+        {
+          "value": 0.29,
+          "primitive": "round-trip"
+        }
+      ],
+      "bad": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "step": 1,
+      "id": "topic-12",
+      "white": true,
+      "visibleBars": 4,
+      "references": 0,
+      "bullets": 0,
+      "bars": [
+        {
+          "service": "S3",
+          "platform": "Lambda",
+          "value": 108,
+          "width": 504,
+          "primitive": "write+read"
+        },
+        {
+          "service": "S3",
+          "platform": "EC2",
+          "value": 106,
+          "width": 494.666667,
+          "primitive": "write+read"
+        },
+        {
+          "service": "DynamoDB",
+          "platform": "Lambda",
+          "value": 11,
+          "width": 51.333333,
+          "primitive": "write+read"
+        },
+        {
+          "service": "DynamoDB",
+          "platform": "EC2",
+          "value": 11,
+          "width": 51.333333,
+          "primitive": "write+read"
+        }
+      ],
+      "referenceValues": [
+        {
+          "value": 303,
+          "primitive": "invocation"
+        },
+        {
+          "value": 0.29,
+          "primitive": "round-trip"
+        }
+      ],
+      "bad": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "step": 2,
+      "id": "topic-12",
+      "white": true,
+      "visibleBars": 4,
+      "references": 2,
+      "bullets": 0,
+      "bars": [
+        {
+          "service": "S3",
+          "platform": "Lambda",
+          "value": 108,
+          "width": 504,
+          "primitive": "write+read"
+        },
+        {
+          "service": "S3",
+          "platform": "EC2",
+          "value": 106,
+          "width": 494.666667,
+          "primitive": "write+read"
+        },
+        {
+          "service": "DynamoDB",
+          "platform": "Lambda",
+          "value": 11,
+          "width": 51.333333,
+          "primitive": "write+read"
+        },
+        {
+          "service": "DynamoDB",
+          "platform": "EC2",
+          "value": 11,
+          "width": 51.333333,
+          "primitive": "write+read"
+        }
+      ],
+      "referenceValues": [
+        {
+          "value": 303,
+          "primitive": "invocation"
+        },
+        {
+          "value": 0.29,
+          "primitive": "round-trip"
+        }
+      ],
+      "bad": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "step": 3,
+      "id": "topic-12",
+      "white": true,
+      "visibleBars": 4,
+      "references": 2,
+      "bullets": 0,
+      "bars": [
+        {
+          "service": "S3",
+          "platform": "Lambda",
+          "value": 108,
+          "width": 504,
+          "primitive": "write+read"
+        },
+        {
+          "service": "S3",
+          "platform": "EC2",
+          "value": 106,
+          "width": 494.666667,
+          "primitive": "write+read"
+        },
+        {
+          "service": "DynamoDB",
+          "platform": "Lambda",
+          "value": 11,
+          "width": 51.333333,
+          "primitive": "write+read"
+        },
+        {
+          "service": "DynamoDB",
+          "platform": "EC2",
+          "value": 11,
+          "width": 51.333333,
+          "primitive": "write+read"
+        }
+      ],
+      "referenceValues": [
+        {
+          "value": 303,
+          "primitive": "invocation"
+        },
+        {
+          "value": 0.29,
+          "primitive": "round-trip"
+        }
+      ],
+      "bad": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "step": 0,
+      "id": "topic-12",
+      "white": true,
+      "visibleBars": 2,
+      "references": 0,
+      "bullets": 0,
+      "bars": [
+        {
+          "service": "S3",
+          "platform": "Lambda",
+          "value": 108,
+          "width": 504,
+          "primitive": "write+read"
+        },
+        {
+          "service": "S3",
+          "platform": "EC2",
+          "value": 106,
+          "width": 494.666667,
+          "primitive": "write+read"
+        },
+        {
+          "service": "DynamoDB",
+          "platform": "Lambda",
+          "value": 11,
+          "width": 51.333333,
+          "primitive": "write+read"
+        },
+        {
+          "service": "DynamoDB",
+          "platform": "EC2",
+          "value": 11,
+          "width": 51.333333,
+          "primitive": "write+read"
+        }
+      ],
+      "referenceValues": [
+        {
+          "value": 303,
+          "primitive": "invocation"
+        },
+        {
+          "value": 0.29,
+          "primitive": "round-trip"
+        }
+      ],
+      "bad": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "step": 1,
+      "id": "topic-12",
+      "white": true,
+      "visibleBars": 4,
+      "references": 0,
+      "bullets": 0,
+      "bars": [
+        {
+          "service": "S3",
+          "platform": "Lambda",
+          "value": 108,
+          "width": 504,
+          "primitive": "write+read"
+        },
+        {
+          "service": "S3",
+          "platform": "EC2",
+          "value": 106,
+          "width": 494.666667,
+          "primitive": "write+read"
+        },
+        {
+          "service": "DynamoDB",
+          "platform": "Lambda",
+          "value": 11,
+          "width": 51.333333,
+          "primitive": "write+read"
+        },
+        {
+          "service": "DynamoDB",
+          "platform": "EC2",
+          "value": 11,
+          "width": 51.333333,
+          "primitive": "write+read"
+        }
+      ],
+      "referenceValues": [
+        {
+          "value": 303,
+          "primitive": "invocation"
+        },
+        {
+          "value": 0.29,
+          "primitive": "round-trip"
+        }
+      ],
+      "bad": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "step": 2,
+      "id": "topic-12",
+      "white": true,
+      "visibleBars": 4,
+      "references": 2,
+      "bullets": 0,
+      "bars": [
+        {
+          "service": "S3",
+          "platform": "Lambda",
+          "value": 108,
+          "width": 504,
+          "primitive": "write+read"
+        },
+        {
+          "service": "S3",
+          "platform": "EC2",
+          "value": 106,
+          "width": 494.666667,
+          "primitive": "write+read"
+        },
+        {
+          "service": "DynamoDB",
+          "platform": "Lambda",
+          "value": 11,
+          "width": 51.333333,
+          "primitive": "write+read"
+        },
+        {
+          "service": "DynamoDB",
+          "platform": "EC2",
+          "value": 11,
+          "width": 51.333333,
+          "primitive": "write+read"
+        }
+      ],
+      "referenceValues": [
+        {
+          "value": 303,
+          "primitive": "invocation"
+        },
+        {
+          "value": 0.29,
+          "primitive": "round-trip"
+        }
+      ],
+      "bad": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "step": 3,
+      "id": "topic-12",
+      "white": true,
+      "visibleBars": 4,
+      "references": 2,
+      "bullets": 0,
+      "bars": [
+        {
+          "service": "S3",
+          "platform": "Lambda",
+          "value": 108,
+          "width": 504,
+          "primitive": "write+read"
+        },
+        {
+          "service": "S3",
+          "platform": "EC2",
+          "value": 106,
+          "width": 494.666667,
+          "primitive": "write+read"
+        },
+        {
+          "service": "DynamoDB",
+          "platform": "Lambda",
+          "value": 11,
+          "width": 51.333333,
+          "primitive": "write+read"
+        },
+        {
+          "service": "DynamoDB",
+          "platform": "EC2",
+          "value": 11,
+          "width": 51.333333,
+          "primitive": "write+read"
+        }
+      ],
+      "referenceValues": [
+        {
+          "value": 303,
+          "primitive": "invocation"
+        },
+        {
+          "value": 0.29,
+          "primitive": "round-trip"
+        }
+      ],
+      "bad": []
+    }
+  ],
+  "motion": [
+    {
+      "step": 0,
+      "held": 1,
+      "running": 1,
+      "changed": true,
+      "fixed": true
+    },
+    {
+      "step": 1,
+      "held": 1,
+      "running": 1,
+      "changed": true,
+      "fixed": true
+    },
+    {
+      "step": 2,
+      "held": 2,
+      "running": 2,
+      "changed": true,
+      "fixed": true
+    },
+    {
+      "step": 3,
+      "held": 2,
+      "running": 2,
+      "changed": true,
+      "fixed": true
+    }
+  ],
+  "failures": []
+}

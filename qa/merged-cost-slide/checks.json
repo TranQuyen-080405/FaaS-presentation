@@ -1,0 +1,140 @@
+{
+  "states": [
+    {
+      "width": 1280,
+      "k": 0,
+      "panels": [
+        false,
+        false,
+        false
+      ],
+      "bad": [],
+      "stage": -1,
+      "paragraphs": 13,
+      "fragments": 3
+    },
+    {
+      "width": 1280,
+      "k": 1,
+      "panels": [
+        true,
+        false,
+        false
+      ],
+      "bad": [],
+      "stage": 0,
+      "paragraphs": 13,
+      "fragments": 3
+    },
+    {
+      "width": 1280,
+      "k": 2,
+      "panels": [
+        false,
+        true,
+        false
+      ],
+      "bad": [],
+      "stage": 1,
+      "paragraphs": 13,
+      "fragments": 3
+    },
+    {
+      "width": 1280,
+      "k": 3,
+      "panels": [
+        false,
+        false,
+        true
+      ],
+      "bad": [],
+      "stage": 2,
+      "paragraphs": 13,
+      "fragments": 3
+    },
+    {
+      "width": 1920,
+      "k": 0,
+      "panels": [
+        false,
+        false,
+        false
+      ],
+      "bad": [],
+      "stage": -1,
+      "paragraphs": 13,
+      "fragments": 3
+    },
+    {
+      "width": 1920,
+      "k": 1,
+      "panels": [
+        true,
+        false,
+        false
+      ],
+      "bad": [],
+      "stage": 0,
+      "paragraphs": 13,
+      "fragments": 3
+    },
+    {
+      "width": 1920,
+      "k": 2,
+      "panels": [
+        false,
+        true,
+        false
+      ],
+      "bad": [],
+      "stage": 1,
+      "paragraphs": 13,
+      "fragments": 3
+    },
+    {
+      "width": 1920,
+      "k": 3,
+      "panels": [
+        false,
+        false,
+        true
+      ],
+      "bad": [],
+      "stage": 2,
+      "paragraphs": 13,
+      "fragments": 3
+    }
+  ],
+  "motion": [
+    {
+      "k": 0,
+      "held": 0,
+      "packets": 0,
+      "running": 0
+    },
+    {
+      "k": 1,
+      "held": 6,
+      "packets": 3,
+      "running": 6
+    },
+    {
+      "k": 2,
+      "held": 3,
+      "packets": 0,
+      "running": 3
+    },
+    {
+      "k": 3,
+      "held": 10,
+      "packets": 0,
+      "running": 10
+    }
+  ],
+  "print": {
+    "interactive": "none",
+    "columns": 3,
+    "overflow": []
+  },
+  "pdfPages": 25
+}

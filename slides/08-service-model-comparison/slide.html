@@ -1,0 +1,81 @@
+<section class="deck-slide topic-slide" data-animation-version="2" data-visual-kind="diagram" id="topic-08" data-duration="40" aria-labelledby="title-topic-08">
+  <div class="slide-inner">
+    <header><h1 id="title-topic-08">Serverless vs. IaaS &amp; PaaS</h1><p class="lede">PART 02. Cost Analysis &amp; Architectural Trade-offs</p></header>
+    <div class="topic-body"><figure class="topic-visual">
+<svg id="three-service-models" xmlns="http://www.w3.org/2000/svg" width="1152" height="456" viewBox="0 0 1152 456" role="img" aria-labelledby="three-service-models-title three-service-models-desc">
+<title id="three-service-models-title">IaaS, PaaS and FaaS: deployment unit and management responsibilities</title>
+<desc id="three-service-models-desc">Blue identifies developer-managed artifacts and configuration; teal identifies provider-operated layers. IaaS uses a VM and user-managed application, runtime and guest OS above provider infrastructure. PaaS deploys an application onto a managed runtime, OS and infrastructure. FaaS deploys individual functions onto provider-managed runtime and execution environments. This is a conceptual summary of the survey, not a price ranking.</desc>
+<defs><marker id="three-service-models-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10" fill="none" stroke="#64748b" stroke-width="1.5"/></marker></defs>
+<rect width="1152" height="456" fill="#fff" aria-hidden="true"/>
+<path d="M374 4V418M778 4V418" class="model-divider"/>
+<text x="172" y="20" text-anchor="middle" dominant-baseline="central" class="model-text model-title">IaaS</text>
+<text x="172" y="56" text-anchor="middle" dominant-baseline="central" class="model-text unit-label">Deploy: VM / infrastructure</text>
+<text x="576" y="20" text-anchor="middle" dominant-baseline="central" class="model-text model-title">PaaS</text>
+<text x="576" y="56" text-anchor="middle" dominant-baseline="central" class="model-text unit-label">Deploy: application</text>
+<text x="980" y="20" text-anchor="middle" dominant-baseline="central" class="model-text model-title">FaaS</text>
+<text x="980" y="56" text-anchor="middle" dominant-baseline="central" class="model-text unit-label">Deploy: function</text>
+<g class="service-model iaas-model" data-model="IaaS" data-step="0">
+<rect x="16" y="96" width="312" height="178" rx="10" class="owner-boundary developer"/>
+<text x="32" y="114" text-anchor="start" dominant-baseline="central" class="model-text boundary-label developer-ink">VM</text>
+<g class="diagram-unit developer" data-step="0"><rect x="40" y="132" width="264" height="44" rx="8" class="diagram-shape layer-node developer"/>
+<text x="172" y="154" text-anchor="middle" dominant-baseline="central" class="model-text ">Application</text>
+</g>
+<g class="diagram-unit developer" data-step="0"><rect x="40" y="196" width="264" height="44" rx="8" class="diagram-shape layer-node developer"/>
+<text x="172" y="218" text-anchor="middle" dominant-baseline="central" class="model-text small">Runtime + guest OS</text>
+</g>
+<path d="M172 274V308" class="deployment-edge" data-flow="iaas-infrastructure" marker-end="url(#three-service-models-arrow)"/>
+<g class="diagram-unit provider" data-step="0"><rect x="16" y="308" width="312" height="78" rx="8" class="diagram-shape layer-node provider"/>
+<text x="172" y="347" text-anchor="middle" dominant-baseline="central" class="model-text small">Physical infrastructure</text>
+</g>
+<text x="172" y="411" text-anchor="middle" dominant-baseline="central" class="model-text caption">Manage the VM, OS, and runtime</text>
+</g>
+<g class="service-model paas-model fragment" data-model="PaaS" data-step="1" data-fragment-index="0">
+<rect x="420" y="196" width="312" height="190" rx="10" class="owner-boundary provider"/>
+<text x="440" y="212" text-anchor="start" dominant-baseline="central" class="model-text boundary-label provider-ink">Platform</text>
+<path d="M576 176V240" class="deployment-edge" data-flow="paas-deploy" marker-end="url(#three-service-models-arrow)"/>
+<g class="diagram-unit developer" data-step="1"><rect x="420" y="112" width="312" height="64" rx="8" class="diagram-shape layer-node developer"/>
+<text x="576" y="144" text-anchor="middle" dominant-baseline="central" class="model-text ">Application</text>
+</g>
+<g class="diagram-unit provider" data-step="1"><rect x="444" y="240" width="264" height="50" rx="8" class="diagram-shape layer-node provider"/>
+<text x="576" y="265" text-anchor="middle" dominant-baseline="central" class="model-text ">Runtime + OS</text>
+</g>
+<g class="diagram-unit provider" data-step="1"><rect x="444" y="318" width="264" height="50" rx="8" class="diagram-shape layer-node provider"/>
+<text x="576" y="343" text-anchor="middle" dominant-baseline="central" class="model-text ">Infrastructure</text>
+</g>
+<text x="576" y="411" text-anchor="middle" dominant-baseline="central" class="model-text caption">Deploy an app to the platform</text>
+</g>
+<g class="service-model faas-model fragment" data-model="FaaS" data-step="2" data-fragment-index="1">
+<rect x="824" y="196" width="312" height="190" rx="10" class="owner-boundary provider"/>
+<text x="844" y="212" text-anchor="start" dominant-baseline="central" class="model-text boundary-label provider-ink">Platform</text>
+<path d="M871 176V184H980V240" class="deployment-edge" data-flow="faas-deploy-1" marker-end="url(#three-service-models-arrow)"/>
+<g class="diagram-unit developer" data-step="2"><rect x="824" y="112" width="94" height="64" rx="8" class="diagram-shape layer-node developer"/>
+<text x="871" y="144" text-anchor="middle" dominant-baseline="central" class="model-text small">Fn 1</text>
+</g>
+<path d="M980 176V184H980V240" class="deployment-edge" data-flow="faas-deploy-2" marker-end="url(#three-service-models-arrow)"/>
+<g class="diagram-unit developer" data-step="2"><rect x="933" y="112" width="94" height="64" rx="8" class="diagram-shape layer-node developer"/>
+<text x="980" y="144" text-anchor="middle" dominant-baseline="central" class="model-text small">Fn 2</text>
+</g>
+<path d="M1089 176V184H980V240" class="deployment-edge" data-flow="faas-deploy-3" marker-end="url(#three-service-models-arrow)"/>
+<g class="diagram-unit developer" data-step="2"><rect x="1042" y="112" width="94" height="64" rx="8" class="diagram-shape layer-node developer"/>
+<text x="1089" y="144" text-anchor="middle" dominant-baseline="central" class="model-text small">Fn 3</text>
+</g>
+<g class="diagram-unit provider" data-step="2"><rect x="848" y="240" width="264" height="50" rx="8" class="diagram-shape layer-node provider"/>
+<text x="980" y="265" text-anchor="middle" dominant-baseline="central" class="model-text small">Managed runtime</text>
+</g>
+<g class="diagram-unit provider" data-step="2"><rect x="848" y="318" width="264" height="50" rx="8" class="diagram-shape layer-node provider"/>
+<text x="980" y="343" text-anchor="middle" dominant-baseline="central" class="model-text small">Execution environments</text>
+</g>
+<text x="980" y="411" text-anchor="middle" dominant-baseline="central" class="model-text caption">Provider places and scales functions</text>
+</g>
+<rect x="16" y="431" width="18" height="18" rx="3" fill="#2563eb"/>
+<text x="45" y="440" text-anchor="start" dominant-baseline="central" class="model-text legend">Developer</text>
+<rect x="208" y="431" width="18" height="18" rx="3" fill="#0f766e"/>
+<text x="237" y="440" text-anchor="start" dominant-baseline="central" class="model-text legend">Provider</text>
+<g class="model-summary fragment" data-step="3" data-fragment-index="2">
+
+</g></svg>
+</figure></div>
+    <footer class="slide-footer reference-footer"><p class="slide-references"><span class="reference-entry"><a href="https://www.sciencedirect.com/science/article/pii/S2666827026000277" target="_blank" rel="noopener">Emergence of serverless computing in cloud: A state-of-the-art review of challenges and opportunities</a> (2026)</span></p><span class="page-number">{{slide_number}} / {{slide_count}}</span></footer>
+  </div>
+  {{speaker_notes}}
+</section>

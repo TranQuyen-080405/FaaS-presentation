@@ -1,0 +1,122 @@
+[
+  {
+    "cue": "Theo vòng polling: lấy event, gọi handler và gửi kết quả.",
+    "paragraphs": [
+      1
+    ],
+    "focus": ".diagram-model[data-model=\"0\"]",
+    "idle": [
+      {
+        "selector": ".diagram-model[data-model=\"0\"] .diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "poll-event"
+      ],
+      [
+        "poll-call"
+      ],
+      [
+        "poll-return"
+      ],
+      [
+        "poll-result"
+      ]
+    ]
+  },
+  {
+    "cue": "Theo request và response qua HTTP server.",
+    "paragraphs": [
+      2
+    ],
+    "focus": ".diagram-model[data-model=\"1\"]",
+    "idle": [
+      {
+        "selector": ".diagram-model[data-model=\"1\"] .diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "http-event"
+      ],
+      [
+        "http-call"
+      ],
+      [
+        "http-return"
+      ],
+      [
+        "http-result"
+      ]
+    ]
+  },
+  {
+    "cue": "Theo đường execute và output của language runtime.",
+    "paragraphs": [
+      3
+    ],
+    "focus": ".diagram-model[data-model=\"2\"]",
+    "idle": [
+      {
+        "selector": ".diagram-model[data-model=\"2\"] .diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "binary-execute"
+      ],
+      [
+        "binary-output"
+      ]
+    ]
+  },
+  {
+    "cue": "So sánh công việc runtime trong cả ba architecture.",
+    "paragraphs": [
+      4
+    ],
+    "focus": ".diagram-model",
+    "idle": [
+      {
+        "selector": ".diagram-model .diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "poll-event",
+        "http-event",
+        "binary-execute"
+      ],
+      [
+        "poll-call",
+        "http-call"
+      ],
+      [
+        "poll-return",
+        "http-return",
+        "binary-output"
+      ],
+      [
+        "poll-result",
+        "http-result"
+      ]
+    ]
+  }
+]

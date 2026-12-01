@@ -1,0 +1,70 @@
+[
+  {
+    "cue": "Tách initialization khỏi phần user code thực thi.",
+    "paragraphs": [
+      1
+    ],
+    "focus": ".diagram-unit[data-step=\"0\"]",
+    "emphasis": ".point-0",
+    "idle": [
+      {
+        "selector": "[data-billing-span=\"execution\"]",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Đánh dấu khoảng execution time.",
+    "paragraphs": [
+      2
+    ],
+    "focus": ".diagram-unit[data-step=\"1\"]",
+    "emphasis": ".point-0",
+    "idle": [
+      {
+        "selector": "[data-billing-span=\"execution\"]",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Mở rộng đến turnaround time và giải thích kết quả trace.",
+    "paragraphs": [
+      3
+    ],
+    "focus": ".diagram-unit[data-step=\"1\"]",
+    "emphasis": ".point-0",
+    "idle": [
+      {
+        "selector": "[data-billing-span=\"turnaround\"]",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Đặt keep-alive riêng và chốt ý nghĩa đúng của 42,1%.",
+    "paragraphs": [
+      4
+    ],
+    "focus": ".diagram-unit[data-step=\"3\"]",
+    "emphasis": ".point-1",
+    "idle": [
+      {
+        "selector": "[data-billing-span=\"turnaround\"]",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  }
+]

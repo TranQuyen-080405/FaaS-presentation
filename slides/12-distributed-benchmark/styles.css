@@ -1,0 +1,48 @@
+
+.reveal .slides section#topic-12,#topic-12 .slide-inner{background:#fff}
+#topic-12 .topic-body{display:block;height:456px}
+#topic-12 .topic-visual{height:456px}
+#storage-versus-direct .comparison-text{fill:#111827;font:400 22px "Segoe UI",Arial,sans-serif}
+#storage-versus-direct .context{font-size:18px;fill:#64748b}
+#storage-versus-direct .comparison-card{fill:#fff;stroke:#cbd5e1;stroke-width:1.5}
+#storage-versus-direct .card-accent{fill:none;stroke-width:3;stroke-linecap:round}
+#storage-versus-direct .card-accent.storage{stroke:#b26700}
+#storage-versus-direct .card-accent.direct{stroke:#0f766e}
+#storage-versus-direct .case-title{font-size:23px;font-weight:600}
+#storage-versus-direct .method{font-size:18px;fill:#64748b}
+#storage-versus-direct .latency{font-size:36px;font-weight:600}
+#storage-versus-direct .storage{fill:#9a5b00}
+#storage-versus-direct .direct{fill:#0f766e}
+#storage-versus-direct .machine-case{fill:#f3f6fc;stroke:#647fa7;stroke-width:1.5}
+#storage-versus-direct .machine-name{font-size:20px}
+#storage-versus-direct .machine-vent{fill:none;stroke:#94a3b8;stroke-width:1.3}
+#storage-versus-direct .storage-body{fill:#fff8ed;stroke:#b26700;stroke-width:1.6}
+#storage-versus-direct .storage-label{font-size:21px;fill:#9a5b00}
+#storage-versus-direct .communication-edge{fill:none;stroke-width:2;stroke-linejoin:round}
+#storage-versus-direct .communication-edge.storage{stroke:#b26700}
+#storage-versus-direct .communication-edge.direct{stroke:#0f766e}
+#storage-versus-direct .arrow-label{font-size:16px}
+#storage-versus-direct .direct-label{font-size:20px}
+#storage-versus-direct .diagram-caption{font-size:18px;fill:#64748b}
+#storage-versus-direct .evidence{font-size:21px}
+#storage-versus-direct .takeaway{font-size:21px;font-weight:600}
+#storage-versus-direct .ratio{font-size:26px;font-weight:600}
+#storage-versus-direct .ratio-caption{font-size:17px;fill:#64748b}
+#storage-versus-direct .reading-frame{fill:none;stroke:#64748b;stroke-width:1.6;stroke-opacity:0;pointer-events:none}
+#storage-versus-direct .storage-outline{stroke:#b26700}
+#storage-versus-direct .direct-outline{stroke:#0f766e}
+#storage-versus-direct .with-storage .motion-packet{fill:#b26700}
+#storage-versus-direct .without-storage .motion-packet{fill:#0f766e}
+
+#storage-versus-direct .benchmark-strip{fill:#f8fafc;stroke:#e2e8f0;stroke-width:1}
+#storage-versus-direct .benchmark-name{font-size:20px;font-weight:600;fill:#475569}
+
+#storage-versus-direct .bar-context,#storage-versus-direct .bar-guide{font-size:18px;fill:#475569}
+#storage-versus-direct .latency-case{font-size:18px}
+#storage-versus-direct .latency-number{font-size:19px;font-weight:600}
+#storage-versus-direct .latency-tick{font-size:16px;fill:#64748b}
+#storage-versus-direct .latency-grid{fill:none;stroke:#cbd5e1;stroke-width:1;stroke-dasharray:3 4}
+#storage-versus-direct .latency-track{fill:#f1f5f9}
+#storage-versus-direct .latency-bar.storage{fill:#b26700}
+#storage-versus-direct .latency-bar.database{fill:#347fc0}
+#storage-versus-direct .latency-bar.direct{fill:#0f766e}

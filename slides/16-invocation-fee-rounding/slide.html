@@ -1,0 +1,31 @@
+<section class="deck-slide topic-slide billing-merge" id="topic-16" data-animation-version="2" data-visual-kind="chart" data-duration="115" aria-labelledby="title-topic-16">
+<div class="slide-inner">
+<header><h1 id="title-topic-16">Billing Overheads: Fees, Rounding &amp; Cold Starts</h1><p class="lede">PART 02. Cost Analysis &amp; Architectural Trade-offs</p></header>
+<div class="topic-body billing-body">
+<span class="fragment billing-next" data-fragment-index="0" aria-hidden="true"></span>
+<div class="billing-tabs"><span>1. Invocation fees &amp; rounding</span><span class="cold-tab">2. Cold-start billing</span></div>
+<div class="rounding-panel billing-panel">
+<p class="rounding-context">Example: 37 ms execution, 100 ms billing step</p>
+<div class="duration-row"><span>Execution</span><div class="duration-track"><div class="actual-duration" data-ms="37"></div></div><strong>37 ms</strong></div>
+<div class="duration-row"><span>Billable</span><div class="duration-track billable-duration" data-ms="100"><div class="actual-duration" data-ms="37"></div><div class="rounding-extra" data-ms="63"><span>+63 ms</span></div></div><strong>100 ms</strong></div>
+<div class="rounding-calculation"><math xmlns="http://www.w3.org/1998/Math/MathML" aria-label="ceil(37/100) times 100 equals 100 milliseconds"><mrow><mo stretchy="true">⌈</mo><mfrac><mn>37</mn><mn>100</mn></mfrac><mo stretchy="true">⌉</mo><mo>⋅</mo><mn>100</mn><mo>=</mo><mn>100</mn><mtext> ms</mtext></mrow></math><strong>100 / 37 ≈ 2.70×</strong></div>
+<p class="billing-fee">Invocation fees are added to duration charges.</p>
+<p class="rounding-scope">Rounding example only; invocation fees and minimum cutoffs are excluded.</p>
+</div>
+<div class="cold-panel billing-panel">
+<p class="cold-context">Execution time vs. turnaround time</p>
+<svg id="billing-cold-timeline" viewBox="0 0 512 168" width="512" height="168" role="img" aria-labelledby="billing-cold-title billing-cold-desc">
+<title id="billing-cold-title">Cold-start billing intervals</title><desc id="billing-cold-desc">Execution-time billing covers execution only; turnaround-time billing includes initialization and execution. Keep-alive is outside both intervals. Phase widths are schematic, not measured durations.</desc>
+<rect x="1" y="16" width="153" height="46" rx="5" class="timeline-initialization"/><text x="77" y="40">Initialization</text>
+<rect x="154" y="16" width="220" height="46" rx="5" class="timeline-execution"/><text x="264" y="40">Execution</text>
+<rect x="374" y="16" width="137" height="46" rx="5" class="timeline-keepalive"/><text x="442" y="40">Keep-alive</text>
+<path d="M154 79H374M154 73V85M374 73V85" class="billing-span execution-span" data-billing-span="execution"/><text x="264" y="103">Execution time</text>
+<path d="M1 125H374M1 119V131M374 119V131" class="billing-span turnaround-span" data-billing-span="turnaround"/><text x="188" y="151">Turnaround = initialization + execution</text>
+</svg>
+<p class="trace-sample">Huawei trace · 388,955 cold starts</p>
+<div class="trace-evidence"><strong>42.1%</strong><p>Initialization resource-time ≥ all later requests combined in the same sandbox.</p></div>
+</div>
+</div>
+<footer class="slide-footer reference-footer"><p class="slide-references"><span class="reference-entry"><a href="https://dl.acm.org/doi/10.1145/3767295.3769374" target="_blank" rel="noopener">Demystifying Serverless Costs on Public Platforms: Bridging Billing, Architecture, and OS Scheduling</a> (2026)</span><span class="reference-entry"><a href="https://www.sciencedirect.com/science/article/pii/S2666827026000277" target="_blank" rel="noopener">Emergence of serverless computing in cloud: A state-of-the-art review of challenges and opportunities</a> (2026)</span></p><span class="page-number">{{slide_number}} / {{slide_count}}</span></footer></div>
+{{speaker_notes}}
+</section>

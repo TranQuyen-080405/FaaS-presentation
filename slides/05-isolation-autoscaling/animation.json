@@ -1,0 +1,51 @@
+[
+  {
+    "cue": "Một pool ở giữa có A và B; giải thích isolation và việc provider quản lý môi trường.",
+    "paragraphs": [
+      1,
+      2
+    ],
+    "focus": ".sandbox-a,.sandbox-b",
+    "idle": [
+      {
+        "selector": ".sandbox-a>.diagram-shape,.sandbox-b>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 180,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Bấm 1: khung nở ra, C/D hiện và trạng thái Tạo thêm.",
+    "paragraphs": [
+      3
+    ],
+    "focus": ".sandbox",
+    "idle": [
+      {
+        "selector": ".sandbox>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 180,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Bấm 2: khung thu gọn, C/D mờ đi và trạng thái Thu hồi.",
+    "paragraphs": [
+      4
+    ],
+    "focus": ".sandbox",
+    "idle": [
+      {
+        "selector": ".sandbox-a>.diagram-shape,.sandbox-b>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 180,
+        "offset": 0
+      }
+    ]
+  }
+]

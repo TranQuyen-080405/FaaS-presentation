@@ -1,0 +1,149 @@
+{
+  "results": [
+    {
+      "bad": [],
+      "contained": true,
+      "dirs": {
+        "db-write": {
+          "start": {
+            "x": 500,
+            "y": 346
+          },
+          "end": {
+            "x": 500,
+            "y": 402
+          }
+        },
+        "db-read": {
+          "start": {
+            "x": 650,
+            "y": 402
+          },
+          "end": {
+            "x": 650,
+            "y": 346
+          }
+        },
+        "client-read": {
+          "start": {
+            "x": 786,
+            "y": 424
+          },
+          "end": {
+            "x": 776,
+            "y": 24
+          }
+        }
+      }
+    },
+    {
+      "bad": [],
+      "contained": true,
+      "dirs": {
+        "db-write": {
+          "start": {
+            "x": 500,
+            "y": 346
+          },
+          "end": {
+            "x": 500,
+            "y": 402
+          }
+        },
+        "db-read": {
+          "start": {
+            "x": 650,
+            "y": 402
+          },
+          "end": {
+            "x": 650,
+            "y": 346
+          }
+        },
+        "client-read": {
+          "start": {
+            "x": 786,
+            "y": 424
+          },
+          "end": {
+            "x": 776,
+            "y": 24
+          }
+        }
+      }
+    },
+    {
+      "bad": [],
+      "contained": true,
+      "dirs": {
+        "db-write": {
+          "start": {
+            "x": 500,
+            "y": 346
+          },
+          "end": {
+            "x": 500,
+            "y": 402
+          }
+        },
+        "db-read": {
+          "start": {
+            "x": 650,
+            "y": 402
+          },
+          "end": {
+            "x": 650,
+            "y": 346
+          }
+        },
+        "client-read": {
+          "start": {
+            "x": 786,
+            "y": 424
+          },
+          "end": {
+            "x": 776,
+            "y": 24
+          }
+        }
+      }
+    },
+    {
+      "bad": [],
+      "contained": true,
+      "dirs": {
+        "db-write": {
+          "start": {
+            "x": 500,
+            "y": 346
+          },
+          "end": {
+            "x": 500,
+            "y": 402
+          }
+        },
+        "db-read": {
+          "start": {
+            "x": 650,
+            "y": 402
+          },
+          "end": {
+            "x": 650,
+            "y": 346
+          }
+        },
+        "client-read": {
+          "start": {
+            "x": 786,
+            "y": 424
+          },
+          "end": {
+            "x": 776,
+            "y": 24
+          }
+        }
+      }
+    }
+  ],
+  "packets": 3
+}

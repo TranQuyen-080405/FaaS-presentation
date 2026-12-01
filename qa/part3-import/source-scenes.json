@@ -1,0 +1,6361 @@
+{
+  "slides": [
+    {
+      "title": "Limits & Trade-offs",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 583,
+          "h": 296,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "right",
+          "x": 776,
+          "y": 132,
+          "w": 583,
+          "h": 296,
+          "cls": "shape",
+          "html": "",
+          "size": 0,
+          "delay": 120
+        },
+        {
+          "id": "limits",
+          "x": 90,
+          "y": 143,
+          "w": 565,
+          "h": 275,
+          "cls": "white",
+          "html": "Limits",
+          "size": 108
+        },
+        {
+          "id": "tradeoffs",
+          "x": 786,
+          "y": 143,
+          "w": 562,
+          "h": 275,
+          "cls": "white",
+          "html": "Trade-offs",
+          "size": 100,
+          "delay": 110
+        },
+        {
+          "id": "previous-left",
+          "x": 125,
+          "y": 479,
+          "w": 495,
+          "h": 116,
+          "cls": "dark",
+          "html": "from the last<br>part",
+          "size": 54,
+          "delay": 90
+        },
+        {
+          "id": "previous-right",
+          "x": 820,
+          "y": 479,
+          "w": 495,
+          "h": 116,
+          "cls": "dark",
+          "html": "from the last<br>part",
+          "size": 54,
+          "delay": 170
+        }
+      ]
+    },
+    {
+      "title": "What’s next?",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 296,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "future",
+          "x": 110,
+          "y": 137,
+          "w": 1220,
+          "h": 286,
+          "cls": "white",
+          "html": "So, what’s next?",
+          "size": 98
+        },
+        {
+          "id": "from-left",
+          "x": 115,
+          "y": 475,
+          "w": 510,
+          "h": 152,
+          "cls": "dark",
+          "html": "Future of<br>Serverless FaaS?",
+          "size": 54
+        },
+        {
+          "id": "from-right",
+          "x": 815,
+          "y": 475,
+          "w": 510,
+          "h": 152,
+          "cls": "dark",
+          "html": "Next research<br>for engineers?",
+          "size": 54
+        },
+        {
+          "id": "p6",
+          "x": 130,
+          "y": 651,
+          "w": 480,
+          "h": 36,
+          "cls": "muted",
+          "html": "PART 6",
+          "size": 25
+        },
+        {
+          "id": "p7",
+          "x": 830,
+          "y": 651,
+          "w": 480,
+          "h": 36,
+          "cls": "muted",
+          "html": "PART 7",
+          "size": 25
+        }
+      ]
+    },
+    {
+      "title": "UC Berkeley — 2019",
+      "els": [
+        {
+          "id": "main",
+          "x": 446,
+          "y": 67,
+          "w": 548,
+          "h": 138,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "year",
+          "x": 469,
+          "y": 78,
+          "w": 502,
+          "h": 116,
+          "cls": "white",
+          "html": "Back to 2019<br><span style=\"font-size:.76em\">UC Berkeley</span>",
+          "size": 49
+        },
+        {
+          "id": "two",
+          "x": 430,
+          "y": 232,
+          "w": 580,
+          "h": 52,
+          "cls": "muted",
+          "html": "2 papers · 2 perspectives",
+          "size": 32
+        },
+        {
+          "id": "left",
+          "x": -40,
+          "y": 316,
+          "w": 628,
+          "h": 142,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "right",
+          "x": 852,
+          "y": 316,
+          "w": 628,
+          "h": 142,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "left-title",
+          "x": 32,
+          "y": 327,
+          "w": 532,
+          "h": 120,
+          "cls": "white",
+          "html": "Cloud Programming<br>Simplified",
+          "size": 46
+        },
+        {
+          "id": "right-title",
+          "x": 876,
+          "y": 327,
+          "w": 532,
+          "h": 120,
+          "cls": "white",
+          "html": "Serverless<br>Computing",
+          "size": 46
+        },
+        {
+          "id": "left-sub",
+          "x": 46,
+          "y": 480,
+          "w": 506,
+          "h": 150,
+          "cls": "dark",
+          "html": "A Berkeley View on<br><span style=\"color:var(--blue)\">Serverless Computing</span>",
+          "size": 46
+        },
+        {
+          "id": "right-sub",
+          "x": 888,
+          "y": 480,
+          "w": 506,
+          "h": 150,
+          "cls": "dark",
+          "html": "<span style=\"color:var(--blue)\">One Step Forward,</span><br>Two Steps Back",
+          "size": 46
+        },
+        {
+          "id": "versus",
+          "x": 602,
+          "y": 326,
+          "w": 236,
+          "h": 130,
+          "cls": "arrow",
+          "html": "<svg width=\"202\" height=\"100\" viewBox=\"0 0 202 100\" aria-hidden=\"true\"><path fill=\"#282e2f\" d=\"M8 10H46L82 50 46 90H8L45 50ZM194 10H156L120 50 156 90H194L157 50Z\"/></svg>",
+          "size": 40
+        },
+        {
+          "id": "left-label",
+          "x": 75,
+          "y": 655,
+          "w": 448,
+          "h": 34,
+          "cls": "muted",
+          "html": "THE VISION",
+          "size": 21
+        },
+        {
+          "id": "right-label",
+          "x": 915,
+          "y": 655,
+          "w": 448,
+          "h": 34,
+          "cls": "muted",
+          "html": "THE CRITIQUE",
+          "size": 21
+        }
+      ],
+      "sources": [
+        "vision",
+        "critique"
+      ]
+    },
+    {
+      "title": "The vision",
+      "els": [
+        {
+          "id": "left",
+          "x": -42,
+          "y": 218,
+          "w": 615,
+          "h": 495,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "main",
+          "x": 584,
+          "y": 58,
+          "w": 896,
+          "h": 130,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "left-title",
+          "x": 608,
+          "y": 65,
+          "w": 805,
+          "h": 117,
+          "cls": "white",
+          "html": "Cloud Programming Simplified:<br>A Berkeley View on Serverless Computing",
+          "size": 37,
+          "align": "center"
+        },
+        {
+          "id": "paper-vision",
+          "x": 84,
+          "y": 260,
+          "w": 520,
+          "h": 437,
+          "cls": "paper",
+          "html": "<img alt=\"Original research paper excerpt supplied by the presenter\" src=\"assets/part3-papers/vision.png\">",
+          "size": 0
+        },
+        {
+          "id": "cite-vision",
+          "x": 84,
+          "y": 712,
+          "w": 552,
+          "h": 28,
+          "cls": "source",
+          "html": "<a href=\"https://www2.eecs.berkeley.edu/Pubs/TechRpts/2019/EECS-2019-3.html\" target=\"_blank\" rel=\"noopener\">[1] Jonas et al. · Berkeley Technical Report, 2019 ↗</a>",
+          "size": 0
+        },
+        {
+          "id": "vision-line",
+          "x": 645,
+          "y": 277,
+          "w": 710,
+          "h": 310,
+          "cls": "dark",
+          "html": "The <span style=\"color:var(--blue)\">default</span><br>computing model<br>of the cloud era.",
+          "size": 62
+        },
+        {
+          "id": "prediction",
+          "x": 705,
+          "y": 626,
+          "w": 590,
+          "h": 40,
+          "cls": "muted",
+          "html": "A vision proposed in 2019",
+          "size": 25
+        }
+      ],
+      "sources": [
+        "vision"
+      ]
+    },
+    {
+      "title": "Abstraction",
+      "els": [
+        {
+          "id": "left",
+          "x": -42,
+          "y": 218,
+          "w": 615,
+          "h": 495,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "main",
+          "x": 584,
+          "y": 58,
+          "w": 896,
+          "h": 130,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "left-title",
+          "x": 608,
+          "y": 65,
+          "w": 805,
+          "h": 117,
+          "cls": "white",
+          "html": "Cloud Programming Simplified:<br>A Berkeley View on Serverless Computing",
+          "size": 37,
+          "align": "center"
+        },
+        {
+          "id": "paper-vision",
+          "x": 84,
+          "y": 260,
+          "w": 520,
+          "h": 437,
+          "cls": "paper",
+          "html": "<img alt=\"Original research paper excerpt supplied by the presenter\" src=\"assets/part3-papers/vision.png\">",
+          "size": 0
+        },
+        {
+          "id": "cite-vision",
+          "x": 84,
+          "y": 712,
+          "w": 552,
+          "h": 28,
+          "cls": "source",
+          "html": "<a href=\"https://www2.eecs.berkeley.edu/Pubs/TechRpts/2019/EECS-2019-3.html\" target=\"_blank\" rel=\"noopener\">[1] Jonas et al. · Berkeley Technical Report, 2019 ↗</a>",
+          "size": 0
+        },
+        {
+          "id": "analogy-label",
+          "x": 657,
+          "y": 220,
+          "w": 704,
+          "h": 45,
+          "cls": "muted",
+          "html": "A leap in abstraction",
+          "size": 29
+        },
+        {
+          "id": "serverful",
+          "x": 647,
+          "y": 302,
+          "w": 335,
+          "h": 90,
+          "cls": "dark",
+          "html": "Serverful",
+          "size": 55
+        },
+        {
+          "id": "assembly",
+          "x": 1034,
+          "y": 302,
+          "w": 350,
+          "h": 90,
+          "cls": "dark",
+          "html": "Assembly",
+          "size": 55
+        },
+        {
+          "id": "down1",
+          "x": 712,
+          "y": 405,
+          "w": 205,
+          "h": 108,
+          "cls": "arrow",
+          "html": "↓",
+          "size": 100,
+          "delay": 100
+        },
+        {
+          "id": "down2",
+          "x": 1105,
+          "y": 405,
+          "w": 205,
+          "h": 108,
+          "cls": "arrow",
+          "html": "↓",
+          "size": 100,
+          "delay": 150
+        },
+        {
+          "id": "equiv",
+          "x": 972,
+          "y": 411,
+          "w": 80,
+          "h": 98,
+          "cls": "arrow",
+          "html": "≈",
+          "size": 76
+        },
+        {
+          "id": "serverless",
+          "x": 639,
+          "y": 538,
+          "w": 351,
+          "h": 100,
+          "cls": "blueText",
+          "html": "Serverless",
+          "size": 55,
+          "delay": 180
+        },
+        {
+          "id": "higher",
+          "x": 1020,
+          "y": 530,
+          "w": 371,
+          "h": 116,
+          "cls": "blueText",
+          "html": "High-level<br>language",
+          "size": 52,
+          "delay": 230
+        }
+      ],
+      "sources": [
+        "vision"
+      ]
+    },
+    {
+      "title": "Two perspectives",
+      "els": [
+        {
+          "id": "main",
+          "x": 446,
+          "y": 67,
+          "w": 548,
+          "h": 138,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "year",
+          "x": 469,
+          "y": 78,
+          "w": 502,
+          "h": 116,
+          "cls": "white",
+          "html": "Back to 2019<br><span style=\"font-size:.76em\">UC Berkeley</span>",
+          "size": 49
+        },
+        {
+          "id": "two",
+          "x": 430,
+          "y": 232,
+          "w": 580,
+          "h": 52,
+          "cls": "muted",
+          "html": "2 papers · 2 perspectives",
+          "size": 32
+        },
+        {
+          "id": "left",
+          "x": -40,
+          "y": 316,
+          "w": 628,
+          "h": 142,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "right",
+          "x": 852,
+          "y": 316,
+          "w": 628,
+          "h": 142,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "left-title",
+          "x": 32,
+          "y": 327,
+          "w": 532,
+          "h": 120,
+          "cls": "white",
+          "html": "Cloud Programming<br>Simplified",
+          "size": 46
+        },
+        {
+          "id": "right-title",
+          "x": 876,
+          "y": 327,
+          "w": 532,
+          "h": 120,
+          "cls": "white",
+          "html": "Serverless<br>Computing",
+          "size": 46
+        },
+        {
+          "id": "left-sub",
+          "x": 46,
+          "y": 480,
+          "w": 506,
+          "h": 150,
+          "cls": "dark",
+          "html": "A Berkeley View on<br><span style=\"color:var(--blue)\">Serverless Computing</span>",
+          "size": 46
+        },
+        {
+          "id": "right-sub",
+          "x": 888,
+          "y": 480,
+          "w": 506,
+          "h": 150,
+          "cls": "dark",
+          "html": "<span style=\"color:var(--blue)\">One Step Forward,</span><br>Two Steps Back",
+          "size": 46
+        },
+        {
+          "id": "versus",
+          "x": 602,
+          "y": 326,
+          "w": 236,
+          "h": 130,
+          "cls": "arrow",
+          "html": "<svg width=\"202\" height=\"100\" viewBox=\"0 0 202 100\" aria-hidden=\"true\"><path fill=\"#282e2f\" d=\"M8 10H46L82 50 46 90H8L45 50ZM194 10H156L120 50 156 90H194L157 50Z\"/></svg>",
+          "size": 40
+        },
+        {
+          "id": "left-label",
+          "x": 75,
+          "y": 655,
+          "w": 448,
+          "h": 34,
+          "cls": "muted",
+          "html": "THE VISION",
+          "size": 21
+        },
+        {
+          "id": "right-label",
+          "x": 915,
+          "y": 655,
+          "w": 448,
+          "h": 34,
+          "cls": "muted",
+          "html": "THE CRITIQUE",
+          "size": 21
+        }
+      ],
+      "sources": [
+        "vision",
+        "critique"
+      ]
+    },
+    {
+      "title": "The critique",
+      "els": [
+        {
+          "id": "right",
+          "x": -42,
+          "y": 218,
+          "w": 615,
+          "h": 495,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "main",
+          "x": 584,
+          "y": 58,
+          "w": 896,
+          "h": 130,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "right-title",
+          "x": 608,
+          "y": 65,
+          "w": 805,
+          "h": 117,
+          "cls": "white",
+          "html": "Serverless Computing:<br>One Step Forward, Two Steps Back",
+          "size": 37,
+          "align": "center"
+        },
+        {
+          "id": "paper-critique",
+          "x": 84,
+          "y": 260,
+          "w": 520,
+          "h": 437,
+          "cls": "paper",
+          "html": "<img alt=\"Original research paper excerpt supplied by the presenter\" src=\"assets/part3-papers/critique.png\">",
+          "size": 0
+        },
+        {
+          "id": "cite-critique",
+          "x": 84,
+          "y": 712,
+          "w": 552,
+          "h": 28,
+          "cls": "source",
+          "html": "<a href=\"https://arxiv.org/abs/1812.03651\" target=\"_blank\" rel=\"noopener\">[2] Hellerstein et al. · CIDR 2019 (preprint 2018) ↗</a>",
+          "size": 0
+        },
+        {
+          "id": "critique-arrow",
+          "x": 626,
+          "y": 384,
+          "w": 88,
+          "h": 98,
+          "cls": "arrow",
+          "html": "→",
+          "size": 69
+        },
+        {
+          "id": "critique-line",
+          "x": 728,
+          "y": 297,
+          "w": 632,
+          "h": 240,
+          "cls": "dark",
+          "html": "<span style=\"color:var(--blue);text-decoration:underline;text-underline-offset:10px\">Bottlenecks</span><br>of the Serverless<br>model.",
+          "size": 61
+        },
+        {
+          "id": "critique-sub",
+          "x": 747,
+          "y": 584,
+          "w": 595,
+          "h": 55,
+          "cls": "muted",
+          "html": "What still holds it back?",
+          "size": 30
+        }
+      ],
+      "sources": [
+        "critique"
+      ]
+    },
+    {
+      "title": "Another question",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 296,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "question",
+          "x": 110,
+          "y": 137,
+          "w": 1220,
+          "h": 286,
+          "cls": "white",
+          "html": "Another question?",
+          "size": 94
+        },
+        {
+          "id": "evolve",
+          "x": 180,
+          "y": 479,
+          "w": 1080,
+          "h": 166,
+          "cls": "dark",
+          "html": "How must Serverless evolve<br>to realize its potential?",
+          "size": 62
+        }
+      ]
+    },
+    {
+      "title": "Stateless",
+      "stateful": true,
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 235,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "stateless",
+          "x": 110,
+          "y": 137,
+          "w": 1220,
+          "h": 225,
+          "cls": "white",
+          "html": "Stateless!",
+          "size": 94
+        },
+        {
+          "id": "function",
+          "x": 151,
+          "y": 438,
+          "w": 314,
+          "h": 212,
+          "cls": "node",
+          "html": "<svg viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"7\" y=\"7\" width=\"50\" height=\"50\" rx=\"11\"/><path d=\"M37 17H29c-5 0-7 4-7 9v3h-5m5 0h14m-14 0v17c0 5-3 7-8 7\"/><path d=\"m40 37 10 9m0-9-10 9\"/></svg><span>Function</span><small>Across invocations</small>",
+          "size": 38
+        },
+        {
+          "id": "storage",
+          "x": 975,
+          "y": 438,
+          "w": 314,
+          "h": 212,
+          "cls": "node",
+          "html": "<svg viewBox=\"0 0 64 64\" aria-hidden=\"true\"><ellipse cx=\"32\" cy=\"15\" rx=\"22\" ry=\"8\"/><path d=\"M10 15v33c0 5 10 9 22 9s22-4 22-9V15M10 31c0 5 10 9 22 9s22-4 22-9\"/></svg><span>External storage</span><small>Persistent state</small>",
+          "size": 34
+        },
+        {
+          "id": "network",
+          "x": 487,
+          "y": 474,
+          "w": 466,
+          "h": 117,
+          "cls": "net",
+          "html": "<svg viewBox=\"0 0 360 100\" aria-hidden=\"true\"><path class=\"track\" d=\"M15 28H345M345 72H15\"/><path d=\"m336 20 9 8-9 8M24 64l-9 8 9 8\" fill=\"none\" stroke=\"#006199\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle class=\"pulse\" cx=\"180\" cy=\"50\" r=\"13\"/><circle class=\"packet\" cx=\"15\" cy=\"28\" r=\"6\"/><circle class=\"packet back\" cx=\"345\" cy=\"72\" r=\"6\"/><circle class=\"packet extra\" cx=\"15\" cy=\"28\" r=\"6\" style=\"animation-delay:-.5s\"/><circle class=\"packet extra\" cx=\"15\" cy=\"28\" r=\"6\" style=\"animation-delay:-1s\"/><circle class=\"packet back extra\" cx=\"345\" cy=\"72\" r=\"6\" style=\"animation-delay:-.45s\"/><circle class=\"packet back extra\" cx=\"345\" cy=\"72\" r=\"6\" style=\"animation-delay:-.95s\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "network-label",
+          "x": 496,
+          "y": 430,
+          "w": 448,
+          "h": 35,
+          "cls": "muted",
+          "html": "Network",
+          "size": 25
+        },
+        {
+          "id": "write",
+          "x": 507,
+          "y": 460,
+          "w": 426,
+          "h": 32,
+          "cls": "blueText",
+          "html": "Write",
+          "size": 23
+        },
+        {
+          "id": "read",
+          "x": 507,
+          "y": 583,
+          "w": 426,
+          "h": 32,
+          "cls": "blueText",
+          "html": "Read",
+          "size": 23
+        },
+        {
+          "id": "reuse",
+          "x": 252,
+          "y": 696,
+          "w": 936,
+          "h": 68,
+          "cls": "dark",
+          "html": "Need to reuse data? Access external storage.",
+          "size": 41
+        }
+      ]
+    },
+    {
+      "title": "Network bottleneck",
+      "stateful": true,
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 235,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "stateless",
+          "x": 110,
+          "y": 137,
+          "w": 1220,
+          "h": 225,
+          "cls": "white",
+          "html": "Stateless!",
+          "size": 94
+        },
+        {
+          "id": "function",
+          "x": 151,
+          "y": 438,
+          "w": 314,
+          "h": 212,
+          "cls": "node",
+          "html": "<svg viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"7\" y=\"7\" width=\"50\" height=\"50\" rx=\"11\"/><path d=\"M37 17H29c-5 0-7 4-7 9v3h-5m5 0h14m-14 0v17c0 5-3 7-8 7\"/><path d=\"m40 37 10 9m0-9-10 9\"/></svg><span>Function</span><small>Across invocations</small>",
+          "size": 38
+        },
+        {
+          "id": "storage",
+          "x": 975,
+          "y": 438,
+          "w": 314,
+          "h": 212,
+          "cls": "node",
+          "html": "<svg viewBox=\"0 0 64 64\" aria-hidden=\"true\"><ellipse cx=\"32\" cy=\"15\" rx=\"22\" ry=\"8\"/><path d=\"M10 15v33c0 5 10 9 22 9s22-4 22-9V15M10 31c0 5 10 9 22 9s22-4 22-9\"/></svg><span>External storage</span><small>Persistent state</small>",
+          "size": 34
+        },
+        {
+          "id": "network",
+          "x": 487,
+          "y": 474,
+          "w": 466,
+          "h": 117,
+          "cls": "net busy",
+          "html": "<svg viewBox=\"0 0 360 100\" aria-hidden=\"true\"><path class=\"track\" d=\"M15 28H345M345 72H15\"/><path d=\"m336 20 9 8-9 8M24 64l-9 8 9 8\" fill=\"none\" stroke=\"#006199\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle class=\"pulse\" cx=\"180\" cy=\"50\" r=\"13\"/><circle class=\"packet\" cx=\"15\" cy=\"28\" r=\"6\"/><circle class=\"packet back\" cx=\"345\" cy=\"72\" r=\"6\"/><circle class=\"packet extra\" cx=\"15\" cy=\"28\" r=\"6\" style=\"animation-delay:-.5s\"/><circle class=\"packet extra\" cx=\"15\" cy=\"28\" r=\"6\" style=\"animation-delay:-1s\"/><circle class=\"packet back extra\" cx=\"345\" cy=\"72\" r=\"6\" style=\"animation-delay:-.45s\"/><circle class=\"packet back extra\" cx=\"345\" cy=\"72\" r=\"6\" style=\"animation-delay:-.95s\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "network-label",
+          "x": 496,
+          "y": 430,
+          "w": 448,
+          "h": 35,
+          "cls": "muted",
+          "html": "Network",
+          "size": 25
+        },
+        {
+          "id": "write",
+          "x": 507,
+          "y": 460,
+          "w": 426,
+          "h": 32,
+          "cls": "blueText",
+          "html": "Write",
+          "size": 23
+        },
+        {
+          "id": "read",
+          "x": 507,
+          "y": 583,
+          "w": 426,
+          "h": 32,
+          "cls": "blueText",
+          "html": "Read",
+          "size": 23
+        },
+        {
+          "id": "bottleneck",
+          "x": 568,
+          "y": 630,
+          "w": 304,
+          "h": 49,
+          "cls": "miniPill",
+          "html": "NETWORK BOTTLENECK",
+          "size": 0
+        },
+        {
+          "id": "bottleneck-caption",
+          "x": 218,
+          "y": 701,
+          "w": 1004,
+          "h": 65,
+          "cls": "dark",
+          "html": "Repeated transfers → higher overhead",
+          "size": 44
+        }
+      ]
+    },
+    {
+      "title": "Solution",
+      "topic": "Stateful & Data-centric Serverless",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 270,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 110,
+          "y": 142,
+          "w": 1220,
+          "h": 250,
+          "cls": "white",
+          "html": "Solution",
+          "size": 88
+        },
+        {
+          "id": "solution",
+          "x": 110,
+          "y": 450,
+          "w": 1220,
+          "h": 180,
+          "cls": "dark",
+          "html": "Move data closer!",
+          "size": 69
+        }
+      ],
+      "sources": [
+        "rt"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    {
+      "title": "RTSFaaS",
+      "topic": "Stateful & Data-centric Serverless",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": -36,
+          "y": 233,
+          "w": 620,
+          "h": 480,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title-bg",
+          "x": 590,
+          "y": 65,
+          "w": 850,
+          "h": 125,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title",
+          "x": 610,
+          "y": 73,
+          "w": 810,
+          "h": 109,
+          "cls": "white",
+          "html": "2025: RTSFaaS<br>New approach",
+          "size": 46
+        },
+        {
+          "id": "paper-sub",
+          "x": 610,
+          "y": 202,
+          "w": 810,
+          "h": 50,
+          "cls": "dark",
+          "html": "Affinity-aware leasing · RDMA",
+          "size": 32
+        },
+        {
+          "id": "paper-rt",
+          "x": 70,
+          "y": 281,
+          "w": 535,
+          "h": 405,
+          "cls": "paper",
+          "html": "<img alt=\"Original research paper excerpt supplied by the presenter\" src=\"assets/part3-papers/rt.png\">",
+          "size": 0
+        },
+        {
+          "id": "paper-point",
+          "x": 655,
+          "y": 296,
+          "w": 690,
+          "h": 345,
+          "cls": "dark",
+          "html": "Worker-local cache<br><br>Two key mechanisms",
+          "size": 58
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "<a href=\"https://www.usenix.org/conference/atc25/presentation/zhao-jianjun\" target=\"_blank\" rel=\"noopener\">[3] Zhao et al. · USENIX ATC 2025 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "rt"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    {
+      "title": "RDMA",
+      "topic": "Stateful & Data-centric Serverless",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": -35,
+          "y": 278,
+          "w": 625,
+          "h": 429,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "mechanism",
+          "x": 20,
+          "y": 294,
+          "w": 550,
+          "h": 394,
+          "cls": "white",
+          "html": "Remote<br>Direct<br>Memory<br>Access",
+          "size": 78
+        },
+        {
+          "id": "paper-title-bg",
+          "x": 820,
+          "y": 65,
+          "w": 620,
+          "h": 125,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title",
+          "x": 835,
+          "y": 73,
+          "w": 590,
+          "h": 109,
+          "cls": "white",
+          "html": "2025: RTSFaaS<br>New approach",
+          "size": 47
+        },
+        {
+          "id": "paper-sub",
+          "x": 775,
+          "y": 203,
+          "w": 645,
+          "h": 47,
+          "cls": "dark",
+          "html": "Affinity-aware leasing · RDMA",
+          "size": 31
+        },
+        {
+          "id": "rdma-desc",
+          "x": 650,
+          "y": 275,
+          "w": 730,
+          "h": 125,
+          "cls": "dark",
+          "html": "Direct memory-to-memory access",
+          "size": 48
+        },
+        {
+          "id": "mem0",
+          "x": 680,
+          "y": 465,
+          "w": 250,
+          "h": 138,
+          "cls": "soft",
+          "html": "RAM A",
+          "size": 42,
+          "delay": 0
+        },
+        {
+          "id": "mem1",
+          "x": 1120,
+          "y": 465,
+          "w": 250,
+          "h": 138,
+          "cls": "soft",
+          "html": "RAM B",
+          "size": 42,
+          "delay": 0
+        },
+        {
+          "id": "rdma-link",
+          "x": 932,
+          "y": 500,
+          "w": 185,
+          "h": 65,
+          "cls": "arrow-svg",
+          "html": "<svg viewBox=\"0 0 300 70\" preserveAspectRatio=\"none\"><path d=\"M12 35H285M285 35l-20 -14M285 35l-20 14\"/><circle r=\"6\" cy=\"35\"><animate attributeName=\"cx\" values=\"12;285\" dur=\"1.7s\" repeatCount=\"indefinite\"/></circle></svg>",
+          "size": 0
+        },
+        {
+          "id": "rdma-note",
+          "x": 640,
+          "y": 625,
+          "w": 755,
+          "h": 58,
+          "cls": "blueText",
+          "html": "Bypasses remote CPU / OS data path",
+          "size": 30
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "Mechanism · conceptual diagram · <a href=\"https://www.usenix.org/conference/atc25/presentation/zhao-jianjun\" target=\"_blank\" rel=\"noopener\">[3] Zhao et al. · USENIX ATC 2025 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "rt"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    {
+      "title": "Affinity-aware leasing",
+      "topic": "Stateful & Data-centric Serverless",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": -35,
+          "y": 278,
+          "w": 625,
+          "h": 429,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "mechanism",
+          "x": 20,
+          "y": 294,
+          "w": 550,
+          "h": 394,
+          "cls": "white",
+          "html": "Affinity-<br>aware<br>leasing",
+          "size": 78
+        },
+        {
+          "id": "paper-title-bg",
+          "x": 820,
+          "y": 65,
+          "w": 620,
+          "h": 125,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title",
+          "x": 835,
+          "y": 73,
+          "w": 590,
+          "h": 109,
+          "cls": "white",
+          "html": "2025: RTSFaaS<br>New approach",
+          "size": 47
+        },
+        {
+          "id": "paper-sub",
+          "x": 775,
+          "y": 203,
+          "w": 645,
+          "h": 47,
+          "cls": "dark",
+          "html": "Affinity-aware leasing · RDMA",
+          "size": 31
+        },
+        {
+          "id": "aff-desc",
+          "x": 644,
+          "y": 277,
+          "w": 730,
+          "h": 115,
+          "cls": "dark",
+          "html": "Scheduling meets<br>data locality",
+          "size": 48
+        },
+        {
+          "id": "nodeA",
+          "x": 660,
+          "y": 465,
+          "w": 265,
+          "h": 150,
+          "cls": "tile",
+          "html": "<strong>Worker 1</strong><small>Cache A · lease</small>",
+          "size": 38,
+          "delay": 0
+        },
+        {
+          "id": "nodeB",
+          "x": 1110,
+          "y": 465,
+          "w": 265,
+          "h": 150,
+          "cls": "soft",
+          "html": "<strong>Worker 2</strong><small>Request A</small>",
+          "size": 38,
+          "delay": 0
+        },
+        {
+          "id": "aff-link",
+          "x": 925,
+          "y": 505,
+          "w": 185,
+          "h": 65,
+          "cls": "arrow-svg",
+          "html": "<svg viewBox=\"0 0 300 70\" preserveAspectRatio=\"none\"><path d=\"M12 35H285M12 35l20 -14M12 35l20 14\"/><circle r=\"6\" cy=\"35\"><animate attributeName=\"cx\" values=\"285;12\" dur=\"1.7s\" repeatCount=\"indefinite\"/></circle></svg>",
+          "size": 0
+        },
+        {
+          "id": "aff-note",
+          "x": 650,
+          "y": 635,
+          "w": 740,
+          "h": 48,
+          "cls": "blueText",
+          "html": "Prefer workers with strong data affinity",
+          "size": 29
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "Mechanism · conceptual diagram · <a href=\"https://www.usenix.org/conference/atc25/presentation/zhao-jianjun\" target=\"_blank\" rel=\"noopener\">[3] Zhao et al. · USENIX ATC 2025 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "rt"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    {
+      "title": "Higher throughput",
+      "topic": "Stateful & Data-centric Serverless",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 270,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 110,
+          "y": 142,
+          "w": 1220,
+          "h": 250,
+          "cls": "white",
+          "html": "Higher throughput",
+          "size": 83
+        },
+        {
+          "id": "metric0",
+          "x": 100,
+          "y": 430,
+          "w": 550,
+          "h": 138,
+          "cls": "blueText",
+          "html": "5×",
+          "size": 122
+        },
+        {
+          "id": "metric1",
+          "x": 790,
+          "y": 430,
+          "w": 550,
+          "h": 138,
+          "cls": "blueText",
+          "html": "20×",
+          "size": 122
+        },
+        {
+          "id": "label0",
+          "x": 100,
+          "y": 572,
+          "w": 550,
+          "h": 90,
+          "cls": "dark",
+          "html": "vs. Boki",
+          "size": 43
+        },
+        {
+          "id": "label1",
+          "x": 790,
+          "y": 572,
+          "w": 550,
+          "h": 90,
+          "cls": "dark",
+          "html": "vs. Beldi",
+          "size": 43
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "Up to · reported experiment · <a href=\"https://www.usenix.org/conference/atc25/presentation/zhao-jianjun\" target=\"_blank\" rel=\"noopener\">[3] Zhao et al. · USENIX ATC 2025 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "rt"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    {
+      "title": "Towards stateful serverless",
+      "topic": "Stateful & Data-centric Serverless",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 270,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 110,
+          "y": 142,
+          "w": 1220,
+          "h": 250,
+          "cls": "white",
+          "html": "Towards stateful serverless",
+          "size": 80
+        },
+        {
+          "id": "left-point",
+          "x": 92,
+          "y": 458,
+          "w": 590,
+          "h": 204,
+          "cls": "dark",
+          "html": "Stateless",
+          "size": 55
+        },
+        {
+          "id": "right-point",
+          "x": 758,
+          "y": 458,
+          "w": 590,
+          "h": 204,
+          "cls": "dark",
+          "html": "Stateful",
+          "size": 55
+        },
+        {
+          "id": "state-l",
+          "x": 95,
+          "y": 608,
+          "w": 580,
+          "h": 53,
+          "cls": "muted",
+          "html": "Function → Remote state",
+          "size": 32
+        },
+        {
+          "id": "state-r",
+          "x": 755,
+          "y": 608,
+          "w": 580,
+          "h": 53,
+          "cls": "blueText",
+          "html": "Function + efficient state access",
+          "size": 32
+        }
+      ],
+      "sources": [
+        "rt"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    {
+      "title": "FaaS built on K8s",
+      "topic": "Specialized Serverless Runtime",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 270,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 110,
+          "y": 142,
+          "w": 1220,
+          "h": 250,
+          "cls": "white",
+          "html": "FaaS built on K8s",
+          "size": 88
+        },
+        {
+          "id": "left-point",
+          "x": 92,
+          "y": 458,
+          "w": 590,
+          "h": 204,
+          "cls": "dark",
+          "html": "Designed for<br>long-running<br>applications",
+          "size": 55
+        },
+        {
+          "id": "right-point",
+          "x": 758,
+          "y": 458,
+          "w": 590,
+          "h": 204,
+          "cls": "dark",
+          "html": "Complex,<br>multi-layered<br>abstractions",
+          "size": 55
+        },
+        {
+          "id": "arrow",
+          "x": 660,
+          "y": 516,
+          "w": 120,
+          "h": 75,
+          "cls": "arrow",
+          "html": "→",
+          "size": 74
+        }
+      ],
+      "sources": [],
+      "compare": "k8s",
+      "context": ""
+    },
+    {
+      "title": "Short-lived functions",
+      "topic": "Specialized Serverless Runtime",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 270,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 110,
+          "y": 142,
+          "w": 1220,
+          "h": 250,
+          "cls": "white",
+          "html": "FaaS built on K8s",
+          "size": 88
+        },
+        {
+          "id": "life-head",
+          "x": 105,
+          "y": 430,
+          "w": 1230,
+          "h": 65,
+          "cls": "dark",
+          "html": "While FaaS: frequent arrivals and exits",
+          "size": 46
+        },
+        {
+          "id": "life-label0",
+          "x": 250,
+          "y": 502,
+          "w": 180,
+          "h": 34,
+          "cls": "dark",
+          "html": "Function A",
+          "size": 23
+        },
+        {
+          "id": "life-track0",
+          "x": 440,
+          "y": 509,
+          "w": 700,
+          "h": 19,
+          "cls": "bartrack",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "life-bar0",
+          "x": 440,
+          "y": 509,
+          "w": 110,
+          "h": 19,
+          "cls": "timebar",
+          "html": "",
+          "size": 0,
+          "delay": 0
+        },
+        {
+          "id": "life-label1",
+          "x": 250,
+          "y": 543,
+          "w": 180,
+          "h": 34,
+          "cls": "dark",
+          "html": "Function B",
+          "size": 23
+        },
+        {
+          "id": "life-track1",
+          "x": 440,
+          "y": 550,
+          "w": 700,
+          "h": 19,
+          "cls": "bartrack",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "life-bar1",
+          "x": 579,
+          "y": 550,
+          "w": 110,
+          "h": 19,
+          "cls": "timebar",
+          "html": "",
+          "size": 0,
+          "delay": 120
+        },
+        {
+          "id": "life-label2",
+          "x": 250,
+          "y": 584,
+          "w": 180,
+          "h": 34,
+          "cls": "dark",
+          "html": "Function C",
+          "size": 23
+        },
+        {
+          "id": "life-track2",
+          "x": 440,
+          "y": 591,
+          "w": 700,
+          "h": 19,
+          "cls": "bartrack",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "life-bar2",
+          "x": 718,
+          "y": 591,
+          "w": 110,
+          "h": 19,
+          "cls": "timebar",
+          "html": "",
+          "size": 0,
+          "delay": 240
+        },
+        {
+          "id": "life-label3",
+          "x": 250,
+          "y": 625,
+          "w": 180,
+          "h": 34,
+          "cls": "dark",
+          "html": "Function D",
+          "size": 23
+        },
+        {
+          "id": "life-track3",
+          "x": 440,
+          "y": 632,
+          "w": 700,
+          "h": 19,
+          "cls": "bartrack",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "life-bar3",
+          "x": 857,
+          "y": 632,
+          "w": 110,
+          "h": 19,
+          "cls": "timebar",
+          "html": "",
+          "size": 0,
+          "delay": 360
+        },
+        {
+          "id": "life-label4",
+          "x": 250,
+          "y": 666,
+          "w": 180,
+          "h": 34,
+          "cls": "dark",
+          "html": "Function E",
+          "size": 23
+        },
+        {
+          "id": "life-track4",
+          "x": 440,
+          "y": 673,
+          "w": 700,
+          "h": 19,
+          "cls": "bartrack",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "life-bar4",
+          "x": 996,
+          "y": 673,
+          "w": 110,
+          "h": 19,
+          "cls": "timebar",
+          "html": "",
+          "size": 0,
+          "delay": 480
+        },
+        {
+          "id": "caption",
+          "x": 100,
+          "y": 735,
+          "w": 1240,
+          "h": 33,
+          "cls": "muted",
+          "html": "Earlier                                 Time →                                  Later",
+          "size": 23
+        }
+      ],
+      "sources": [],
+      "compare": "k8s",
+      "context": ""
+    },
+    {
+      "title": "Orchestration bottleneck",
+      "topic": "Specialized Serverless Runtime",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 270,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 110,
+          "y": 142,
+          "w": 1220,
+          "h": 250,
+          "cls": "white",
+          "html": "FaaS built on K8s",
+          "size": 88
+        },
+        {
+          "id": "orchestrate",
+          "x": 110,
+          "y": 461,
+          "w": 1220,
+          "h": 180,
+          "cls": "dark",
+          "html": "Orchestration latency<br>& cold start bursts",
+          "size": 66
+        }
+      ],
+      "sources": [],
+      "compare": "k8s",
+      "context": ""
+    },
+    {
+      "title": "Dirigent",
+      "topic": "Specialized Serverless Runtime",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": -36,
+          "y": 233,
+          "w": 620,
+          "h": 480,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title-bg",
+          "x": 590,
+          "y": 65,
+          "w": 850,
+          "h": 125,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title",
+          "x": 610,
+          "y": 73,
+          "w": 810,
+          "h": 109,
+          "cls": "white",
+          "html": "Dirigent: Lightweight<br>Serverless Orchestration",
+          "size": 46
+        },
+        {
+          "id": "paper-dir",
+          "x": 70,
+          "y": 281,
+          "w": 535,
+          "h": 405,
+          "cls": "paper",
+          "html": "<img alt=\"Original research paper excerpt supplied by the presenter\" src=\"assets/part3-papers/dir.png\">",
+          "size": 0
+        },
+        {
+          "id": "paper-point",
+          "x": 655,
+          "y": 296,
+          "w": 690,
+          "h": 345,
+          "cls": "dark",
+          "html": "Lightweight FaaS<br>control plane",
+          "size": 58
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "<a href=\"https://doi.org/10.1145/3694715.3695966\" target=\"_blank\" rel=\"noopener\">[4] Cvetković et al. · SOSP 2024 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "dir"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    {
+      "title": "Sandbox startup throughput",
+      "topic": "Specialized Serverless Runtime",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 270,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 110,
+          "y": 142,
+          "w": 1220,
+          "h": 250,
+          "cls": "white",
+          "html": "Sandbox startup throughput",
+          "size": 83
+        },
+        {
+          "id": "metric0",
+          "x": 100,
+          "y": 430,
+          "w": 550,
+          "h": 138,
+          "cls": "blueText",
+          "html": "2,500",
+          "size": 122
+        },
+        {
+          "id": "metric1",
+          "x": 790,
+          "y": 430,
+          "w": 550,
+          "h": 138,
+          "cls": "blueText",
+          "html": "1,250×",
+          "size": 122
+        },
+        {
+          "id": "label0",
+          "x": 100,
+          "y": 572,
+          "w": 550,
+          "h": 90,
+          "cls": "dark",
+          "html": "sandboxes / second",
+          "size": 43
+        },
+        {
+          "id": "label1",
+          "x": 790,
+          "y": 572,
+          "w": 550,
+          "h": 90,
+          "cls": "dark",
+          "html": "vs. Knative",
+          "size": 43
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "Reported startup-throughput experiment · <a href=\"https://doi.org/10.1145/3694715.3695966\" target=\"_blank\" rel=\"noopener\">[4] Cvetković et al. · SOSP 2024 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "dir"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    {
+      "title": "Specialized runtime",
+      "topic": "Specialized Serverless Runtime",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 270,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 110,
+          "y": 142,
+          "w": 1220,
+          "h": 250,
+          "cls": "white",
+          "html": "Optimize the runtime",
+          "size": 88
+        },
+        {
+          "id": "rleft",
+          "x": 100,
+          "y": 470,
+          "w": 550,
+          "h": 130,
+          "cls": "dark",
+          "html": "Function code",
+          "size": 57
+        },
+        {
+          "id": "rright",
+          "x": 790,
+          "y": 470,
+          "w": 550,
+          "h": 130,
+          "cls": "blueText",
+          "html": "Execution system",
+          "size": 57
+        },
+        {
+          "id": "rplus",
+          "x": 650,
+          "y": 480,
+          "w": 140,
+          "h": 100,
+          "cls": "arrow",
+          "html": "+",
+          "size": 80
+        },
+        {
+          "id": "caption",
+          "x": 100,
+          "y": 706,
+          "w": 1240,
+          "h": 33,
+          "cls": "muted",
+          "html": "Purpose-built orchestration for short-lived tasks",
+          "size": 23
+        }
+      ],
+      "sources": [
+        "dir"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    {
+      "title": "Specialized hardware",
+      "topic": "AI & Heterogeneous Computing",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 270,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 110,
+          "y": 142,
+          "w": 1220,
+          "h": 250,
+          "cls": "white",
+          "html": "Specialized hardware",
+          "size": 88
+        },
+        {
+          "id": "left-point",
+          "x": 92,
+          "y": 458,
+          "w": 590,
+          "h": 204,
+          "cls": "dark",
+          "html": "CPU",
+          "size": 55
+        },
+        {
+          "id": "right-point",
+          "x": 758,
+          "y": 458,
+          "w": 590,
+          "h": 204,
+          "cls": "dark",
+          "html": "GPU / Accelerators",
+          "size": 55
+        },
+        {
+          "id": "arrow",
+          "x": 657,
+          "y": 500,
+          "w": 126,
+          "h": 70,
+          "cls": "arrow",
+          "html": "→",
+          "size": 73
+        },
+        {
+          "id": "caption",
+          "x": 100,
+          "y": 706,
+          "w": 1240,
+          "h": 33,
+          "cls": "muted",
+          "html": "From general-purpose to heterogeneous computing",
+          "size": 23
+        }
+      ],
+      "sources": [],
+      "compare": "",
+      "context": ""
+    },
+    {
+      "title": "Load model weights",
+      "topic": "AI & Heterogeneous Computing",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 218,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 105,
+          "y": 140,
+          "w": 1230,
+          "h": 202,
+          "cls": "white",
+          "html": "Serving an LLM",
+          "size": 83
+        },
+        {
+          "id": "weights",
+          "x": 128,
+          "y": 444,
+          "w": 325,
+          "h": 164,
+          "cls": "soft",
+          "html": "<strong>Model weights</strong><small>Tens of GB</small>",
+          "size": 43,
+          "delay": 0
+        },
+        {
+          "id": "gpu",
+          "x": 1000,
+          "y": 444,
+          "w": 310,
+          "h": 164,
+          "cls": "tile",
+          "html": "<strong>GPU memory</strong><small>Inference ready</small>",
+          "size": 43,
+          "delay": 0
+        },
+        {
+          "id": "weight-path",
+          "x": 468,
+          "y": 485,
+          "w": 520,
+          "h": 70,
+          "cls": "arrow-svg",
+          "html": "<svg viewBox=\"0 0 300 70\" preserveAspectRatio=\"none\"><path d=\"M12 35H285M285 35l-20 -14M285 35l-20 14\"/><circle r=\"6\" cy=\"35\"><animate attributeName=\"cx\" values=\"12;285\" dur=\"1.7s\" repeatCount=\"indefinite\"/></circle></svg>",
+          "size": 0
+        },
+        {
+          "id": "ai-middle",
+          "x": 476,
+          "y": 425,
+          "w": 488,
+          "h": 55,
+          "cls": "blueText",
+          "html": "Load weights",
+          "size": 38
+        },
+        {
+          "id": "weight-note",
+          "x": 130,
+          "y": 641,
+          "w": 1180,
+          "h": 65,
+          "cls": "dark",
+          "html": "Before inference can begin",
+          "size": 43
+        }
+      ],
+      "sources": [],
+      "compare": "gpu-load",
+      "context": ""
+    },
+    {
+      "title": "Scale to zero",
+      "topic": "AI & Heterogeneous Computing",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 218,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 105,
+          "y": 140,
+          "w": 1230,
+          "h": 202,
+          "cls": "white",
+          "html": "Serving an LLM",
+          "size": 83
+        },
+        {
+          "id": "weights",
+          "x": 128,
+          "y": 444,
+          "w": 325,
+          "h": 164,
+          "cls": "soft",
+          "html": "<strong>Model weights</strong><small>Tens of GB</small>",
+          "size": 43,
+          "delay": 0
+        },
+        {
+          "id": "gpu",
+          "x": 1000,
+          "y": 444,
+          "w": 310,
+          "h": 164,
+          "cls": "soft",
+          "html": "<strong>GPU</strong><small>Released</small>",
+          "size": 43,
+          "delay": 0
+        },
+        {
+          "id": "ai-middle",
+          "x": 477,
+          "y": 462,
+          "w": 486,
+          "h": 105,
+          "cls": "dark",
+          "html": "Scale to zero",
+          "size": 49
+        },
+        {
+          "id": "weight-note",
+          "x": 130,
+          "y": 641,
+          "w": 1180,
+          "h": 65,
+          "cls": "dark",
+          "html": "No active requests",
+          "size": 45
+        }
+      ],
+      "sources": [],
+      "compare": "gpu-load",
+      "context": ""
+    },
+    {
+      "title": "Reload model weights",
+      "topic": "AI & Heterogeneous Computing",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 218,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 105,
+          "y": 140,
+          "w": 1230,
+          "h": 202,
+          "cls": "white",
+          "html": "Serving an LLM",
+          "size": 83
+        },
+        {
+          "id": "weights",
+          "x": 128,
+          "y": 444,
+          "w": 325,
+          "h": 164,
+          "cls": "soft",
+          "html": "<strong>Model weights</strong><small>Tens of GB</small>",
+          "size": 43,
+          "delay": 0
+        },
+        {
+          "id": "gpu",
+          "x": 1000,
+          "y": 444,
+          "w": 310,
+          "h": 164,
+          "cls": "tile",
+          "html": "<strong>GPU memory</strong><small>Loading…</small>",
+          "size": 43,
+          "delay": 0
+        },
+        {
+          "id": "weight-path",
+          "x": 468,
+          "y": 485,
+          "w": 520,
+          "h": 70,
+          "cls": "arrow-svg",
+          "html": "<svg viewBox=\"0 0 300 70\" preserveAspectRatio=\"none\"><path d=\"M12 35H285M285 35l-20 -14M285 35l-20 14\"/><circle r=\"6\" cy=\"35\"><animate attributeName=\"cx\" values=\"12;285\" dur=\"1.7s\" repeatCount=\"indefinite\"/></circle></svg>",
+          "size": 0
+        },
+        {
+          "id": "ai-middle",
+          "x": 476,
+          "y": 425,
+          "w": 488,
+          "h": 55,
+          "cls": "blueText",
+          "html": "Reload weights",
+          "size": 38
+        },
+        {
+          "id": "weight-note",
+          "x": 130,
+          "y": 641,
+          "w": 1180,
+          "h": 65,
+          "cls": "dark",
+          "html": "Cold start: model loading overhead",
+          "size": 43
+        }
+      ],
+      "sources": [],
+      "compare": "gpu-load",
+      "context": ""
+    },
+    {
+      "title": "ServerlessLLM",
+      "topic": "AI & Heterogeneous Computing",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": -36,
+          "y": 233,
+          "w": 620,
+          "h": 480,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title-bg",
+          "x": 590,
+          "y": 65,
+          "w": 850,
+          "h": 125,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title",
+          "x": 610,
+          "y": 73,
+          "w": 810,
+          "h": 109,
+          "cls": "white",
+          "html": "2024: ServerlessLLM",
+          "size": 46
+        },
+        {
+          "id": "paper-sub",
+          "x": 610,
+          "y": 202,
+          "w": 810,
+          "h": 50,
+          "cls": "dark",
+          "html": "OSDI 2024",
+          "size": 32
+        },
+        {
+          "id": "paper-llm",
+          "x": 70,
+          "y": 281,
+          "w": 535,
+          "h": 405,
+          "cls": "paper",
+          "html": "<img alt=\"Original research paper excerpt supplied by the presenter\" src=\"assets/part3-papers/llm.webp\">",
+          "size": 0
+        },
+        {
+          "id": "paper-point",
+          "x": 655,
+          "y": 296,
+          "w": 690,
+          "h": 345,
+          "cls": "dark",
+          "html": "Fast checkpoint loading<br><br>Locality-aware scheduling",
+          "size": 58
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "<a href=\"https://www.usenix.org/conference/osdi24/presentation/fu\" target=\"_blank\" rel=\"noopener\">[5] Fu et al. · OSDI 2024 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "llm"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    {
+      "title": "Multi-tier loading",
+      "topic": "AI & Heterogeneous Computing",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 218,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 105,
+          "y": 140,
+          "w": 1230,
+          "h": 202,
+          "cls": "white",
+          "html": "ServerlessLLM",
+          "size": 88
+        },
+        {
+          "id": "tier0",
+          "x": 115,
+          "y": 380,
+          "w": 475,
+          "h": 87,
+          "cls": "tile",
+          "html": "GPU memory",
+          "size": 39,
+          "delay": 0
+        },
+        {
+          "id": "tier1",
+          "x": 115,
+          "y": 488,
+          "w": 475,
+          "h": 87,
+          "cls": "soft",
+          "html": "CPU memory",
+          "size": 39,
+          "delay": 0
+        },
+        {
+          "id": "tier2",
+          "x": 115,
+          "y": 596,
+          "w": 475,
+          "h": 87,
+          "cls": "soft",
+          "html": "Local SSD",
+          "size": 39,
+          "delay": 0
+        },
+        {
+          "id": "llm-label",
+          "x": 698,
+          "y": 369,
+          "w": 650,
+          "h": 75,
+          "cls": "dark",
+          "html": "Multi-tier checkpoint loading",
+          "size": 43
+        },
+        {
+          "id": "serverA",
+          "x": 708,
+          "y": 465,
+          "w": 285,
+          "h": 155,
+          "cls": "tile",
+          "html": "<strong>GPU server A</strong><small>Local checkpoint</small>",
+          "size": 33,
+          "delay": 0
+        },
+        {
+          "id": "serverB",
+          "x": 1055,
+          "y": 465,
+          "w": 285,
+          "h": 155,
+          "cls": "soft",
+          "html": "<strong>GPU server B</strong><small>Remote checkpoint</small>",
+          "size": 33,
+          "delay": 0
+        },
+        {
+          "id": "llm-arrow",
+          "x": 594,
+          "y": 471,
+          "w": 105,
+          "h": 62,
+          "cls": "arrow-svg",
+          "html": "<svg viewBox=\"0 0 300 70\" preserveAspectRatio=\"none\"><path d=\"M12 35H285M285 35l-20 -14M285 35l-20 14\"/><circle r=\"6\" cy=\"35\"><animate attributeName=\"cx\" values=\"12;285\" dur=\"1.7s\" repeatCount=\"indefinite\"/></circle></svg>",
+          "size": 0
+        },
+        {
+          "id": "caption",
+          "x": 100,
+          "y": 706,
+          "w": 1240,
+          "h": 33,
+          "cls": "muted",
+          "html": "SSD → CPU memory → GPU memory",
+          "size": 23
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "Conceptual illustration · <a href=\"https://www.usenix.org/conference/osdi24/presentation/fu\" target=\"_blank\" rel=\"noopener\">[5] Fu et al. · OSDI 2024 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "llm"
+      ],
+      "compare": "llm-local",
+      "context": ""
+    },
+    {
+      "title": "Locality-aware scheduling",
+      "topic": "AI & Heterogeneous Computing",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 218,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 105,
+          "y": 140,
+          "w": 1230,
+          "h": 202,
+          "cls": "white",
+          "html": "ServerlessLLM",
+          "size": 88
+        },
+        {
+          "id": "tier0",
+          "x": 115,
+          "y": 380,
+          "w": 475,
+          "h": 87,
+          "cls": "tile",
+          "html": "GPU memory",
+          "size": 39,
+          "delay": 0
+        },
+        {
+          "id": "tier1",
+          "x": 115,
+          "y": 488,
+          "w": 475,
+          "h": 87,
+          "cls": "soft",
+          "html": "CPU memory",
+          "size": 39,
+          "delay": 0
+        },
+        {
+          "id": "tier2",
+          "x": 115,
+          "y": 596,
+          "w": 475,
+          "h": 87,
+          "cls": "soft",
+          "html": "Local SSD",
+          "size": 39,
+          "delay": 0
+        },
+        {
+          "id": "llm-label",
+          "x": 698,
+          "y": 369,
+          "w": 650,
+          "h": 75,
+          "cls": "dark",
+          "html": "Schedule near the checkpoint",
+          "size": 43
+        },
+        {
+          "id": "serverA",
+          "x": 708,
+          "y": 465,
+          "w": 285,
+          "h": 155,
+          "cls": "tile",
+          "html": "<strong>GPU server A</strong><small>Local checkpoint</small>",
+          "size": 33,
+          "delay": 0
+        },
+        {
+          "id": "serverB",
+          "x": 1055,
+          "y": 465,
+          "w": 285,
+          "h": 155,
+          "cls": "soft",
+          "html": "<strong>GPU server B</strong><small>Remote checkpoint</small>",
+          "size": 33,
+          "delay": 0
+        },
+        {
+          "id": "llm-arrow",
+          "x": 594,
+          "y": 471,
+          "w": 105,
+          "h": 62,
+          "cls": "arrow-svg",
+          "html": "<svg viewBox=\"0 0 300 70\" preserveAspectRatio=\"none\"><path d=\"M12 35H285M285 35l-20 -14M285 35l-20 14\"/><circle r=\"6\" cy=\"35\"><animate attributeName=\"cx\" values=\"12;285\" dur=\"1.7s\" repeatCount=\"indefinite\"/></circle></svg>",
+          "size": 0
+        },
+        {
+          "id": "caption",
+          "x": 100,
+          "y": 706,
+          "w": 1240,
+          "h": 33,
+          "cls": "muted",
+          "html": "Prefer the server with lower startup time",
+          "size": 23
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "Conceptual illustration · <a href=\"https://www.usenix.org/conference/osdi24/presentation/fu\" target=\"_blank\" rel=\"noopener\">[5] Fu et al. · OSDI 2024 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "llm"
+      ],
+      "compare": "llm-local",
+      "context": ""
+    },
+    {
+      "title": "Torpor",
+      "topic": "AI & Heterogeneous Computing",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": -36,
+          "y": 233,
+          "w": 620,
+          "h": 480,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title-bg",
+          "x": 590,
+          "y": 65,
+          "w": 850,
+          "h": 125,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title",
+          "x": 610,
+          "y": 73,
+          "w": 810,
+          "h": 109,
+          "cls": "white",
+          "html": "2025: Torpor",
+          "size": 46
+        },
+        {
+          "id": "paper-sub",
+          "x": 610,
+          "y": 202,
+          "w": 810,
+          "h": 50,
+          "cls": "dark",
+          "html": "USENIX ATC 2025",
+          "size": 32
+        },
+        {
+          "id": "paper-tor",
+          "x": 70,
+          "y": 281,
+          "w": 535,
+          "h": 405,
+          "cls": "paper",
+          "html": "<img alt=\"Original research paper excerpt supplied by the presenter\" src=\"assets/part3-papers/tor.webp\">",
+          "size": 0
+        },
+        {
+          "id": "paper-point",
+          "x": 655,
+          "y": 296,
+          "w": 690,
+          "h": 345,
+          "cls": "dark",
+          "html": "Late binding<br><br>Model swapping",
+          "size": 58
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "<a href=\"https://www.usenix.org/conference/atc25/presentation/yu\" target=\"_blank\" rel=\"noopener\">[6] Yu et al. · USENIX ATC 2025 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "tor"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    {
+      "title": "Torpor: model A",
+      "topic": "AI & Heterogeneous Computing",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 218,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 105,
+          "y": 140,
+          "w": 1230,
+          "h": 202,
+          "cls": "white",
+          "html": "GPU sharing",
+          "size": 87
+        },
+        {
+          "id": "modelA",
+          "x": 120,
+          "y": 427,
+          "w": 330,
+          "h": 130,
+          "cls": "tile",
+          "html": "Model A",
+          "size": 43,
+          "delay": 0
+        },
+        {
+          "id": "modelB",
+          "x": 120,
+          "y": 580,
+          "w": 330,
+          "h": 130,
+          "cls": "soft",
+          "html": "Model B",
+          "size": 43,
+          "delay": 0
+        },
+        {
+          "id": "sharedGPU",
+          "x": 1010,
+          "y": 466,
+          "w": 320,
+          "h": 180,
+          "cls": "tile",
+          "html": "<strong>GPU</strong><small>Running model A</small>",
+          "size": 47,
+          "delay": 0
+        },
+        {
+          "id": "swap-route",
+          "x": 464,
+          "y": 458,
+          "w": 530,
+          "h": 60,
+          "cls": "arrow-svg",
+          "html": "<svg viewBox=\"0 0 300 70\" preserveAspectRatio=\"none\"><path d=\"M12 35H285M285 35l-20 -14M285 35l-20 14\"/><circle r=\"6\" cy=\"35\"><animate attributeName=\"cx\" values=\"12;285\" dur=\"1.7s\" repeatCount=\"indefinite\"/></circle></svg>",
+          "size": 0
+        },
+        {
+          "id": "swap-label",
+          "x": 485,
+          "y": 393,
+          "w": 500,
+          "h": 45,
+          "cls": "blueText",
+          "html": "Load on request",
+          "size": 33
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "Late binding + model swapping · illustration · <a href=\"https://www.usenix.org/conference/atc25/presentation/yu\" target=\"_blank\" rel=\"noopener\">[6] Yu et al. · USENIX ATC 2025 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "tor"
+      ],
+      "compare": "torpor-swap",
+      "context": ""
+    },
+    {
+      "title": "Torpor: model B",
+      "topic": "AI & Heterogeneous Computing",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 218,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 105,
+          "y": 140,
+          "w": 1230,
+          "h": 202,
+          "cls": "white",
+          "html": "GPU sharing",
+          "size": 87
+        },
+        {
+          "id": "modelA",
+          "x": 120,
+          "y": 427,
+          "w": 330,
+          "h": 130,
+          "cls": "soft",
+          "html": "Model A",
+          "size": 43,
+          "delay": 0
+        },
+        {
+          "id": "modelB",
+          "x": 120,
+          "y": 580,
+          "w": 330,
+          "h": 130,
+          "cls": "tile",
+          "html": "Model B",
+          "size": 43,
+          "delay": 0
+        },
+        {
+          "id": "sharedGPU",
+          "x": 1010,
+          "y": 466,
+          "w": 320,
+          "h": 180,
+          "cls": "tile",
+          "html": "<strong>GPU</strong><small>Running model B</small>",
+          "size": 47,
+          "delay": 0
+        },
+        {
+          "id": "swap-route",
+          "x": 464,
+          "y": 611,
+          "w": 530,
+          "h": 60,
+          "cls": "arrow-svg",
+          "html": "<svg viewBox=\"0 0 300 70\" preserveAspectRatio=\"none\"><path d=\"M12 35H285M285 35l-20 -14M285 35l-20 14\"/><circle r=\"6\" cy=\"35\"><animate attributeName=\"cx\" values=\"12;285\" dur=\"1.7s\" repeatCount=\"indefinite\"/></circle></svg>",
+          "size": 0
+        },
+        {
+          "id": "swap-label",
+          "x": 485,
+          "y": 393,
+          "w": 500,
+          "h": 45,
+          "cls": "blueText",
+          "html": "Load on request",
+          "size": 33
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "Late binding + model swapping · illustration · <a href=\"https://www.usenix.org/conference/atc25/presentation/yu\" target=\"_blank\" rel=\"noopener\">[6] Yu et al. · USENIX ATC 2025 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "tor"
+      ],
+      "compare": "torpor-swap",
+      "context": ""
+    },
+    {
+      "title": "GPU provisioning cost",
+      "topic": "AI & Heterogeneous Computing",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 270,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 110,
+          "y": 142,
+          "w": 1220,
+          "h": 250,
+          "cls": "white",
+          "html": "GPU provisioning cost",
+          "size": 78
+        },
+        {
+          "id": "costvalue",
+          "x": 150,
+          "y": 418,
+          "w": 1140,
+          "h": 160,
+          "cls": "blueText",
+          "html": "−70%",
+          "size": 147
+        },
+        {
+          "id": "costlabel",
+          "x": 130,
+          "y": 585,
+          "w": 1180,
+          "h": 70,
+          "cls": "dark",
+          "html": "For users · pilot deployment",
+          "size": 46
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "Reported GPU provisioning cost · <a href=\"https://www.usenix.org/conference/atc25/presentation/yu\" target=\"_blank\" rel=\"noopener\">[6] Yu et al. · USENIX ATC 2025 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "tor"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    {
+      "title": "Beyond simple events",
+      "topic": "AI & Heterogeneous Computing",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 270,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 110,
+          "y": 142,
+          "w": 1220,
+          "h": 250,
+          "cls": "white",
+          "html": "Beyond simple events",
+          "size": 88
+        },
+        {
+          "id": "left-point",
+          "x": 92,
+          "y": 458,
+          "w": 590,
+          "h": 204,
+          "cls": "dark",
+          "html": "Event processing",
+          "size": 55
+        },
+        {
+          "id": "right-point",
+          "x": 758,
+          "y": 458,
+          "w": 590,
+          "h": 204,
+          "cls": "dark",
+          "html": "AI inference",
+          "size": 55
+        },
+        {
+          "id": "arrow",
+          "x": 660,
+          "y": 500,
+          "w": 120,
+          "h": 80,
+          "cls": "arrow",
+          "html": "→",
+          "size": 76
+        },
+        {
+          "id": "caption",
+          "x": 100,
+          "y": 706,
+          "w": 1240,
+          "h": 33,
+          "cls": "muted",
+          "html": "More complex workloads · specialized resources",
+          "size": 23
+        }
+      ],
+      "sources": [
+        "llm",
+        "tor"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    {
+      "title": "Repeated S3 transfers",
+      "topic": "Rethinking Function Isolation",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 218,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 105,
+          "y": 140,
+          "w": 1230,
+          "h": 202,
+          "cls": "white",
+          "html": "Repeated S3 transfers",
+          "size": 76
+        },
+        {
+          "id": "iso-f0",
+          "x": 110,
+          "y": 485,
+          "w": 150,
+          "h": 120,
+          "cls": "fn",
+          "html": "F1",
+          "size": 58,
+          "delay": 0
+        },
+        {
+          "id": "iso-f1",
+          "x": 640,
+          "y": 485,
+          "w": 150,
+          "h": 120,
+          "cls": "fn",
+          "html": "F2",
+          "size": 58,
+          "delay": 0
+        },
+        {
+          "id": "iso-f2",
+          "x": 1170,
+          "y": 485,
+          "w": 150,
+          "h": 120,
+          "cls": "fn",
+          "html": "F3",
+          "size": 58,
+          "delay": 0
+        },
+        {
+          "id": "iso-store0",
+          "x": 330,
+          "y": 478,
+          "w": 150,
+          "h": 134,
+          "cls": "soft",
+          "html": "S3",
+          "size": 44,
+          "delay": 0
+        },
+        {
+          "id": "iso-e0",
+          "x": 260,
+          "y": 518,
+          "w": 65,
+          "h": 50,
+          "cls": "edge",
+          "html": "<svg viewBox=\"0 0 100 30\"><path d=\"M5 15H91m-12-10 12 10-12 10\"/><circle cx=\"8\" cy=\"15\" r=\"4\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "iso-e20",
+          "x": 480,
+          "y": 518,
+          "w": 130,
+          "h": 50,
+          "cls": "edge",
+          "html": "<svg viewBox=\"0 0 100 30\"><path d=\"M5 15H91m-12-10 12 10-12 10\"/><circle cx=\"8\" cy=\"15\" r=\"4\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "iso-store1",
+          "x": 860,
+          "y": 478,
+          "w": 150,
+          "h": 134,
+          "cls": "soft",
+          "html": "S3",
+          "size": 44,
+          "delay": 0
+        },
+        {
+          "id": "iso-e1",
+          "x": 790,
+          "y": 518,
+          "w": 65,
+          "h": 50,
+          "cls": "edge",
+          "html": "<svg viewBox=\"0 0 100 30\"><path d=\"M5 15H91m-12-10 12 10-12 10\"/><circle cx=\"8\" cy=\"15\" r=\"4\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "iso-e21",
+          "x": 1010,
+          "y": 518,
+          "w": 130,
+          "h": 50,
+          "cls": "edge",
+          "html": "<svg viewBox=\"0 0 100 30\"><path d=\"M5 15H91m-12-10 12 10-12 10\"/><circle cx=\"8\" cy=\"15\" r=\"4\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "caption",
+          "x": 100,
+          "y": 706,
+          "w": 1240,
+          "h": 33,
+          "cls": "muted",
+          "html": "Prime Video case · conceptual data path",
+          "size": 23
+        }
+      ],
+      "sources": [],
+      "compare": "isolation",
+      "context": ""
+    },
+    {
+      "title": "Combine components",
+      "topic": "Rethinking Function Isolation",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 218,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 105,
+          "y": 140,
+          "w": 1230,
+          "h": 202,
+          "cls": "white",
+          "html": "Combine components",
+          "size": 76
+        },
+        {
+          "id": "iso-group",
+          "x": 270,
+          "y": 404,
+          "w": 900,
+          "h": 242,
+          "cls": "fusiongroup",
+          "html": "ONE PROCESSING COMPONENT",
+          "size": 24
+        },
+        {
+          "id": "iso-f0",
+          "x": 380,
+          "y": 485,
+          "w": 150,
+          "h": 120,
+          "cls": "fn",
+          "html": "F1",
+          "size": 58,
+          "delay": 0
+        },
+        {
+          "id": "iso-f1",
+          "x": 640,
+          "y": 485,
+          "w": 150,
+          "h": 120,
+          "cls": "fn",
+          "html": "F2",
+          "size": 58,
+          "delay": 0
+        },
+        {
+          "id": "iso-f2",
+          "x": 900,
+          "y": 485,
+          "w": 150,
+          "h": 120,
+          "cls": "fn",
+          "html": "F3",
+          "size": 58,
+          "delay": 0
+        },
+        {
+          "id": "iso-e0",
+          "x": 533,
+          "y": 518,
+          "w": 104,
+          "h": 50,
+          "cls": "edge",
+          "html": "<svg viewBox=\"0 0 100 30\"><path d=\"M5 15H91m-12-10 12 10-12 10\"/><circle cx=\"8\" cy=\"15\" r=\"4\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "iso-e1",
+          "x": 793,
+          "y": 518,
+          "w": 104,
+          "h": 50,
+          "cls": "edge",
+          "html": "<svg viewBox=\"0 0 100 30\"><path d=\"M5 15H91m-12-10 12 10-12 10\"/><circle cx=\"8\" cy=\"15\" r=\"4\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "caption",
+          "x": 100,
+          "y": 706,
+          "w": 1240,
+          "h": 33,
+          "cls": "muted",
+          "html": "Fewer transfers between components",
+          "size": 23
+        }
+      ],
+      "sources": [],
+      "compare": "isolation",
+      "context": ""
+    },
+    {
+      "title": "AlloyStack",
+      "topic": "Rethinking Function Isolation",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": -36,
+          "y": 233,
+          "w": 620,
+          "h": 480,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title-bg",
+          "x": 590,
+          "y": 65,
+          "w": 850,
+          "h": 125,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title",
+          "x": 610,
+          "y": 73,
+          "w": 810,
+          "h": 109,
+          "cls": "white",
+          "html": "2025: AlloyStack",
+          "size": 46
+        },
+        {
+          "id": "paper-sub",
+          "x": 610,
+          "y": 202,
+          "w": 810,
+          "h": 50,
+          "cls": "dark",
+          "html": "EuroSys 2025",
+          "size": 32
+        },
+        {
+          "id": "paper-alloy",
+          "x": 70,
+          "y": 281,
+          "w": 535,
+          "h": 405,
+          "cls": "paper",
+          "html": "<img alt=\"Original research paper excerpt supplied by the presenter\" src=\"assets/part3-papers/alloy.webp\">",
+          "size": 0
+        },
+        {
+          "id": "paper-point",
+          "x": 655,
+          "y": 296,
+          "w": 690,
+          "h": 345,
+          "cls": "dark",
+          "html": "Shared address space<br><br>Memory protection",
+          "size": 58
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "<a href=\"https://doi.org/10.1145/3689031.3717490\" target=\"_blank\" rel=\"noopener\">[7] You et al. · EuroSys 2025 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "alloy"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    {
+      "title": "Shared address space",
+      "topic": "Rethinking Function Isolation",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 218,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 105,
+          "y": 140,
+          "w": 1230,
+          "h": 202,
+          "cls": "white",
+          "html": "Shared address space",
+          "size": 76
+        },
+        {
+          "id": "iso-group",
+          "x": 270,
+          "y": 404,
+          "w": 900,
+          "h": 242,
+          "cls": "fusiongroup",
+          "html": "SHARED ADDRESS SPACE · MEMORY PROTECTION",
+          "size": 24
+        },
+        {
+          "id": "iso-f0",
+          "x": 380,
+          "y": 485,
+          "w": 150,
+          "h": 120,
+          "cls": "fn",
+          "html": "F1",
+          "size": 58,
+          "delay": 0
+        },
+        {
+          "id": "iso-f1",
+          "x": 640,
+          "y": 485,
+          "w": 150,
+          "h": 120,
+          "cls": "fn",
+          "html": "F2",
+          "size": 58,
+          "delay": 0
+        },
+        {
+          "id": "iso-f2",
+          "x": 900,
+          "y": 485,
+          "w": 150,
+          "h": 120,
+          "cls": "fn",
+          "html": "F3",
+          "size": 58,
+          "delay": 0
+        },
+        {
+          "id": "iso-e0",
+          "x": 533,
+          "y": 518,
+          "w": 104,
+          "h": 50,
+          "cls": "edge",
+          "html": "<svg viewBox=\"0 0 100 30\"><path d=\"M5 15H91m-12-10 12 10-12 10\"/><circle cx=\"8\" cy=\"15\" r=\"4\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "iso-e1",
+          "x": 793,
+          "y": 518,
+          "w": 104,
+          "h": 50,
+          "cls": "edge",
+          "html": "<svg viewBox=\"0 0 100 30\"><path d=\"M5 15H91m-12-10 12 10-12 10\"/><circle cx=\"8\" cy=\"15\" r=\"4\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "caption",
+          "x": 100,
+          "y": 706,
+          "w": 1240,
+          "h": 33,
+          "cls": "muted",
+          "html": "Logical separation ≠ separate address spaces",
+          "size": 23
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "Conceptual workflow · <a href=\"https://doi.org/10.1145/3689031.3717490\" target=\"_blank\" rel=\"noopener\">[7] You et al. · EuroSys 2025 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "alloy"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    {
+      "title": "Workflow speedup",
+      "topic": "Rethinking Function Isolation",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 270,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 110,
+          "y": 142,
+          "w": 1220,
+          "h": 250,
+          "cls": "white",
+          "html": "Workflow speedup",
+          "size": 88
+        },
+        {
+          "id": "speed",
+          "x": 140,
+          "y": 418,
+          "w": 1160,
+          "h": 166,
+          "cls": "blueText",
+          "html": "78.3×",
+          "size": 150
+        },
+        {
+          "id": "speed-caption",
+          "x": 140,
+          "y": 588,
+          "w": 1160,
+          "h": 72,
+          "cls": "dark",
+          "html": "Up to · tested workflows",
+          "size": 48
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "<a href=\"https://doi.org/10.1145/3689031.3717490\" target=\"_blank\" rel=\"noopener\">[7] You et al. · EuroSys 2025 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "alloy"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    {
+      "title": "Three research levels",
+      "topic": "Research Landscape",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 128,
+          "w": 1278,
+          "h": 166,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "headline",
+          "x": 103,
+          "y": 139,
+          "w": 1234,
+          "h": 144,
+          "cls": "white",
+          "html": "Three research levels",
+          "size": 76
+        },
+        {
+          "id": "level0",
+          "x": 300,
+          "y": 337,
+          "w": 840,
+          "h": 94,
+          "cls": "tile",
+          "html": "Resource scheduling",
+          "size": 44,
+          "delay": 0
+        },
+        {
+          "id": "level1",
+          "x": 300,
+          "y": 449,
+          "w": 840,
+          "h": 94,
+          "cls": "soft",
+          "html": "Data orchestration",
+          "size": 44,
+          "delay": 0
+        },
+        {
+          "id": "level2",
+          "x": 300,
+          "y": 561,
+          "w": 840,
+          "h": 94,
+          "cls": "soft",
+          "html": "Function composition",
+          "size": 44,
+          "delay": 0
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 754,
+          "w": 1200,
+          "h": 24,
+          "cls": "source",
+          "html": "CONCEPTUAL ILLUSTRATION",
+          "size": 0
+        }
+      ],
+      "sources": [],
+      "context": "",
+      "time": 9.7,
+      "compare": ""
+    },
+    {
+      "title": "All warm containers busy",
+      "topic": "Intelligent Scheduling & Cold Start Optimization",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 218,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 105,
+          "y": 140,
+          "w": 1230,
+          "h": 202,
+          "cls": "white",
+          "html": "All warm containers busy",
+          "size": 73
+        },
+        {
+          "id": "request",
+          "x": 85,
+          "y": 425,
+          "w": 225,
+          "h": 120,
+          "cls": "tile",
+          "html": "Request",
+          "size": 42,
+          "delay": 0
+        },
+        {
+          "id": "warm0",
+          "x": 485,
+          "y": 395,
+          "w": 240,
+          "h": 175,
+          "cls": "soft",
+          "html": "<strong>Warm 1</strong><small>Busy</small><span class=\"busy-track\"><i style=\"width:85%\"></i></span>",
+          "size": 35,
+          "delay": 0
+        },
+        {
+          "id": "warm1",
+          "x": 761,
+          "y": 395,
+          "w": 240,
+          "h": 175,
+          "cls": "soft",
+          "html": "<strong>Warm 2</strong><small>Busy</small><span class=\"busy-track\"><i style=\"width:60%\"></i></span>",
+          "size": 35,
+          "delay": 0
+        },
+        {
+          "id": "warm2",
+          "x": 1037,
+          "y": 395,
+          "w": 240,
+          "h": 175,
+          "cls": "soft",
+          "html": "<strong>Warm 3</strong><small>Busy</small><span class=\"busy-track\"><i style=\"width:70%\"></i></span>",
+          "size": 35,
+          "delay": 0
+        },
+        {
+          "id": "reqedge",
+          "x": 315,
+          "y": 454,
+          "w": 163,
+          "h": 62,
+          "cls": "arrow-svg",
+          "html": "<svg viewBox=\"0 0 300 70\" preserveAspectRatio=\"none\"><path d=\"M12 35H285M285 35l-20 -14M285 35l-20 14\"/><circle r=\"6\" cy=\"35\"><animate attributeName=\"cx\" values=\"12;285\" dur=\"1.7s\" repeatCount=\"indefinite\"/></circle></svg>",
+          "size": 0
+        },
+        {
+          "id": "choice",
+          "x": 90,
+          "y": 614,
+          "w": 1260,
+          "h": 75,
+          "cls": "dark",
+          "html": "What should the scheduler do?",
+          "size": 50
+        }
+      ],
+      "sources": [],
+      "compare": "schedule",
+      "context": ""
+    },
+    {
+      "title": "Create another container",
+      "topic": "Intelligent Scheduling & Cold Start Optimization",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 218,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 105,
+          "y": 140,
+          "w": 1230,
+          "h": 202,
+          "cls": "white",
+          "html": "All warm containers busy",
+          "size": 73
+        },
+        {
+          "id": "request",
+          "x": 85,
+          "y": 425,
+          "w": 225,
+          "h": 120,
+          "cls": "tile",
+          "html": "Request",
+          "size": 42,
+          "delay": 0
+        },
+        {
+          "id": "warm0",
+          "x": 485,
+          "y": 395,
+          "w": 240,
+          "h": 175,
+          "cls": "soft",
+          "html": "<strong>Warm 1</strong><small>Busy</small><span class=\"busy-track\"><i style=\"width:85%\"></i></span>",
+          "size": 35,
+          "delay": 0
+        },
+        {
+          "id": "warm1",
+          "x": 761,
+          "y": 395,
+          "w": 240,
+          "h": 175,
+          "cls": "soft",
+          "html": "<strong>Warm 2</strong><small>Busy</small><span class=\"busy-track\"><i style=\"width:60%\"></i></span>",
+          "size": 35,
+          "delay": 0
+        },
+        {
+          "id": "warm2",
+          "x": 1037,
+          "y": 395,
+          "w": 240,
+          "h": 175,
+          "cls": "soft",
+          "html": "<strong>Warm 3</strong><small>Busy</small><span class=\"busy-track\"><i style=\"width:70%\"></i></span>",
+          "size": 35,
+          "delay": 0
+        },
+        {
+          "id": "reqedge",
+          "x": 315,
+          "y": 454,
+          "w": 163,
+          "h": 62,
+          "cls": "arrow-svg",
+          "html": "<svg viewBox=\"0 0 300 70\" preserveAspectRatio=\"none\"><path d=\"M12 35H285M285 35l-20 -14M285 35l-20 14\"/><circle r=\"6\" cy=\"35\"><animate attributeName=\"cx\" values=\"12;285\" dur=\"1.7s\" repeatCount=\"indefinite\"/></circle></svg>",
+          "size": 0
+        },
+        {
+          "id": "cold-route",
+          "x": 202,
+          "y": 540,
+          "w": 600,
+          "h": 112,
+          "cls": "arrow-svg",
+          "html": "<svg viewBox=\"0 0 600 112\"><path d=\"M6 5V55Q6 69 22 69H584m-12 -10 12 10-12 10\"/><circle r=\"6\"><animateMotion path=\"M6 5V55Q6 69 22 69H584\" dur=\"2s\" repeatCount=\"indefinite\"/></circle></svg>",
+          "size": 0
+        },
+        {
+          "id": "newcontainer",
+          "x": 790,
+          "y": 608,
+          "w": 250,
+          "h": 88,
+          "cls": "tile",
+          "html": "Cold start",
+          "size": 36,
+          "delay": 0
+        },
+        {
+          "id": "choice",
+          "x": 1058,
+          "y": 605,
+          "w": 315,
+          "h": 97,
+          "cls": "dark",
+          "html": "Create a<br>new container?",
+          "size": 30
+        }
+      ],
+      "sources": [],
+      "compare": "schedule",
+      "context": ""
+    },
+    {
+      "title": "Wait for a warm container",
+      "topic": "Intelligent Scheduling & Cold Start Optimization",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 218,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 105,
+          "y": 140,
+          "w": 1230,
+          "h": 202,
+          "cls": "white",
+          "html": "All warm containers busy",
+          "size": 73
+        },
+        {
+          "id": "request",
+          "x": 85,
+          "y": 425,
+          "w": 225,
+          "h": 120,
+          "cls": "tile",
+          "html": "Request",
+          "size": 42,
+          "delay": 0
+        },
+        {
+          "id": "warm0",
+          "x": 485,
+          "y": 395,
+          "w": 240,
+          "h": 175,
+          "cls": "tile",
+          "html": "<strong>Warm 1</strong><small>Soon free</small><span class=\"busy-track\"><i style=\"width:85%\"></i></span>",
+          "size": 35,
+          "delay": 0
+        },
+        {
+          "id": "warm1",
+          "x": 761,
+          "y": 395,
+          "w": 240,
+          "h": 175,
+          "cls": "soft",
+          "html": "<strong>Warm 2</strong><small>Busy</small><span class=\"busy-track\"><i style=\"width:60%\"></i></span>",
+          "size": 35,
+          "delay": 0
+        },
+        {
+          "id": "warm2",
+          "x": 1037,
+          "y": 395,
+          "w": 240,
+          "h": 175,
+          "cls": "soft",
+          "html": "<strong>Warm 3</strong><small>Busy</small><span class=\"busy-track\"><i style=\"width:70%\"></i></span>",
+          "size": 35,
+          "delay": 0
+        },
+        {
+          "id": "reqedge",
+          "x": 315,
+          "y": 454,
+          "w": 163,
+          "h": 62,
+          "cls": "arrow-svg",
+          "html": "<svg viewBox=\"0 0 300 70\" preserveAspectRatio=\"none\"><path d=\"M12 35H285M285 35l-20 -14M285 35l-20 14\"/><circle r=\"6\" cy=\"35\"><animate attributeName=\"cx\" values=\"12;285\" dur=\"1.7s\" repeatCount=\"indefinite\"/></circle></svg>",
+          "size": 0
+        },
+        {
+          "id": "choice",
+          "x": 90,
+          "y": 614,
+          "w": 1260,
+          "h": 75,
+          "cls": "blueText",
+          "html": "Or wait a few milliseconds?",
+          "size": 52
+        }
+      ],
+      "sources": [],
+      "compare": "schedule",
+      "context": ""
+    },
+    {
+      "title": "CIDRE",
+      "topic": "Intelligent Scheduling & Cold Start Optimization",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": -35,
+          "y": 235,
+          "w": 605,
+          "h": 438,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-cid",
+          "x": 78,
+          "y": 251,
+          "w": 512,
+          "h": 424,
+          "cls": "paper",
+          "html": "<img alt=\"Original research paper excerpt supplied by the presenter\" src=\"assets/part3-papers/cid.webp\">",
+          "size": 0
+        },
+        {
+          "id": "paper-title-bg",
+          "x": 620,
+          "y": 128,
+          "w": 740,
+          "h": 135,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title",
+          "x": 642,
+          "y": 137,
+          "w": 696,
+          "h": 116,
+          "cls": "white",
+          "html": "CIDRE",
+          "size": 64
+        },
+        {
+          "id": "paper-point",
+          "x": 650,
+          "y": 332,
+          "w": 680,
+          "h": 288,
+          "cls": "dark",
+          "html": "Delayed warm start vs. cold start",
+          "size": 61
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "<a href=\"https://doi.org/10.1145/3676641.3716253\" target=\"_blank\" rel=\"noopener\">[8] Liu et al. · ASPLOS 2025 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "cid"
+      ],
+      "context": "",
+      "time": 4.8,
+      "compare": ""
+    },
+    {
+      "title": "Cold start ratio",
+      "topic": "Intelligent Scheduling & Cold Start Optimization",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 128,
+          "w": 1278,
+          "h": 166,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "headline",
+          "x": 103,
+          "y": 139,
+          "w": 1234,
+          "h": 144,
+          "cls": "white",
+          "html": "Cold start ratio",
+          "size": 76
+        },
+        {
+          "id": "barlabel0",
+          "x": 86,
+          "y": 365,
+          "w": 260,
+          "h": 65,
+          "cls": "dark",
+          "html": "Baseline",
+          "size": 39
+        },
+        {
+          "id": "track0",
+          "x": 366,
+          "y": 376,
+          "w": 680,
+          "h": 48,
+          "cls": "bartrack",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "bar0",
+          "x": 366,
+          "y": 376,
+          "w": 680,
+          "h": 48,
+          "cls": "barbase",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "barvalue0",
+          "x": 1060,
+          "y": 361,
+          "w": 260,
+          "h": 76,
+          "cls": "blueText",
+          "html": "100",
+          "size": 55
+        },
+        {
+          "id": "barlabel1",
+          "x": 86,
+          "y": 485,
+          "w": 260,
+          "h": 65,
+          "cls": "dark",
+          "html": "CIDRE",
+          "size": 39
+        },
+        {
+          "id": "track1",
+          "x": 366,
+          "y": 496,
+          "w": 680,
+          "h": 48,
+          "cls": "bartrack",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "bar1",
+          "x": 366,
+          "y": 496,
+          "w": 169.32,
+          "h": 48,
+          "cls": "barfill",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "barvalue1",
+          "x": 1060,
+          "y": 481,
+          "w": 260,
+          "h": 76,
+          "cls": "blueText",
+          "html": "24.9",
+          "size": 55
+        },
+        {
+          "id": "result",
+          "x": 940,
+          "y": 605,
+          "w": 390,
+          "h": 92,
+          "cls": "blueText",
+          "html": "−75.1%",
+          "size": 85
+        },
+        {
+          "id": "units",
+          "x": 90,
+          "y": 635,
+          "w": 810,
+          "h": 52,
+          "cls": "muted",
+          "html": "% of baseline",
+          "size": 27
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "vs. FaaSCache · Azure workload · 100 GB cache · Fig. 12 · <a href=\"https://doi.org/10.1145/3676641.3716253\" target=\"_blank\" rel=\"noopener\">[8] Liu et al. · ASPLOS 2025 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "cid"
+      ],
+      "context": "vs. FaaSCache · Azure workload · 100 GB cache · Fig. 12",
+      "time": 4.3,
+      "compare": ""
+    },
+    {
+      "title": "A wrong prediction costs time",
+      "topic": "Intelligent Scheduling & Cold Start Optimization",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 128,
+          "w": 1278,
+          "h": 166,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "headline",
+          "x": 103,
+          "y": 139,
+          "w": 1234,
+          "h": 144,
+          "cls": "white",
+          "html": "A wrong prediction costs time",
+          "size": 64
+        },
+        {
+          "id": "time-axis",
+          "x": 350,
+          "y": 654,
+          "w": 940,
+          "h": 28,
+          "cls": "source",
+          "html": "Earlier <span style=\"margin-left:780px\">Later</span>",
+          "size": 0
+        },
+        {
+          "id": "timelabel0",
+          "x": 65,
+          "y": 380,
+          "w": 270,
+          "h": 74,
+          "cls": "dark",
+          "html": "Waiting too long",
+          "size": 33
+        },
+        {
+          "id": "timetrack0",
+          "x": 360,
+          "y": 388,
+          "w": 930,
+          "h": 58,
+          "cls": "bartrack",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "timebar0",
+          "x": 360,
+          "y": 388,
+          "w": 837.0000000000001,
+          "h": 58,
+          "cls": "timebar",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "timelabel1",
+          "x": 65,
+          "y": 496,
+          "w": 270,
+          "h": 74,
+          "cls": "dark",
+          "html": "Cold start",
+          "size": 33
+        },
+        {
+          "id": "timetrack1",
+          "x": 360,
+          "y": 504,
+          "w": 930,
+          "h": 58,
+          "cls": "bartrack",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "timebar1",
+          "x": 360,
+          "y": 504,
+          "w": 511.50000000000006,
+          "h": 58,
+          "cls": "timebar",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 754,
+          "w": 1200,
+          "h": 24,
+          "cls": "source",
+          "html": "CONCEPTUAL ILLUSTRATION",
+          "size": 0
+        }
+      ],
+      "sources": [],
+      "context": "",
+      "time": 5.4,
+      "compare": ""
+    },
+    {
+      "title": "Adaptive scheduling",
+      "topic": "Intelligent Scheduling & Cold Start Optimization",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 128,
+          "w": 1278,
+          "h": 166,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "headline",
+          "x": 103,
+          "y": 139,
+          "w": 1234,
+          "h": 144,
+          "cls": "white",
+          "html": "Adaptive scheduling",
+          "size": 76
+        },
+        {
+          "id": "cell0",
+          "x": 81,
+          "y": 375,
+          "w": 403.3333333333333,
+          "h": 245,
+          "cls": "tile",
+          "html": "<strong>Waiting time</strong>",
+          "size": 47,
+          "delay": 0
+        },
+        {
+          "id": "cell1",
+          "x": 518.3333333333333,
+          "y": 375,
+          "w": 403.3333333333333,
+          "h": 245,
+          "cls": "tile",
+          "html": "<strong>Cold start</strong>",
+          "size": 47,
+          "delay": 65
+        },
+        {
+          "id": "cell2",
+          "x": 955.6666666666666,
+          "y": 375,
+          "w": 403.3333333333333,
+          "h": 245,
+          "cls": "tile",
+          "html": "<strong>Resource usage</strong>",
+          "size": 47,
+          "delay": 130
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 754,
+          "w": 1200,
+          "h": 24,
+          "cls": "source",
+          "html": "CONCEPTUAL ILLUSTRATION",
+          "size": 0
+        }
+      ],
+      "sources": [],
+      "context": "",
+      "time": 11.4,
+      "compare": ""
+    },
+    {
+      "title": "Control-flow",
+      "topic": "Data-centric Workflow Orchestration",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 218,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 105,
+          "y": 140,
+          "w": 1230,
+          "h": 202,
+          "cls": "white",
+          "html": "Workflow orchestration",
+          "size": 80
+        },
+        {
+          "id": "mode",
+          "x": 90,
+          "y": 375,
+          "w": 1260,
+          "h": 60,
+          "cls": "blueText",
+          "html": "Control-flow",
+          "size": 54
+        },
+        {
+          "id": "label0",
+          "x": 90,
+          "y": 470,
+          "w": 250,
+          "h": 58,
+          "cls": "dark",
+          "html": "Function 1",
+          "size": 37
+        },
+        {
+          "id": "time-track0",
+          "x": 370,
+          "y": 484,
+          "w": 890,
+          "h": 38,
+          "cls": "bartrack",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "label1",
+          "x": 90,
+          "y": 570,
+          "w": 250,
+          "h": 58,
+          "cls": "dark",
+          "html": "Function 2",
+          "size": 37
+        },
+        {
+          "id": "time-track1",
+          "x": 370,
+          "y": 584,
+          "w": 890,
+          "h": 38,
+          "cls": "bartrack",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "time-first",
+          "x": 370,
+          "y": 484,
+          "w": 471.70000000000005,
+          "h": 38,
+          "cls": "timebar",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "time-second",
+          "x": 841.7,
+          "y": 584,
+          "w": 382.7,
+          "h": 38,
+          "cls": "timebar",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "time-note",
+          "x": 100,
+          "y": 675,
+          "w": 1240,
+          "h": 49,
+          "cls": "dark",
+          "html": "Start after predecessor completes",
+          "size": 39
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "Conceptual timeline · <a href=\"https://doi.org/10.1145/3623278.3624755\" target=\"_blank\" rel=\"noopener\">[9] Li et al. · ASPLOS ’23 Vol. 4 (published 2024) ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "df"
+      ],
+      "compare": "dataflow",
+      "context": ""
+    },
+    {
+      "title": "Data-flow",
+      "topic": "Data-centric Workflow Orchestration",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 218,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 105,
+          "y": 140,
+          "w": 1230,
+          "h": 202,
+          "cls": "white",
+          "html": "Workflow orchestration",
+          "size": 80
+        },
+        {
+          "id": "mode",
+          "x": 90,
+          "y": 375,
+          "w": 1260,
+          "h": 60,
+          "cls": "blueText",
+          "html": "Data-flow",
+          "size": 54
+        },
+        {
+          "id": "label0",
+          "x": 90,
+          "y": 470,
+          "w": 250,
+          "h": 58,
+          "cls": "dark",
+          "html": "Function 1",
+          "size": 37
+        },
+        {
+          "id": "time-track0",
+          "x": 370,
+          "y": 484,
+          "w": 890,
+          "h": 38,
+          "cls": "bartrack",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "label1",
+          "x": 90,
+          "y": 570,
+          "w": 250,
+          "h": 58,
+          "cls": "dark",
+          "html": "Function 2",
+          "size": 37
+        },
+        {
+          "id": "time-track1",
+          "x": 370,
+          "y": 584,
+          "w": 890,
+          "h": 38,
+          "cls": "bartrack",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "time-first",
+          "x": 370,
+          "y": 484,
+          "w": 471.70000000000005,
+          "h": 38,
+          "cls": "timebar",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "time-second",
+          "x": 592.5,
+          "y": 584,
+          "w": 382.7,
+          "h": 38,
+          "cls": "timebar",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "time-note",
+          "x": 100,
+          "y": 675,
+          "w": 1240,
+          "h": 49,
+          "cls": "dark",
+          "html": "Start when required data is ready",
+          "size": 39
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "Conceptual timeline · <a href=\"https://doi.org/10.1145/3623278.3624755\" target=\"_blank\" rel=\"noopener\">[9] Li et al. · ASPLOS ’23 Vol. 4 (published 2024) ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "df"
+      ],
+      "compare": "dataflow",
+      "context": ""
+    },
+    {
+      "title": "DataFlower results",
+      "topic": "Data-centric Workflow Orchestration",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": -36,
+          "y": 233,
+          "w": 620,
+          "h": 480,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title-bg",
+          "x": 590,
+          "y": 115,
+          "w": 850,
+          "h": 135,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title",
+          "x": 610,
+          "y": 124,
+          "w": 810,
+          "h": 116,
+          "cls": "white",
+          "html": "DataFlower results",
+          "size": 66
+        },
+        {
+          "id": "paper-df",
+          "x": 70,
+          "y": 258,
+          "w": 535,
+          "h": 452,
+          "cls": "paper",
+          "html": "<img alt=\"Original research paper excerpt supplied by the presenter\" src=\"assets/part3-papers/df.webp\">",
+          "size": 0
+        },
+        {
+          "id": "metric0",
+          "x": 653,
+          "y": 307,
+          "w": 337,
+          "h": 143,
+          "cls": "blueText",
+          "html": "−35.4%",
+          "size": 82
+        },
+        {
+          "id": "metriclabel0",
+          "x": 653,
+          "y": 452,
+          "w": 337,
+          "h": 90,
+          "cls": "dark",
+          "html": "P99 latency",
+          "size": 35
+        },
+        {
+          "id": "metric1",
+          "x": 1000,
+          "y": 307,
+          "w": 337,
+          "h": 143,
+          "cls": "blueText",
+          "html": "3.8×",
+          "size": 91
+        },
+        {
+          "id": "metriclabel1",
+          "x": 1000,
+          "y": 452,
+          "w": 337,
+          "h": 90,
+          "cls": "dark",
+          "html": "Peak throughput",
+          "size": 35
+        },
+        {
+          "id": "df-context",
+          "x": 650,
+          "y": 590,
+          "w": 700,
+          "h": 72,
+          "cls": "muted",
+          "html": "Up to · evaluated serverless designs",
+          "size": 30
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "Up to · vs. evaluated serverless designs · <a href=\"https://doi.org/10.1145/3623278.3624755\" target=\"_blank\" rel=\"noopener\">[9] Li et al. · ASPLOS ’23 Vol. 4 (published 2024) ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "df"
+      ],
+      "context": "Up to · vs. evaluated serverless designs",
+      "time": 4.8,
+      "compare": ""
+    },
+    {
+      "title": "Schedule near data",
+      "topic": "Data-centric Workflow Orchestration",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 128,
+          "w": 1278,
+          "h": 166,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "headline",
+          "x": 103,
+          "y": 139,
+          "w": 1234,
+          "h": 144,
+          "cls": "white",
+          "html": "Schedule near data",
+          "size": 76
+        },
+        {
+          "id": "worker0",
+          "x": 100,
+          "y": 380,
+          "w": 380,
+          "h": 250,
+          "cls": "tile worker",
+          "html": "<strong>Worker 1</strong><small>Data cached</small>",
+          "size": 40,
+          "delay": 0
+        },
+        {
+          "id": "worker1",
+          "x": 530,
+          "y": 380,
+          "w": 380,
+          "h": 250,
+          "cls": "soft worker",
+          "html": "<strong>Worker 2</strong><small>Available capacity</small>",
+          "size": 40,
+          "delay": 0
+        },
+        {
+          "id": "worker2",
+          "x": 960,
+          "y": 380,
+          "w": 380,
+          "h": 250,
+          "cls": "soft worker",
+          "html": "<strong>Worker 3</strong><small>Available capacity</small>",
+          "size": 40,
+          "delay": 0
+        },
+        {
+          "id": "data-job0",
+          "x": 125,
+          "y": 554,
+          "w": 46,
+          "h": 47,
+          "cls": "job",
+          "html": "f1",
+          "size": 21,
+          "delay": 0
+        },
+        {
+          "id": "data-job1",
+          "x": 179,
+          "y": 554,
+          "w": 46,
+          "h": 47,
+          "cls": "job",
+          "html": "f2",
+          "size": 21,
+          "delay": 45
+        },
+        {
+          "id": "data-job2",
+          "x": 233,
+          "y": 554,
+          "w": 46,
+          "h": 47,
+          "cls": "job",
+          "html": "f3",
+          "size": 21,
+          "delay": 90
+        },
+        {
+          "id": "data-job3",
+          "x": 555,
+          "y": 554,
+          "w": 46,
+          "h": 47,
+          "cls": "job",
+          "html": "f4",
+          "size": 21,
+          "delay": 135
+        },
+        {
+          "id": "data-job4",
+          "x": 609,
+          "y": 554,
+          "w": 46,
+          "h": 47,
+          "cls": "job",
+          "html": "f5",
+          "size": 21,
+          "delay": 180
+        },
+        {
+          "id": "data-job5",
+          "x": 985,
+          "y": 554,
+          "w": 46,
+          "h": 47,
+          "cls": "job",
+          "html": "f6",
+          "size": 21,
+          "delay": 225
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 754,
+          "w": 1200,
+          "h": 24,
+          "cls": "source",
+          "html": "CONCEPTUAL ILLUSTRATION",
+          "size": 0
+        }
+      ],
+      "sources": [],
+      "context": "",
+      "time": 5.4,
+      "compare": "locality"
+    },
+    {
+      "title": "Everyone wants the same worker",
+      "topic": "Data-centric Workflow Orchestration",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 128,
+          "w": 1278,
+          "h": 166,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "headline",
+          "x": 103,
+          "y": 139,
+          "w": 1234,
+          "h": 144,
+          "cls": "white",
+          "html": "Everyone wants the same worker",
+          "size": 64
+        },
+        {
+          "id": "worker0",
+          "x": 100,
+          "y": 380,
+          "w": 380,
+          "h": 250,
+          "cls": "tile worker",
+          "html": "<strong>Worker 1</strong><small>Data cached</small>",
+          "size": 40,
+          "delay": 0
+        },
+        {
+          "id": "worker1",
+          "x": 530,
+          "y": 380,
+          "w": 380,
+          "h": 250,
+          "cls": "soft worker",
+          "html": "<strong>Worker 2</strong><small>Available capacity</small>",
+          "size": 40,
+          "delay": 0
+        },
+        {
+          "id": "worker2",
+          "x": 960,
+          "y": 380,
+          "w": 380,
+          "h": 250,
+          "cls": "soft worker",
+          "html": "<strong>Worker 3</strong><small>Available capacity</small>",
+          "size": 40,
+          "delay": 0
+        },
+        {
+          "id": "data-job0",
+          "x": 125,
+          "y": 554,
+          "w": 46,
+          "h": 47,
+          "cls": "job",
+          "html": "f1",
+          "size": 21,
+          "delay": 0
+        },
+        {
+          "id": "data-job1",
+          "x": 179,
+          "y": 554,
+          "w": 46,
+          "h": 47,
+          "cls": "job",
+          "html": "f2",
+          "size": 21,
+          "delay": 45
+        },
+        {
+          "id": "data-job2",
+          "x": 233,
+          "y": 554,
+          "w": 46,
+          "h": 47,
+          "cls": "job",
+          "html": "f3",
+          "size": 21,
+          "delay": 90
+        },
+        {
+          "id": "data-job3",
+          "x": 287,
+          "y": 554,
+          "w": 46,
+          "h": 47,
+          "cls": "job",
+          "html": "f4",
+          "size": 21,
+          "delay": 135
+        },
+        {
+          "id": "data-job4",
+          "x": 341,
+          "y": 554,
+          "w": 46,
+          "h": 47,
+          "cls": "job",
+          "html": "f5",
+          "size": 21,
+          "delay": 180
+        },
+        {
+          "id": "data-job5",
+          "x": 395,
+          "y": 554,
+          "w": 46,
+          "h": 47,
+          "cls": "job",
+          "html": "f6",
+          "size": 21,
+          "delay": 225
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 754,
+          "w": 1200,
+          "h": 24,
+          "cls": "source",
+          "html": "CONCEPTUAL ILLUSTRATION",
+          "size": 0
+        }
+      ],
+      "sources": [],
+      "context": "",
+      "time": 5.6,
+      "compare": "locality"
+    },
+    {
+      "title": "Load balancing becomes a problem",
+      "topic": "Data-centric Workflow Orchestration",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 128,
+          "w": 1278,
+          "h": 166,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "headline",
+          "x": 103,
+          "y": 139,
+          "w": 1234,
+          "h": 144,
+          "cls": "white",
+          "html": "Load balancing becomes a problem",
+          "size": 64
+        },
+        {
+          "id": "worker0",
+          "x": 100,
+          "y": 380,
+          "w": 380,
+          "h": 250,
+          "cls": "tile worker",
+          "html": "<strong>Worker 1</strong><small>Data cached</small>",
+          "size": 40,
+          "delay": 0
+        },
+        {
+          "id": "worker1",
+          "x": 530,
+          "y": 380,
+          "w": 380,
+          "h": 250,
+          "cls": "soft worker",
+          "html": "<strong>Worker 2</strong><small>Available capacity</small>",
+          "size": 40,
+          "delay": 0
+        },
+        {
+          "id": "worker2",
+          "x": 960,
+          "y": 380,
+          "w": 380,
+          "h": 250,
+          "cls": "soft worker",
+          "html": "<strong>Worker 3</strong><small>Available capacity</small>",
+          "size": 40,
+          "delay": 0
+        },
+        {
+          "id": "data-job0",
+          "x": 125,
+          "y": 554,
+          "w": 46,
+          "h": 47,
+          "cls": "job",
+          "html": "f1",
+          "size": 21,
+          "delay": 0
+        },
+        {
+          "id": "data-job1",
+          "x": 179,
+          "y": 554,
+          "w": 46,
+          "h": 47,
+          "cls": "job",
+          "html": "f2",
+          "size": 21,
+          "delay": 45
+        },
+        {
+          "id": "data-job2",
+          "x": 555,
+          "y": 554,
+          "w": 46,
+          "h": 47,
+          "cls": "job",
+          "html": "f3",
+          "size": 21,
+          "delay": 90
+        },
+        {
+          "id": "data-job3",
+          "x": 609,
+          "y": 554,
+          "w": 46,
+          "h": 47,
+          "cls": "job",
+          "html": "f4",
+          "size": 21,
+          "delay": 135
+        },
+        {
+          "id": "data-job4",
+          "x": 985,
+          "y": 554,
+          "w": 46,
+          "h": 47,
+          "cls": "job",
+          "html": "f5",
+          "size": 21,
+          "delay": 180
+        },
+        {
+          "id": "data-job5",
+          "x": 1039,
+          "y": 554,
+          "w": 46,
+          "h": 47,
+          "cls": "job",
+          "html": "f6",
+          "size": 21,
+          "delay": 225
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 754,
+          "w": 1200,
+          "h": 24,
+          "cls": "source",
+          "html": "CONCEPTUAL ILLUSTRATION",
+          "size": 0
+        }
+      ],
+      "sources": [],
+      "context": "",
+      "time": 2.8,
+      "compare": "locality"
+    },
+    {
+      "title": "Balance three objectives",
+      "topic": "Data-centric Workflow Orchestration",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 128,
+          "w": 1278,
+          "h": 166,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "headline",
+          "x": 103,
+          "y": 139,
+          "w": 1234,
+          "h": 144,
+          "cls": "white",
+          "html": "Balance three objectives",
+          "size": 76
+        },
+        {
+          "id": "cell0",
+          "x": 81,
+          "y": 375,
+          "w": 403.3333333333333,
+          "h": 245,
+          "cls": "tile",
+          "html": "<strong>Data locality</strong>",
+          "size": 47,
+          "delay": 0
+        },
+        {
+          "id": "cell1",
+          "x": 518.3333333333333,
+          "y": 375,
+          "w": 403.3333333333333,
+          "h": 245,
+          "cls": "tile",
+          "html": "<strong>Load balancing</strong>",
+          "size": 47,
+          "delay": 65
+        },
+        {
+          "id": "cell2",
+          "x": 955.6666666666666,
+          "y": 375,
+          "w": 403.3333333333333,
+          "h": 245,
+          "cls": "tile",
+          "html": "<strong>Intermediate memory</strong>",
+          "size": 47,
+          "delay": 130
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 754,
+          "w": 1200,
+          "h": 24,
+          "cls": "source",
+          "html": "CONCEPTUAL ILLUSTRATION",
+          "size": 0
+        }
+      ],
+      "sources": [],
+      "context": "",
+      "time": 11.8,
+      "compare": ""
+    },
+    {
+      "title": "Separate functions: scale independently",
+      "topic": "From Static to Adaptive Function Fusion",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 128,
+          "w": 1278,
+          "h": 166,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "headline",
+          "x": 103,
+          "y": 139,
+          "w": 1234,
+          "h": 144,
+          "cls": "white",
+          "html": "Separate functions: scale independently",
+          "size": 64
+        },
+        {
+          "id": "fn0",
+          "x": 185,
+          "y": 417,
+          "w": 165,
+          "h": 122,
+          "cls": "fn",
+          "html": "F1",
+          "size": 62,
+          "delay": 0
+        },
+        {
+          "id": "fnedge0",
+          "x": 352,
+          "y": 447,
+          "w": 266,
+          "h": 58,
+          "cls": "edge",
+          "html": "<svg viewBox=\"0 0 100 30\"><path d=\"M5 15H91m-12-10 12 10-12 10\"/><circle cx=\"8\" cy=\"15\" r=\"4\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "fn1",
+          "x": 620,
+          "y": 417,
+          "w": 165,
+          "h": 122,
+          "cls": "fn",
+          "html": "F2",
+          "size": 62,
+          "delay": 70
+        },
+        {
+          "id": "fnedge1",
+          "x": 787,
+          "y": 447,
+          "w": 266,
+          "h": 58,
+          "cls": "edge",
+          "html": "<svg viewBox=\"0 0 100 30\"><path d=\"M5 15H91m-12-10 12 10-12 10\"/><circle cx=\"8\" cy=\"15\" r=\"4\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "fn2",
+          "x": 1055,
+          "y": 417,
+          "w": 165,
+          "h": 122,
+          "cls": "fn",
+          "html": "F3",
+          "size": 62,
+          "delay": 140
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 754,
+          "w": 1200,
+          "h": 24,
+          "cls": "source",
+          "html": "CONCEPTUAL ILLUSTRATION",
+          "size": 0
+        }
+      ],
+      "sources": [],
+      "context": "",
+      "time": 10.7,
+      "compare": "fusion"
+    },
+    {
+      "title": "What if we fuse everything?",
+      "topic": "From Static to Adaptive Function Fusion",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 128,
+          "w": 1278,
+          "h": 166,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "headline",
+          "x": 103,
+          "y": 139,
+          "w": 1234,
+          "h": 144,
+          "cls": "white",
+          "html": "What if we fuse everything?",
+          "size": 64
+        },
+        {
+          "id": "groupA",
+          "x": 398,
+          "y": 350,
+          "w": 644,
+          "h": 248,
+          "cls": "fusiongroup",
+          "html": "SHARED RUNTIME",
+          "size": 22
+        },
+        {
+          "id": "fn0",
+          "x": 443,
+          "y": 417,
+          "w": 165,
+          "h": 122,
+          "cls": "fn",
+          "html": "F1",
+          "size": 62,
+          "delay": 0
+        },
+        {
+          "id": "fnedge0",
+          "x": 610,
+          "y": 447,
+          "w": 28,
+          "h": 58,
+          "cls": "edge",
+          "html": "<svg viewBox=\"0 0 100 30\"><path d=\"M5 15H91m-12-10 12 10-12 10\"/><circle cx=\"8\" cy=\"15\" r=\"4\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "fn1",
+          "x": 640,
+          "y": 417,
+          "w": 165,
+          "h": 122,
+          "cls": "fn",
+          "html": "F2",
+          "size": 62,
+          "delay": 70
+        },
+        {
+          "id": "fnedge1",
+          "x": 807,
+          "y": 447,
+          "w": 28,
+          "h": 58,
+          "cls": "edge",
+          "html": "<svg viewBox=\"0 0 100 30\"><path d=\"M5 15H91m-12-10 12 10-12 10\"/><circle cx=\"8\" cy=\"15\" r=\"4\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "fn2",
+          "x": 837,
+          "y": 417,
+          "w": 165,
+          "h": 122,
+          "cls": "fn",
+          "html": "F3",
+          "size": 62,
+          "delay": 140
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 754,
+          "w": 1200,
+          "h": 24,
+          "cls": "source",
+          "html": "CONCEPTUAL ILLUSTRATION",
+          "size": 0
+        }
+      ],
+      "sources": [],
+      "context": "",
+      "time": 4,
+      "compare": "fusion"
+    },
+    {
+      "title": "FUSIONIZE++",
+      "topic": "From Static to Adaptive Function Fusion",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": -35,
+          "y": 235,
+          "w": 605,
+          "h": 438,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-fus",
+          "x": 78,
+          "y": 251,
+          "w": 512,
+          "h": 424,
+          "cls": "paper",
+          "html": "<img alt=\"Original research paper excerpt supplied by the presenter\" src=\"assets/part3-papers/fus.webp\">",
+          "size": 0
+        },
+        {
+          "id": "paper-title-bg",
+          "x": 620,
+          "y": 128,
+          "w": 740,
+          "h": 135,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title",
+          "x": 642,
+          "y": 137,
+          "w": 696,
+          "h": 116,
+          "cls": "white",
+          "html": "FUSIONIZE++",
+          "size": 64
+        },
+        {
+          "id": "paper-point",
+          "x": 650,
+          "y": 332,
+          "w": 680,
+          "h": 288,
+          "cls": "dark",
+          "html": "Dynamic task inlining · infrastructure optimization",
+          "size": 61
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "<a href=\"https://doi.org/10.1109/TCC.2024.3451108\" target=\"_blank\" rel=\"noopener\">[10] Schirmer et al. · IEEE TCC 2024 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "fus"
+      ],
+      "context": "",
+      "time": 6.2,
+      "compare": ""
+    },
+    {
+      "title": "Cheaper, but much slower",
+      "topic": "From Static to Adaptive Function Fusion",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 128,
+          "w": 1278,
+          "h": 166,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "headline",
+          "x": 103,
+          "y": 139,
+          "w": 1234,
+          "h": 144,
+          "cls": "white",
+          "html": "Cheaper, but much slower",
+          "size": 76
+        },
+        {
+          "id": "metric0",
+          "x": 145,
+          "y": 342,
+          "w": 575,
+          "h": 192,
+          "cls": "blueText",
+          "html": "−17%",
+          "size": 122
+        },
+        {
+          "id": "metriclabel0",
+          "x": 157,
+          "y": 545,
+          "w": 551,
+          "h": 102,
+          "cls": "dark",
+          "html": "Cost · fully fused",
+          "size": 42
+        },
+        {
+          "id": "metric1",
+          "x": 720,
+          "y": 342,
+          "w": 575,
+          "h": 192,
+          "cls": "blueText",
+          "html": "13×",
+          "size": 122
+        },
+        {
+          "id": "metriclabel1",
+          "x": 732,
+          "y": 545,
+          "w": 551,
+          "h": 102,
+          "cls": "dark",
+          "html": "Latency · vs. optimized",
+          "size": 42
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "TREE-COLD · fully local vs. optimized · author copy, p. 8 · <a href=\"https://doi.org/10.1109/TCC.2024.3451108\" target=\"_blank\" rel=\"noopener\">[10] Schirmer et al. · IEEE TCC 2024 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "fus"
+      ],
+      "context": "TREE-COLD · fully local vs. optimized · author copy, p. 8",
+      "time": 9,
+      "compare": ""
+    },
+    {
+      "title": "Find a better grouping",
+      "topic": "From Static to Adaptive Function Fusion",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 128,
+          "w": 1278,
+          "h": 166,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "headline",
+          "x": 103,
+          "y": 139,
+          "w": 1234,
+          "h": 144,
+          "cls": "white",
+          "html": "Find a better grouping",
+          "size": 76
+        },
+        {
+          "id": "groupA",
+          "x": 244,
+          "y": 350,
+          "w": 447,
+          "h": 248,
+          "cls": "fusiongroup",
+          "html": "SHARED RUNTIME",
+          "size": 22
+        },
+        {
+          "id": "groupB",
+          "x": 1006,
+          "y": 350,
+          "w": 240,
+          "h": 248,
+          "cls": "fusiongroup",
+          "html": "INDEPENDENT",
+          "size": 20
+        },
+        {
+          "id": "fn0",
+          "x": 289,
+          "y": 417,
+          "w": 165,
+          "h": 122,
+          "cls": "fn",
+          "html": "F1",
+          "size": 62,
+          "delay": 0
+        },
+        {
+          "id": "fnedge0",
+          "x": 456,
+          "y": 447,
+          "w": 28,
+          "h": 58,
+          "cls": "edge",
+          "html": "<svg viewBox=\"0 0 100 30\"><path d=\"M5 15H91m-12-10 12 10-12 10\"/><circle cx=\"8\" cy=\"15\" r=\"4\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "fn1",
+          "x": 486,
+          "y": 417,
+          "w": 165,
+          "h": 122,
+          "cls": "fn",
+          "html": "F2",
+          "size": 62,
+          "delay": 70
+        },
+        {
+          "id": "fnedge1",
+          "x": 653,
+          "y": 447,
+          "w": 385,
+          "h": 58,
+          "cls": "edge",
+          "html": "<svg viewBox=\"0 0 100 30\"><path d=\"M5 15H91m-12-10 12 10-12 10\"/><circle cx=\"8\" cy=\"15\" r=\"4\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "fn2",
+          "x": 1040,
+          "y": 417,
+          "w": 165,
+          "h": 122,
+          "cls": "fn",
+          "html": "F3",
+          "size": 62,
+          "delay": 140
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 754,
+          "w": 1200,
+          "h": 24,
+          "cls": "source",
+          "html": "CONCEPTUAL ILLUSTRATION",
+          "size": 0
+        }
+      ],
+      "sources": [],
+      "context": "",
+      "time": 8.8,
+      "compare": "fusion"
+    },
+    {
+      "title": "From FUSIONIZE++ to AdaFuse",
+      "topic": "From Static to Adaptive Function Fusion",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": -36,
+          "y": 233,
+          "w": 620,
+          "h": 480,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title-bg",
+          "x": 590,
+          "y": 65,
+          "w": 850,
+          "h": 125,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title",
+          "x": 610,
+          "y": 73,
+          "w": 810,
+          "h": 109,
+          "cls": "white",
+          "html": "AdaFuse: Adaptive Function Fusion",
+          "size": 46
+        },
+        {
+          "id": "paper-sub",
+          "x": 610,
+          "y": 202,
+          "w": 810,
+          "h": 50,
+          "cls": "dark",
+          "html": "ACM TACO · 2026",
+          "size": 32
+        },
+        {
+          "id": "paper-ada",
+          "x": 70,
+          "y": 281,
+          "w": 535,
+          "h": 405,
+          "cls": "paper",
+          "html": "<img alt=\"Original research paper excerpt supplied by the presenter\" src=\"assets/part3-papers/ada.webp\">",
+          "size": 0
+        },
+        {
+          "id": "paper-point",
+          "x": 655,
+          "y": 296,
+          "w": 690,
+          "h": 345,
+          "cls": "dark",
+          "html": "Adapt to changing workloads<br><br>Joint fusion & instance reconfiguration",
+          "size": 58
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "<a href=\"https://doi.org/10.1145/3859287\" target=\"_blank\" rel=\"noopener\">[11] Lin et al. · ACM TACO (indexed 2026) ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "fus",
+        "ada"
+      ],
+      "context": "",
+      "time": 5.7,
+      "compare": ""
+    },
+    {
+      "title": "Adapt grouping to workload",
+      "topic": "From Static to Adaptive Function Fusion",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 128,
+          "w": 1278,
+          "h": 166,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "headline",
+          "x": 103,
+          "y": 139,
+          "w": 1234,
+          "h": 144,
+          "cls": "white",
+          "html": "Adapt grouping to workload",
+          "size": 76
+        },
+        {
+          "id": "groupA",
+          "x": 244,
+          "y": 350,
+          "w": 447,
+          "h": 248,
+          "cls": "fusiongroup",
+          "html": "SHARED RUNTIME",
+          "size": 22
+        },
+        {
+          "id": "groupB",
+          "x": 1006,
+          "y": 350,
+          "w": 240,
+          "h": 248,
+          "cls": "fusiongroup",
+          "html": "INDEPENDENT",
+          "size": 20
+        },
+        {
+          "id": "fn0",
+          "x": 289,
+          "y": 417,
+          "w": 165,
+          "h": 122,
+          "cls": "fn",
+          "html": "F1",
+          "size": 62,
+          "delay": 0
+        },
+        {
+          "id": "fnedge0",
+          "x": 456,
+          "y": 447,
+          "w": 28,
+          "h": 58,
+          "cls": "edge",
+          "html": "<svg viewBox=\"0 0 100 30\"><path d=\"M5 15H91m-12-10 12 10-12 10\"/><circle cx=\"8\" cy=\"15\" r=\"4\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "fn1",
+          "x": 486,
+          "y": 417,
+          "w": 165,
+          "h": 122,
+          "cls": "fn",
+          "html": "F2",
+          "size": 62,
+          "delay": 70
+        },
+        {
+          "id": "fnedge1",
+          "x": 653,
+          "y": 447,
+          "w": 385,
+          "h": 58,
+          "cls": "edge",
+          "html": "<svg viewBox=\"0 0 100 30\"><path d=\"M5 15H91m-12-10 12 10-12 10\"/><circle cx=\"8\" cy=\"15\" r=\"4\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "fn2",
+          "x": 1040,
+          "y": 417,
+          "w": 165,
+          "h": 122,
+          "cls": "fn",
+          "html": "F3",
+          "size": 62,
+          "delay": 140
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "Research source · <a href=\"https://doi.org/10.1145/3859287\" target=\"_blank\" rel=\"noopener\">[11] Lin et al. · ACM TACO (indexed 2026) ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "ada"
+      ],
+      "context": "",
+      "time": 9.3,
+      "compare": ""
+    },
+    {
+      "title": "Less resource allocation",
+      "topic": "From Static to Adaptive Function Fusion",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 128,
+          "w": 1278,
+          "h": 166,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "headline",
+          "x": 103,
+          "y": 139,
+          "w": 1234,
+          "h": 144,
+          "cls": "white",
+          "html": "Less resource allocation",
+          "size": 76
+        },
+        {
+          "id": "metric0",
+          "x": 145,
+          "y": 342,
+          "w": 575,
+          "h": 192,
+          "cls": "blueText",
+          "html": "−49.4%",
+          "size": 122
+        },
+        {
+          "id": "metriclabel0",
+          "x": 157,
+          "y": 545,
+          "w": 551,
+          "h": 102,
+          "cls": "dark",
+          "html": "Up to · allocated resources",
+          "size": 42
+        },
+        {
+          "id": "metric1",
+          "x": 720,
+          "y": 342,
+          "w": 575,
+          "h": 192,
+          "cls": "blueText",
+          "html": "SLO ✓",
+          "size": 122
+        },
+        {
+          "id": "metriclabel1",
+          "x": 732,
+          "y": 545,
+          "w": 551,
+          "h": 102,
+          "cls": "dark",
+          "html": "Maintained in evaluation",
+          "size": 42
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "Up to vs. baselines · reported in indexed abstract; full text not verified · <a href=\"https://doi.org/10.1145/3859287\" target=\"_blank\" rel=\"noopener\">[11] Lin et al. · ACM TACO (indexed 2026) ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "ada"
+      ],
+      "context": "Up to vs. baselines · reported in indexed abstract; full text not verified",
+      "time": 6.5,
+      "compare": ""
+    },
+    {
+      "title": "VM, containers and serverless coexist",
+      "topic": "Conclusion & Research Outlook",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 128,
+          "w": 1278,
+          "h": 166,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "headline",
+          "x": 103,
+          "y": 139,
+          "w": 1234,
+          "h": 144,
+          "cls": "white",
+          "html": "VM, containers and serverless coexist",
+          "size": 64
+        },
+        {
+          "id": "cell0",
+          "x": 81,
+          "y": 375,
+          "w": 403.3333333333333,
+          "h": 245,
+          "cls": "tile",
+          "html": "<strong>VM</strong>",
+          "size": 47,
+          "delay": 0
+        },
+        {
+          "id": "cell1",
+          "x": 518.3333333333333,
+          "y": 375,
+          "w": 403.3333333333333,
+          "h": 245,
+          "cls": "tile",
+          "html": "<strong>Container</strong>",
+          "size": 47,
+          "delay": 65
+        },
+        {
+          "id": "cell2",
+          "x": 955.6666666666666,
+          "y": 375,
+          "w": 403.3333333333333,
+          "h": 245,
+          "cls": "tile",
+          "html": "<strong>Serverless</strong>",
+          "size": 47,
+          "delay": 130
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 754,
+          "w": 1200,
+          "h": 24,
+          "cls": "source",
+          "html": "CONCEPTUAL ILLUSTRATION",
+          "size": 0
+        }
+      ],
+      "sources": [],
+      "context": "",
+      "time": 7,
+      "compare": ""
+    },
+    {
+      "title": "From automatic scaling to intelligent execution",
+      "topic": "Conclusion & Research Outlook",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 145,
+          "w": 1278,
+          "h": 225,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "headline",
+          "x": 100,
+          "y": 150,
+          "w": 1240,
+          "h": 210,
+          "cls": "white",
+          "html": "Intelligent Execution",
+          "size": 98
+        },
+        {
+          "id": "cell0",
+          "x": 81,
+          "y": 433,
+          "w": 403.3333333333333,
+          "h": 235,
+          "cls": "tile",
+          "html": "<strong>When?</strong><small>Allocate resources</small>",
+          "size": 47,
+          "delay": 0
+        },
+        {
+          "id": "cell1",
+          "x": 518.3333333333333,
+          "y": 433,
+          "w": 403.3333333333333,
+          "h": 235,
+          "cls": "tile",
+          "html": "<strong>Where?</strong><small>Place computation</small>",
+          "size": 47,
+          "delay": 65
+        },
+        {
+          "id": "cell2",
+          "x": 955.6666666666666,
+          "y": 433,
+          "w": 403.3333333333333,
+          "h": 235,
+          "cls": "tile",
+          "html": "<strong>How?</strong><small>Organize functions</small>",
+          "size": 47,
+          "delay": 130
+        },
+        {
+          "id": "finish",
+          "x": 140,
+          "y": 700,
+          "w": 1160,
+          "h": 46,
+          "cls": "muted",
+          "html": "Beyond automatic scaling",
+          "size": 33
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 754,
+          "w": 1200,
+          "h": 24,
+          "cls": "source",
+          "html": "CONCEPTUAL ILLUSTRATION",
+          "size": 0
+        }
+      ],
+      "sources": [],
+      "context": "",
+      "time": 10.8,
+      "compare": ""
+    }
+  ],
+  "notes": [
+    "Now that we have examined the current limitations and trade-offs, there are two questions we need to answer.",
+    "Where is this computing model heading in the future? And from an engineer's perspective, what research directions should we explore next?",
+    "To understand where the future might take us, let's go back to 2019, when two research groups at UC Berkeley published papers offering different perspectives on this topic.",
+    "One group saw the potential for serverless to become the default computing model of the cloud era.",
+    "In their view, moving from serverful to serverless computing is similar to moving from assembly language to high-level programming languages.",
+    "[Transition: Return to the two perspectives from 2019.]",
+    "Meanwhile, the other group's paper, One Step Forward, Two Steps Back, focused on the limitations of this model.",
+    "This brings us to the question: how must serverless evolve to realize its original potential?",
+    "First, let's revisit one of the key characteristics of FaaS: statelessness.\n\nWhen a function wants to reuse data from a previous invocation, it typically needs to access an external storage system.",
+    "But what if our application needs to read and write data continuously? In this case, the network becomes the bottleneck.",
+    "The solution is to bring data closer to the functions.",
+    "In 2025, a paper on RTSFaaS introduced a different approach.\n\nThe researchers take advantage of caches on workers using two mechanisms: RDMA and affinity-aware leasing.",
+    "First, RDMA, or Remote Direct Memory Access.\n\nRDMA allows computer A to read from or write directly to the RAM of computer B over a network.\n\nIts advantage is that the data transfer bypasses the remote CPU and operating system's normal data path, allowing direct access to the remote machine's memory.",
+    "The second mechanism is affinity-aware leasing.\n\nThis approach helps schedule requests on workers with the strongest data affinity. If we introduce a third worker, the mechanism helps determine which worker is the best choice.\n\nThe diagram illustrates how the worker that already holds data A is preferred.\n\nTo explain this in more detail, let me give a quick example.\n\n[Draw workers 1, 2, and 3 on the board.]\n\nWorker 1 holds cache A, which contains data that workers 2 and 3 need to execute their functions. RDMA is the hardware-supported mechanism that allows workers 2 and 3 to access worker 1's memory directly. Leasing, on the other hand, grants exclusive access rights, controls who can read or write the data, and helps coordinate scheduling and load balancing when multiple workers are involved.",
+    "With these mechanisms, the system achieves up to five times the throughput of Boki and twenty times that of Beldi in the reported experiments.",
+    "So, one direction for serverless is to support stateful applications more efficiently, rather than focusing only on stateless functions.",
+    "The second direction concerns the platform that runs serverless applications.\n\nToday, many FaaS systems are built on container orchestration tools such as Kubernetes. However, Kubernetes was originally designed with long-running workloads in mind, so it includes multiple complex layers of abstraction.",
+    "In contrast, FaaS workloads involve tasks that can start and finish very frequently.",
+    "This leads to two major issues: orchestration latency and cold start bursts.\n\nSo why not design an orchestration system specifically for these characteristics?",
+    "This is the approach taken by Dirigent, a paper published at SOSP in 2024.\n\nThe researchers redesigned the orchestrator from the ground up. It acts like a specialized operating system for serverless and FaaS, aiming to eliminate the complexity of Kubernetes and address the latency associated with bursts of cold starts.",
+    "In their experiments, Dirigent could start 2,500 sandboxes per second, achieving 1,250 times the startup throughput of Knative in the corresponding experiment.",
+    "In other words, rather than optimizing only the functions, we can also optimize the underlying system that executes them.",
+    "Another limitation identified in the two 2019 papers was support for specialized hardware resources.\n\nNow, let's consider serverless in the context of an AI workload.",
+    "Suppose we want to deploy a large language model using a serverless approach.\n\nEvery time we start a new instance, we may need to load tens of gigabytes of model weights into GPU memory.",
+    "When there are no requests, the system can release the GPU to avoid paying for idle resources.",
+    "As a result, scale-to-zero may no longer be as effective: repeatedly releasing resources and reloading tens of gigabytes of model weights can lead to recurring cold starts.",
+    "In 2024, ServerlessLLM addressed this problem by taking advantage of multi-tier storage on GPU servers and prioritizing scheduling based on the location of model data.",
+    "First, fast multi-tier loading: the system stores models on the server's local storage and uses a new file format to read data in parallel, allowing models to load several times faster.\n\nSecond, live migration: it quickly moves an ongoing AI inference session to another machine by transferring tokens rather than the entire memory state, freeing the GPU for another request.",
+    "Third, optimized scheduling: the system automatically estimates which server can start the model fastest and directs the request to that server.",
+    "In 2025, Torpor took another step toward addressing the cost of GPUs.",
+    "Torpor keeps multiple models in main memory and loads the required model onto the GPU only when a request arrives.",
+    "This allows multiple models to share a GPU instead of requiring a dedicated GPU for every model.",
+    "In a pilot deployment, the system reduced GPU provisioning costs for users by 70 percent.",
+    "So, serverless is gradually expanding beyond simple event-processing tasks toward more complex workloads such as AI.",
+    "The final direction concerns how we organize functions.\n\nOne problem we face here is the need to repeatedly transfer data between components through S3.",
+    "Eventually, they chose to combine the processing components.\n\nBut can we reduce communication overhead while still retaining the benefits of serverless?",
+    "In 2025, AlloyStack introduced an interesting approach.",
+    "Instead of running functions in the same workflow in completely separate address spaces, AlloyStack allows them to share an address space while using memory protection mechanisms.",
+    "In some of the tested workflows, the system achieved a speedup of up to 78.3 times.\n\nThis opens up another direction: functions do not necessarily need separate execution environments just because they are defined as separate functions.",
+    "We have now explored several directions in which serverless is evolving.\n\nBut from the perspective of an engineer who wants to continue researching this model, what problems should we address next?\n\nOur group will focus on three levels: resource allocation, data organization, and function execution.",
+    "For the first problem, suppose a new request arrives while all the warm containers are busy.",
+    "Normally, we could start another container. However, creating a new container may introduce a cold start.",
+    "But is that really necessary if one of the existing containers is going to finish its task in just a few milliseconds?\n\nInstead of automatically creating another container, we can weigh the waiting time against the cost of a cold start.",
+    "This is one of the ideas behind CIDRE, a paper published at ASPLOS in 2025.",
+    "In the experiments, this approach reduced the cold start ratio by up to 75.1 percent.",
+    "The challenge, however, is knowing how much longer a container will take to finish its current task.\n\nIf our prediction is wrong, waiting may actually take longer than starting a new container.",
+    "A possible research direction is therefore to build a scheduler that adapts to the workload and balances waiting time, cold starts, and the amount of resources the system needs to maintain.",
+    "Next, let's return to the problem of moving data between functions.\n\nA paper called DataFlower proposes orchestrating workflows based on the data flow itself, rather than relying primarily on control flow.",
+    "In suitable cases, the next function can begin processing as soon as its required data is ready, without waiting for the entire data transfer to finish.",
+    "In the experiments, DataFlower reduced P99 latency by up to 35.4 percent and increased peak throughput by up to 3.8 times.",
+    "However, suppose we always prioritize placing functions on the worker that already holds the data.",
+    "What happens if all the functions need data located on the same worker?",
+    "At that point, we face another problem: load balancing.",
+    "So the research question is not simply how to bring computation closer to data. It is how to balance data locality, load distribution, and the memory needed to store intermediate data.",
+    "The final research direction our group will focus on is adaptive function fusion.\n\nAs we saw earlier, separating functions allows us to scale each function independently, but it also introduces communication overhead.",
+    "So what happens if we fuse all the functions into a single function?",
+    "A 2024 paper called FUSIONIZE++ conducted experiments on AWS Lambda to investigate this problem.",
+    "In one cold-start scenario, fusing all the functions was 17 percent cheaper, but up to thirteen times slower than the optimized configuration.\n\nThis shows that function fusion is not always a good solution by itself.",
+    "Instead of choosing between fully separate and fully fused functions, can we automatically decide which functions should be grouped together?",
+    "This problem was studied in FUSIONIZE++ and, more recently, in a 2026 paper called AdaFuse.",
+    "What is particularly interesting about AdaFuse is that it can adjust function groupings as the workload changes, while also considering the transition between configurations.\n\nThis shows that there are already concrete approaches to automatically fusing and splitting functions in response to changing workloads.",
+    "The reported results show a reduction in resource allocation of up to 49.4 percent while maintaining SLO attainment.",
+    "To conclude, let's return to our original question. We can see that serverless does not necessarily have to replace virtual machines or containers completely.",
+    "Instead, one direction for serverless is to enable systems to make decisions that are appropriate for each workload.\n\nPerhaps the future of serverless is not just about automatic scaling, but also about intelligent execution: when to allocate resources, where to execute computations, and how to organize that execution."
+  ],
+  "viNotes": [
+    "Như vậy, sau khi tìm hiểu về những giới hạn và trade-off hiện tại, chúng ta sẽ phải trả lời hai câu hỏi:",
+    "Liệu trong tương lai mô hình này sẽ tiến về đâu, và đối với góc nhìn của các kỹ sư hiện tại, chúng ta sẽ phải nghiên cứu những hướng nào tiếp theo?",
+    "Để biết được câu chuyện tương lai sẽ đi về đâu, chúng ta hãy quay lại năm 2019, với hai bài báo đến từ hai nhóm nghiên cứu tại UC Berkeley, khi mà họ có những góc nhìn khác nhau về vấn đề này.",
+    "Một nhóm nhận thấy Serverless có tiềm năng trở thành mô hình điện toán mặc định trong kỷ nguyên đám mây.",
+    "Việc chuyển từ Serverful sang Serverless, theo cách nhìn của họ, giống như một bước tiến từ Assembly lên các ngôn ngữ lập trình bậc cao.",
+    " [Chuyển ý: trở lại hai góc nhìn của năm 2019.]",
+    "Trong khi đó, bài báo One Step Forward, Two Steps Back của nhóm còn lại tập trung vào những điểm hạn chế của mô hình này.",
+    "Do đó, câu hỏi đặt ra là Serverless cần tiến hóa như thế nào để hiện thực hóa được tiềm năng ban đầu?",
+    "Đầu tiên, chúng ta hãy nhìn lại một đặc tính của FaaS, đó là Stateless. Khi mà một function không duy trì được trạng thái bền vững, nếu nó muốn sử dụng lại dữ liệu từ lần thực thi trước, thông thường nó sẽ phải truy cập vào một hệ thống lưu trữ bên ngoài.",
+    "Nhưng bây giờ, nếu ứng dụng của chúng ta liên tục phải đọc và ghi dữ liệu thì sao? Phần chi phí phát sinh từ việc di chuyển dữ liệu qua mạng có thể trở thành bottleneck của cả hệ thống.",
+    "Hướng giải quyết là đưa dữ liệu đến gần nơi thực thi hơn.",
+    "Vào năm 2025, một bài báo về RTSFaaS đã đưa ra cách tiếp cận khác.\n\nThay vì liên tục truy cập vào remote storage, họ tận dụng dữ liệu được cache tại các worker, kết hợp với RDMA để giảm chi phí điều phối.",
+    "RDMA cho phép truy cập bộ nhớ từ xa qua mạng mà không cần CPU và hệ điều hành phía đích tham gia đường truyền dữ liệu thông thường. RTSFaaS sử dụng one-sided RDMA để giảm chi phí chuyển quyền truy cập dữ liệu.",
+    "Affinity-aware leasing phân quyền truy cập dữ liệu cho worker dựa trên mức độ liên quan giữa function và dữ liệu; nhờ đó tận dụng cache. Sơ đồ minh họa ưu tiên worker có dữ liệu A.",
+    "Trong thực nghiệm, hệ thống đạt hiệu năng cao hơn tới 5 lần so với Boki và 20 lần so với Beldi.",
+    "Như vậy, một hướng phát triển của Serverless là làm sao để hỗ trợ các ứng dụng Stateful hiệu quả hơn, thay vì chỉ tập trung vào những function không trạng thái.",
+    "Hướng thứ hai nằm ở chính cách mà nền tảng Serverless vận hành bên dưới.\n\nHiện tại, nhiều hệ thống FaaS được xây dựng dựa trên các công cụ điều phối container như Kubernetes.\n\nNhưng chúng ta hãy để ý rằng, Kubernetes vốn được thiết kế hướng đến những workload có vòng đời tương đối dài.",
+    "Trong khi đó, đặc tính của FaaS lại là các tác vụ có thể được khởi tạo và kết thúc liên tục.",
+    "Vậy tại sao chúng ta không thiết kế một hệ thống điều phối dành riêng cho đặc tính đó?",
+    "Đây cũng chính là cách tiếp cận của Dirigent, một bài báo được công bố tại SOSP năm 2024.",
+    "Trong thực nghiệm, họ có thể khởi tạo 2.500 sandbox mỗi giây, với thông lượng khởi tạo cao hơn 1.250 lần so với Knative trong thí nghiệm tương ứng.",
+    "Tức là thay vì chỉ tối ưu function, chúng ta còn có thể tối ưu chính hệ thống đứng phía sau việc thực thi các function đó.",
+    "Một giới hạn khác mà hai bài báo năm 2019 đề cập đến là khả năng hỗ trợ các tài nguyên phần cứng chuyên dụng.\n\nBây giờ, chúng ta thử đặt Serverless vào một bài toán AI.",
+    "Giả sử chúng ta muốn triển khai một mô hình ngôn ngữ lớn theo mô hình Serverless.\n\nMỗi lần khởi tạo, chúng ta lại phải load hàng chục gigabyte trọng số của mô hình vào GPU.",
+    "Khi không còn request, hệ thống có thể giải phóng GPU để tránh chi phí tài nguyên nhàn rỗi.",
+    "Như vậy, liệu việc scale-to-zero còn thực sự hiệu quả hay không?",
+    "Vào năm 2024, ServerlessLLM giải quyết vấn đề này bằng cách tận dụng hệ thống lưu trữ đa tầng ngay trên các máy chủ GPU và ưu tiên lập lịch dựa trên vị trí dữ liệu của mô hình.",
+    "ServerlessLLM tận dụng các tầng lưu trữ và bộ nhớ ngay trên máy chủ GPU để tăng tốc quá trình load checkpoint.",
+    "Scheduler chọn máy chủ dựa trên vị trí checkpoint và thời gian khởi tạo dự kiến.",
+    "Đến năm 2025, Torpor tiếp tục giải quyết bài toán chi phí GPU.",
+    "Torpor giữ nhiều model trong bộ nhớ chính và chỉ chuyển model cần thiết lên GPU khi có request.",
+    "GPU được chia sẻ giữa các model thay vì phải dành riêng GPU cho từng model.",
+    "Trong triển khai thí điểm, hệ thống giảm được 70% chi phí cấp phát GPU cho người dùng.",
+    "Như vậy, Serverless đang dần mở rộng phạm vi ứng dụng của mình, từ những tác vụ xử lý sự kiện đơn giản sang những workload phức tạp hơn như AI.",
+    "Và hướng phát triển cuối cùng liên quan đến cách chúng ta tổ chức các function.\n\nNếu như các bạn còn nhớ case study Amazon Prime Video ở phần trước, một trong những vấn đề của họ là phải liên tục truyền dữ liệu giữa các thành phần thông qua S3.",
+    "Cuối cùng, họ lựa chọn gộp các thành phần xử lý lại với nhau.\n\nNhưng bây giờ, liệu chúng ta có thể giảm được chi phí giao tiếp đó mà vẫn giữ lại những lợi ích của Serverless hay không?",
+    "Vào năm 2025, AlloyStack đưa ra một cách tiếp cận khá thú vị.",
+    "Thay vì để các function trong cùng một workflow chạy ở những không gian địa chỉ hoàn toàn riêng biệt, họ cho phép chúng chia sẻ không gian địa chỉ, kết hợp với cơ chế bảo vệ bộ nhớ.",
+    "Trong một số workflow được thử nghiệm, hệ thống đạt mức tăng tốc lên tới 78,3 lần.\n\nĐiều này đặt ra một hướng phát triển khác: chúng ta không nhất thiết phải tách riêng môi trường thực thi của từng function chỉ vì chúng được định nghĩa là những function riêng biệt.",
+    "Như vậy, chúng ta vừa đi qua những hướng mà Serverless đang phát triển.\n\nNhưng nếu bây giờ đứng dưới góc nhìn của một kỹ sư muốn tiếp tục nghiên cứu mô hình này, chúng ta sẽ phải giải quyết những bài toán nào?\n\nỞ đây, nhóm sẽ tập trung vào ba cấp độ: cách cấp phát tài nguyên, cách tổ chức dữ liệu và cách tổ chức thực thi các function.",
+    "Đối với bài toán đầu tiên, giả sử bây giờ hệ thống nhận được một request mới, nhưng tất cả các warm container đều đang bận.",
+    "Thông thường, chúng ta có thể khởi tạo thêm một container.",
+    "Nhưng liệu việc đó có thực sự cần thiết không, nếu như chỉ vài mili-giây nữa sẽ có một container hoàn thành công việc?\n\nThay vì mặc định tạo thêm container, họ cân nhắc giữa thời gian chờ và chi phí cold start.",
+    "Đây chính là một trong những ý tưởng của CIDRE, một bài báo tại ASPLOS năm 2025.",
+    "Trong thực nghiệm, cách tiếp cận này giúp giảm tỷ lệ cold start tới 75,1%.",
+    "Nhưng vấn đề nằm ở chỗ, làm sao chúng ta biết được một container sẽ hoàn thành công việc sau bao lâu?\n\nNếu chúng ta dự đoán sai, việc chờ đợi có thể còn chậm hơn cả việc tạo container mới.",
+    "Do đó, một hướng nghiên cứu tiếp theo là làm sao xây dựng được một scheduler có thể thích ứng với workload, cân bằng giữa thời gian chờ, cold start và lượng tài nguyên mà hệ thống phải duy trì.",
+    "Tiếp theo, chúng ta quay lại bài toán di chuyển dữ liệu giữa các function.\n\nMột bài báo có tên DataFlower đưa ra một cách tiếp cận là thay vì điều phối workflow chủ yếu dựa trên Control-flow, chúng ta có thể điều phối dựa trên chính luồng dữ liệu, tức là Data-flow.",
+    "Khi dữ liệu đã sẵn sàng, trong những trường hợp phù hợp, function tiếp theo có thể bắt đầu xử lý mà không cần đợi toàn bộ quá trình truyền dữ liệu kết thúc.",
+    "Trong thực nghiệm, DataFlower giảm P99 latency tới 35,4% và tăng thông lượng đỉnh tới 3,8 lần.",
+    "Tuy nhiên, bây giờ giả sử chúng ta luôn ưu tiên đặt function tại worker đang chứa dữ liệu.",
+    "Điều gì sẽ xảy ra nếu tất cả các function đều cần truy cập dữ liệu tại cùng một worker?",
+    "Lúc đó, chúng ta lại gặp bài toán Load Balancing.",
+    "Như vậy, câu hỏi nghiên cứu không đơn thuần là làm sao đưa computation đến gần data, mà là làm sao cân bằng được giữa Data Locality, khả năng phân phối tải và lượng bộ nhớ dành cho dữ liệu trung gian.",
+    "Và hướng nghiên cứu cuối cùng mà nhóm muốn tập trung vào là Adaptive Function Fusion.\n\nNhư chúng ta đã thấy ở phần trước, việc tách các function ra riêng biệt giúp chúng ta có thể scale từng function một cách độc lập, nhưng đồng thời cũng làm phát sinh chi phí giao tiếp.",
+    "Vậy nếu chúng ta gộp toàn bộ các function lại với nhau thì sao?",
+    "Một bài báo năm 2024 có tên FUSIONIZE++ đã thực hiện thí nghiệm trên AWS Lambda để đánh giá vấn đề này.",
+    "Trong một kịch bản cold start, cấu hình gộp toàn bộ function có chi phí thấp hơn 17%, nhưng lại chậm hơn tới 13 lần so với cấu hình được tối ưu.\n\nTức là bản thân việc gộp các function không phải lúc nào cũng là giải pháp tốt.",
+    "Vậy thay vì lựa chọn giữa tách hoàn toàn và gộp hoàn toàn, liệu chúng ta có thể tự động quyết định những function nào nên được gộp lại hay không?",
+    "Vấn đề này đã được nghiên cứu trong FUSIONIZE++, và gần đây hơn là bài báo AdaFuse vào năm 2026.",
+    "Điểm đáng chú ý của AdaFuse là họ có thể điều chỉnh cách nhóm các function khi workload thay đổi, đồng thời xem xét cả quá trình chuyển đổi giữa các cấu hình.\n\nNhư vậy, việc tự động hợp nhất và tách các function theo workload đã có những hướng giải quyết cụ thể.",
+    "Kết quả được báo cáo là giảm lượng tài nguyên cấp phát tới 49,4% mà vẫn duy trì khả năng đáp ứng SLO.",
+    "Như vậy, nếu quay trở lại câu hỏi ban đầu, chúng ta có thể thấy Serverless không nhất thiết phải thay thế hoàn toàn VM hay Container.",
+    "Thay vào đó, một hướng phát triển của mô hình này là làm sao để hệ thống tự đưa ra những quyết định phù hợp với từng workload.\n\nVà có lẽ, câu chuyện tương lai của Serverless không chỉ còn là Automatic Scaling, mà còn là Intelligent Execution: khi nào nên cấp phát tài nguyên, nên thực thi ở đâu và nên tổ chức việc thực thi như thế nào."
+  ],
+  "refs": {
+    "rt": [
+      "[3] Zhao et al. · USENIX ATC 2025",
+      "https://www.usenix.org/conference/atc25/presentation/zhao-jianjun",
+      "https://www.usenix.org/system/files/atc25-zhao-jianjun.pdf",
+      "Towards High-Performance Transactional Stateful Serverless Workflows with Affinity-Aware Leasing",
+      "Jianjun Zhao et al.",
+      "Affinity-aware leasing · RDMA"
+    ],
+    "dir": [
+      "[4] Cvetković et al. · SOSP 2024",
+      "https://doi.org/10.1145/3694715.3695966",
+      "https://anakli.inf.ethz.ch/papers/dirigent_sosp24.pdf",
+      "Dirigent: Lightweight Serverless Orchestration",
+      "Lazar Cvetković et al.",
+      "Lightweight FaaS control plane"
+    ],
+    "llm": [
+      "[5] Fu et al. · OSDI 2024",
+      "https://www.usenix.org/conference/osdi24/presentation/fu",
+      "https://www.usenix.org/system/files/osdi24-fu.pdf",
+      "ServerlessLLM: Low-Latency Serverless Inference for Large Language Models",
+      "Yao Fu et al.",
+      "Local checkpoints · locality-aware scheduling"
+    ],
+    "tor": [
+      "[6] Yu et al. · USENIX ATC 2025",
+      "https://www.usenix.org/conference/atc25/presentation/yu",
+      "https://home.cse.ust.hk/~weiwa/papers/torpor-atc25.pdf",
+      "Torpor: GPU-Enabled Serverless Computing for Low-Latency, Resource-Efficient Inference",
+      "Minchen Yu et al.",
+      "Late binding · model swapping"
+    ],
+    "alloy": [
+      "[7] You et al. · EuroSys 2025",
+      "https://doi.org/10.1145/3689031.3717490",
+      "https://madsys.cs.tsinghua.edu.cn/publication/alloystack-a-library-operating-system-for-serverless-workflow-applications/eurosys25-you.pdf",
+      "AlloyStack: A Library Operating System for Serverless Workflow Applications",
+      "Jianing You et al.",
+      "Shared address space · MPK"
+    ],
+    "cid": [
+      "[8] Liu et al. · ASPLOS 2025",
+      "https://doi.org/10.1145/3676641.3716253",
+      "https://tddg.github.io/assets/pdf/asplos25-cidre.pdf",
+      "Concurrency-Informed Orchestration for Serverless Functions",
+      "Qichang Liu et al.",
+      "Delayed warm start vs. cold start"
+    ],
+    "df": [
+      "[9] Li et al. · ASPLOS ’23 Vol. 4 (published 2024)",
+      "https://doi.org/10.1145/3623278.3624755",
+      "https://chenc10.github.io/assets/pdf/2024_asplos_dataflower.pdf",
+      "DataFlower: Exploiting the Data-flow Paradigm for Serverless Workflow Orchestration",
+      "Zijun Li et al.",
+      "Data-ready triggering · asynchronous transfer"
+    ],
+    "fus": [
+      "[10] Schirmer et al. · IEEE TCC 2024",
+      "https://doi.org/10.1109/TCC.2024.3451108",
+      "https://arxiv.org/pdf/2311.04875",
+      "FUSIONIZE++: Improving Serverless Application Performance Using Dynamic Task Inlining and Infrastructure Optimization",
+      "Trever Schirmer et al.",
+      "Dynamic task inlining · infrastructure optimization"
+    ],
+    "ada": [
+      "[11] Lin et al. · ACM TACO (indexed 2026)",
+      "https://doi.org/10.1145/3859287",
+      "https://www.scilit.com/scholars/019f2699d805728abf57c6d99eb1278a",
+      "AdaFuse: Adaptive Function Fusion for Dynamic Serverless Workflows",
+      "Zixuan Lin et al.",
+      "Abstract only · full text not verified"
+    ]
+  },
+  "sources": {
+    "vision": {
+      "name": "[1] Jonas et al. · Berkeley Technical Report, 2019",
+      "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2019/EECS-2019-3.html"
+    },
+    "critique": {
+      "name": "[2] Hellerstein et al. · CIDR 2019 (preprint 2018)",
+      "url": "https://arxiv.org/abs/1812.03651"
+    },
+    "rt": {
+      "name": "[3] Zhao et al. · USENIX ATC 2025",
+      "url": "https://www.usenix.org/conference/atc25/presentation/zhao-jianjun",
+      "pdf": "https://www.usenix.org/system/files/atc25-zhao-jianjun.pdf"
+    },
+    "dir": {
+      "name": "[4] Cvetković et al. · SOSP 2024",
+      "url": "https://doi.org/10.1145/3694715.3695966",
+      "pdf": "https://anakli.inf.ethz.ch/papers/dirigent_sosp24.pdf"
+    },
+    "llm": {
+      "name": "[5] Fu et al. · OSDI 2024",
+      "url": "https://www.usenix.org/conference/osdi24/presentation/fu",
+      "pdf": "https://www.usenix.org/system/files/osdi24-fu.pdf"
+    },
+    "tor": {
+      "name": "[6] Yu et al. · USENIX ATC 2025",
+      "url": "https://www.usenix.org/conference/atc25/presentation/yu",
+      "pdf": "https://home.cse.ust.hk/~weiwa/papers/torpor-atc25.pdf"
+    },
+    "alloy": {
+      "name": "[7] You et al. · EuroSys 2025",
+      "url": "https://doi.org/10.1145/3689031.3717490",
+      "pdf": "https://madsys.cs.tsinghua.edu.cn/publication/alloystack-a-library-operating-system-for-serverless-workflow-applications/eurosys25-you.pdf"
+    },
+    "cid": {
+      "name": "[8] Liu et al. · ASPLOS 2025",
+      "url": "https://doi.org/10.1145/3676641.3716253",
+      "pdf": "https://tddg.github.io/assets/pdf/asplos25-cidre.pdf"
+    },
+    "df": {
+      "name": "[9] Li et al. · ASPLOS ’23 Vol. 4 (published 2024)",
+      "url": "https://doi.org/10.1145/3623278.3624755",
+      "pdf": "https://chenc10.github.io/assets/pdf/2024_asplos_dataflower.pdf"
+    },
+    "fus": {
+      "name": "[10] Schirmer et al. · IEEE TCC 2024",
+      "url": "https://doi.org/10.1109/TCC.2024.3451108",
+      "pdf": "https://arxiv.org/pdf/2311.04875"
+    },
+    "ada": {
+      "name": "[11] Lin et al. · ACM TACO (indexed 2026)",
+      "url": "https://doi.org/10.1145/3859287",
+      "pdf": "https://www.scilit.com/scholars/019f2699d805728abf57c6d99eb1278a"
+    }
+  },
+  "images": {
+    "vision": "assets/part3-papers/vision.png",
+    "critique": "assets/part3-papers/critique.png",
+    "rt": "assets/part3-papers/rt.png",
+    "dir": "assets/part3-papers/dir.png",
+    "llm": "assets/part3-papers/llm.webp",
+    "tor": "assets/part3-papers/tor.webp",
+    "alloy": "assets/part3-papers/alloy.webp",
+    "cid": "assets/part3-papers/cid.webp",
+    "df": "assets/part3-papers/df.webp",
+    "fus": "assets/part3-papers/fus.webp",
+    "ada": "assets/part3-papers/ada.webp"
+  },
+  "source": "Serverless_Presentation_part3.html",
+  "sourceHash": "3cedb824bb5398987935ae5b1ee399ebcdb00053627ac16270c02ba242850edd"
+}

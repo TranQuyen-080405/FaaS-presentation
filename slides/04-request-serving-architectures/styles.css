@@ -1,0 +1,31 @@
+/* Layout adapted from the supplied diagram references. */
+.reveal .slides section#topic-04,#topic-04 .slide-inner{background:#fff}
+#topic-04 .topic-body{display:block;height:456px}
+#topic-04 .topic-visual{height:456px}
+#topic-04 .motion-packet{fill:#2563eb}
+
+#serving-reference .ref-text{fill:#111827;font:400 22px "Segoe UI",Arial,sans-serif}
+#serving-reference .ref-title{font-weight:600}
+#serving-reference .ref-small{font-size:19px}
+#serving-reference .ref-tiny{font-size:17px}
+#serving-reference .ref-node,#serving-reference .ref-frame{fill:#fff;stroke:#94a3b8;stroke-width:1.8}
+#serving-reference .ref-frame{stroke-width:1.5}
+#serving-reference .ref-node.compute{fill:#eff6ff;stroke:#2563eb}
+#serving-reference .ref-node.handler{fill:#f0fdf4;stroke:#059669}
+#serving-reference .ref-node.shared{fill:#fffaf2;stroke:#b26700}
+#serving-reference .ref-node.fn-blue{fill:#dbeafe;stroke:#2563eb}
+#serving-reference .ref-node.fn-amber{fill:#fef3c7;stroke:#b26700}
+#serving-reference .ref-node.warm{fill:#fff7f7;stroke:#c62828}
+#serving-reference .ref-node.cold{fill:#eff6ff;stroke:#2563eb}
+#serving-reference .ref-text.warm{fill:#b91c1c}
+#serving-reference .ref-text.cold,#serving-reference .ref-text.blue{fill:#1d4ed8}
+#serving-reference .ref-dashed{fill:none;stroke:#64748b;stroke-width:1.8;stroke-dasharray:8 6}
+#serving-reference .ref-edge{fill:none;stroke:#64748b;stroke-width:1.8;stroke-linejoin:round}
+#serving-reference .ref-edge.blue{stroke:#2563eb;stroke-width:2.2}
+#serving-reference .ref-rule{fill:none;stroke:#cbd5e1;stroke-width:1.2}
+#serving-reference .app-1{fill:#eff6ff;stroke:#2563eb}
+#serving-reference .app-2{fill:#f0fdf4;stroke:#059669}
+#serving-reference .app-3{fill:#fff7ed;stroke:#d97706}
+#serving-reference .ref-text.app-key-1{fill:#1d4ed8}
+#serving-reference .ref-text.app-key-2{fill:#047857}
+#serving-reference .ref-text.app-key-3{fill:#b45309}

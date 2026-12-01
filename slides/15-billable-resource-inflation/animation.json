@@ -1,0 +1,66 @@
+[
+  {
+    "cue": "Đọc trace Huawei và baseline actual usage bằng 1.",
+    "paragraphs": [
+      1
+    ],
+    "focus": ".actual-row",
+    "idle": [
+      {
+        "selector": ".actual-row .row-outline",
+        "kind": "frame",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "So sánh mean billable CPU-time với actual CPU-time.",
+    "paragraphs": [
+      2
+    ],
+    "focus": ".cpu-models",
+    "idle": [
+      {
+        "selector": ".cpu-models .row-outline",
+        "kind": "frame",
+        "duration": 6500,
+        "stagger": 180,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "So sánh mean billable memory-time với actual memory-time.",
+    "paragraphs": [
+      3
+    ],
+    "focus": ".memory-models",
+    "idle": [
+      {
+        "selector": ".memory-models .row-outline",
+        "kind": "frame",
+        "duration": 6500,
+        "stagger": 180,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Đọc tỷ lệ request dùng dưới nửa allocation và giữ phạm vi resource-time.",
+    "paragraphs": [
+      4
+    ],
+    "focus": ".utilization",
+    "idle": [
+      {
+        "selector": ".utilization .stat-frame",
+        "kind": "frame",
+        "duration": 6500,
+        "stagger": 180,
+        "offset": 0
+      }
+    ]
+  }
+]

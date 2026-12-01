@@ -1,0 +1,11 @@
+{
+  "source": "[C] Section 3.1, Table 1, PDF page 5",
+  "year": 2019,
+  "payload_kb": 1,
+  "s3_write_read_ms": {
+    "Lambda": 108,
+    "EC2": 106
+  },
+  "zeromq_round_trip_ms": 0.29,
+  "table_reported_s3_relative_latency": 365
+}

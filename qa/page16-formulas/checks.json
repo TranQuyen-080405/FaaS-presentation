@@ -1,0 +1,205 @@
+{
+  "states": [
+    {
+      "width": 1280,
+      "step": 0,
+      "bad": [],
+      "visibleRows": 1,
+      "subscripts": 5,
+      "fractions": 1,
+      "numeratorAbove": true,
+      "signs": [
+        567.546875
+      ],
+      "namespace": "http://www.w3.org/1998/Math/MathML",
+      "formulas": [
+        "Cost_perexec = T(m) * C(p,m) + F(p)",
+        "Cost_IaaS = ceil(N / VM_rmax) * C_VM(p)",
+        "Cost_PaaS = I * T * C"
+      ]
+    },
+    {
+      "width": 1280,
+      "step": 1,
+      "bad": [],
+      "visibleRows": 2,
+      "subscripts": 5,
+      "fractions": 1,
+      "numeratorAbove": true,
+      "signs": [
+        567.546875,
+        567.546875
+      ],
+      "namespace": "http://www.w3.org/1998/Math/MathML",
+      "formulas": [
+        "Cost_perexec = T(m) * C(p,m) + F(p)",
+        "Cost_IaaS = ceil(N / VM_rmax) * C_VM(p)",
+        "Cost_PaaS = I * T * C"
+      ]
+    },
+    {
+      "width": 1280,
+      "step": 2,
+      "bad": [],
+      "visibleRows": 3,
+      "subscripts": 5,
+      "fractions": 1,
+      "numeratorAbove": true,
+      "signs": [
+        567.546875,
+        567.546875,
+        567.546875
+      ],
+      "namespace": "http://www.w3.org/1998/Math/MathML",
+      "formulas": [
+        "Cost_perexec = T(m) * C(p,m) + F(p)",
+        "Cost_IaaS = ceil(N / VM_rmax) * C_VM(p)",
+        "Cost_PaaS = I * T * C"
+      ]
+    },
+    {
+      "width": 1280,
+      "step": 3,
+      "bad": [],
+      "visibleRows": 3,
+      "subscripts": 5,
+      "fractions": 1,
+      "numeratorAbove": true,
+      "signs": [
+        567.546875,
+        567.546875,
+        567.546875
+      ],
+      "namespace": "http://www.w3.org/1998/Math/MathML",
+      "formulas": [
+        "Cost_perexec = T(m) * C(p,m) + F(p)",
+        "Cost_IaaS = ceil(N / VM_rmax) * C_VM(p)",
+        "Cost_PaaS = I * T * C"
+      ]
+    },
+    {
+      "width": 1920,
+      "step": 0,
+      "bad": [],
+      "visibleRows": 1,
+      "subscripts": 5,
+      "fractions": 1,
+      "numeratorAbove": true,
+      "signs": [
+        851.3203125
+      ],
+      "namespace": "http://www.w3.org/1998/Math/MathML",
+      "formulas": [
+        "Cost_perexec = T(m) * C(p,m) + F(p)",
+        "Cost_IaaS = ceil(N / VM_rmax) * C_VM(p)",
+        "Cost_PaaS = I * T * C"
+      ]
+    },
+    {
+      "width": 1920,
+      "step": 1,
+      "bad": [],
+      "visibleRows": 2,
+      "subscripts": 5,
+      "fractions": 1,
+      "numeratorAbove": true,
+      "signs": [
+        851.3203125,
+        851.3203125
+      ],
+      "namespace": "http://www.w3.org/1998/Math/MathML",
+      "formulas": [
+        "Cost_perexec = T(m) * C(p,m) + F(p)",
+        "Cost_IaaS = ceil(N / VM_rmax) * C_VM(p)",
+        "Cost_PaaS = I * T * C"
+      ]
+    },
+    {
+      "width": 1920,
+      "step": 2,
+      "bad": [],
+      "visibleRows": 3,
+      "subscripts": 5,
+      "fractions": 1,
+      "numeratorAbove": true,
+      "signs": [
+        851.3203125,
+        851.3203125,
+        851.3203125
+      ],
+      "namespace": "http://www.w3.org/1998/Math/MathML",
+      "formulas": [
+        "Cost_perexec = T(m) * C(p,m) + F(p)",
+        "Cost_IaaS = ceil(N / VM_rmax) * C_VM(p)",
+        "Cost_PaaS = I * T * C"
+      ]
+    },
+    {
+      "width": 1920,
+      "step": 3,
+      "bad": [],
+      "visibleRows": 3,
+      "subscripts": 5,
+      "fractions": 1,
+      "numeratorAbove": true,
+      "signs": [
+        851.3203125,
+        851.3203125,
+        851.3203125
+      ],
+      "namespace": "http://www.w3.org/1998/Math/MathML",
+      "formulas": [
+        "Cost_perexec = T(m) * C(p,m) + F(p)",
+        "Cost_IaaS = ceil(N / VM_rmax) * C_VM(p)",
+        "Cost_PaaS = I * T * C"
+      ]
+    }
+  ],
+  "motion": [
+    {
+      "step": 0,
+      "held": 2,
+      "running": 2,
+      "borders": [
+        "rgb(133, 153, 188)",
+        "rgb(133, 153, 188)"
+      ],
+      "changed": true
+    },
+    {
+      "step": 1,
+      "held": 2,
+      "running": 2,
+      "borders": [
+        "rgb(135, 154, 187)",
+        "rgb(135, 154, 187)"
+      ],
+      "changed": true
+    },
+    {
+      "step": 2,
+      "held": 2,
+      "running": 2,
+      "borders": [
+        "rgb(135, 154, 187)",
+        "rgb(135, 154, 187)"
+      ],
+      "changed": true
+    },
+    {
+      "step": 3,
+      "held": 6,
+      "running": 6,
+      "borders": [
+        "rgb(135, 154, 188)",
+        "rgb(91, 122, 199)",
+        "rgb(45, 89, 212)",
+        "rgb(29, 78, 216)",
+        "rgb(91, 122, 199)",
+        "rgb(129, 149, 189)"
+      ],
+      "changed": true
+    }
+  ],
+  "failures": []
+}

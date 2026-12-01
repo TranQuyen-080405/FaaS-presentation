@@ -1,0 +1,14 @@
+{
+  "pdf_pages": 28,
+  "divider_pages": [
+    2,
+    10,
+    23
+  ],
+  "original_slides_preserved_except_page_numbers": true,
+  "new_ids": [
+    "part-01",
+    "part-02",
+    "part-03"
+  ]
+}

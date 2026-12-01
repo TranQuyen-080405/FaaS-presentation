@@ -1,0 +1,92 @@
+[
+  {
+    "cue": "Nhìn workload và phân biệt autoscaling với việc cấp phát thủ công.",
+    "paragraphs": [
+      1
+    ],
+    "focus": ".workload-group",
+    "idle": [
+      {
+        "selector": ".workload-group .diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 120,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Theo workload tới autoscaler do provider vận hành.",
+    "paragraphs": [
+      2
+    ],
+    "focus": ".provider-group",
+    "idle": [
+      {
+        "selector": ".autoscaler>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "workload-0",
+        "workload-1",
+        "workload-2"
+      ]
+    ]
+  },
+  {
+    "cue": "Theo provider bố trí execution environments và điều chỉnh capacity.",
+    "paragraphs": [
+      3
+    ],
+    "focus": ".instance-group",
+    "idle": [
+      {
+        "selector": ".instance-group .diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 120,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "capacity-0",
+        "capacity-1",
+        "capacity-2"
+      ]
+    ]
+  },
+  {
+    "cue": "Chốt lợi ích giảm quản lý VM; chuyển sang các giới hạn ở trang sau.",
+    "paragraphs": [
+      4
+    ],
+    "focus": ".provider-group,.instance-group",
+    "idle": [
+      {
+        "selector": ".autoscaler>.diagram-shape,.instance-group .diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 120,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "workload-0",
+        "workload-1",
+        "workload-2"
+      ],
+      [
+        "capacity-0",
+        "capacity-1",
+        "capacity-2"
+      ]
+    ]
+  }
+]

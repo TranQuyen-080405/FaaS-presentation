@@ -1,0 +1,43 @@
+[
+  {
+    "cue": "Giới thiệu mô hình lập trình cho compute, data và mục tiêu ứng dụng; giải thích hai tầng trên.",
+    "paragraphs": [
+      1,
+      2
+    ],
+    "focus": ".node.compute,.node.storage,.node.network"
+  },
+  {
+    "cue": "Đến “Tài nguyên có thể gồm”: hiện base cloud và hardware; CPU/GPU/TPU là ví dụ phần cứng.",
+    "paragraphs": [
+      3
+    ],
+    "focus": ".node.compute"
+  },
+  {
+    "cue": "Đến “Hiệu năng cũng cần”: hiện dòng điều phối / isolation; chỉ IAM và ranh giới dịch vụ.",
+    "paragraphs": [
+      4
+    ],
+    "focus": "[data-part=\"iam\"]",
+    "emphasis": ".serverless-boundary"
+  },
+  {
+    "cue": "Đến “Review 2026 nhấn mạnh”: hiện feedback; gắn đo lường với cấu hình, billing và thời điểm khảo sát.",
+    "paragraphs": [
+      5
+    ],
+    "flows": [
+      [
+        "feedback"
+      ]
+    ]
+  },
+  {
+    "cue": "Đến “Serverless đã giảm”: hiện ba điểm kết luận; giữ hình đầy đủ đến hết bài.",
+    "paragraphs": [
+      6
+    ],
+    "emphasis": ".closing"
+  }
+]

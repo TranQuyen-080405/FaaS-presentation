@@ -1,0 +1,647 @@
+{
+  "frames": [
+    {
+      "width": 1280,
+      "index": 0,
+      "slide": 18
+    },
+    {
+      "width": 1280,
+      "index": 1,
+      "slide": 18
+    },
+    {
+      "width": 1280,
+      "index": 2,
+      "slide": 19
+    },
+    {
+      "width": 1280,
+      "index": 3,
+      "slide": 19
+    },
+    {
+      "width": 1280,
+      "index": 4,
+      "slide": 19
+    },
+    {
+      "width": 1280,
+      "index": 5,
+      "slide": 19
+    },
+    {
+      "width": 1280,
+      "index": 6,
+      "slide": 19
+    },
+    {
+      "width": 1280,
+      "index": 7,
+      "slide": 19
+    },
+    {
+      "width": 1280,
+      "index": 8,
+      "slide": 20
+    },
+    {
+      "width": 1280,
+      "index": 9,
+      "slide": 20
+    },
+    {
+      "width": 1280,
+      "index": 10,
+      "slide": 20
+    },
+    {
+      "width": 1280,
+      "index": 11,
+      "slide": 21
+    },
+    {
+      "width": 1280,
+      "index": 12,
+      "slide": 21
+    },
+    {
+      "width": 1280,
+      "index": 13,
+      "slide": 21
+    },
+    {
+      "width": 1280,
+      "index": 14,
+      "slide": 21
+    },
+    {
+      "width": 1280,
+      "index": 15,
+      "slide": 21
+    },
+    {
+      "width": 1280,
+      "index": 16,
+      "slide": 22
+    },
+    {
+      "width": 1280,
+      "index": 17,
+      "slide": 22
+    },
+    {
+      "width": 1280,
+      "index": 18,
+      "slide": 22
+    },
+    {
+      "width": 1280,
+      "index": 19,
+      "slide": 22
+    },
+    {
+      "width": 1280,
+      "index": 20,
+      "slide": 22
+    },
+    {
+      "width": 1280,
+      "index": 21,
+      "slide": 22
+    },
+    {
+      "width": 1280,
+      "index": 22,
+      "slide": 23
+    },
+    {
+      "width": 1280,
+      "index": 23,
+      "slide": 23
+    },
+    {
+      "width": 1280,
+      "index": 24,
+      "slide": 23
+    },
+    {
+      "width": 1280,
+      "index": 25,
+      "slide": 23
+    },
+    {
+      "width": 1280,
+      "index": 26,
+      "slide": 24
+    },
+    {
+      "width": 1280,
+      "index": 27,
+      "slide": 24
+    },
+    {
+      "width": 1280,
+      "index": 28,
+      "slide": 24
+    },
+    {
+      "width": 1280,
+      "index": 29,
+      "slide": 25
+    },
+    {
+      "width": 1280,
+      "index": 30,
+      "slide": 25
+    },
+    {
+      "width": 1280,
+      "index": 31,
+      "slide": 25
+    },
+    {
+      "width": 1280,
+      "index": 32,
+      "slide": 25
+    },
+    {
+      "width": 1280,
+      "index": 33,
+      "slide": 25
+    },
+    {
+      "width": 1280,
+      "index": 34,
+      "slide": 26
+    },
+    {
+      "width": 1280,
+      "index": 35,
+      "slide": 26
+    },
+    {
+      "width": 1280,
+      "index": 36,
+      "slide": 26
+    },
+    {
+      "width": 1280,
+      "index": 37,
+      "slide": 26
+    },
+    {
+      "width": 1280,
+      "index": 38,
+      "slide": 26
+    },
+    {
+      "width": 1280,
+      "index": 39,
+      "slide": 27
+    },
+    {
+      "width": 1280,
+      "index": 40,
+      "slide": 28
+    },
+    {
+      "width": 1280,
+      "index": 41,
+      "slide": 28
+    },
+    {
+      "width": 1280,
+      "index": 42,
+      "slide": 28
+    },
+    {
+      "width": 1280,
+      "index": 43,
+      "slide": 28
+    },
+    {
+      "width": 1280,
+      "index": 44,
+      "slide": 28
+    },
+    {
+      "width": 1280,
+      "index": 45,
+      "slide": 28
+    },
+    {
+      "width": 1280,
+      "index": 46,
+      "slide": 28
+    },
+    {
+      "width": 1280,
+      "index": 47,
+      "slide": 29
+    },
+    {
+      "width": 1280,
+      "index": 48,
+      "slide": 29
+    },
+    {
+      "width": 1280,
+      "index": 49,
+      "slide": 29
+    },
+    {
+      "width": 1280,
+      "index": 50,
+      "slide": 30
+    },
+    {
+      "width": 1280,
+      "index": 51,
+      "slide": 30
+    },
+    {
+      "width": 1280,
+      "index": 52,
+      "slide": 30
+    },
+    {
+      "width": 1280,
+      "index": 53,
+      "slide": 30
+    },
+    {
+      "width": 1280,
+      "index": 54,
+      "slide": 31
+    },
+    {
+      "width": 1280,
+      "index": 55,
+      "slide": 31
+    },
+    {
+      "width": 1280,
+      "index": 56,
+      "slide": 31
+    },
+    {
+      "width": 1280,
+      "index": 57,
+      "slide": 31
+    },
+    {
+      "width": 1280,
+      "index": 58,
+      "slide": 31
+    },
+    {
+      "width": 1280,
+      "index": 59,
+      "slide": 32
+    },
+    {
+      "width": 1280,
+      "index": 60,
+      "slide": 32
+    },
+    {
+      "width": 1280,
+      "index": 61,
+      "slide": 32
+    },
+    {
+      "width": 1280,
+      "index": 62,
+      "slide": 33
+    },
+    {
+      "width": 1280,
+      "index": 63,
+      "slide": 33
+    },
+    {
+      "width": 1920,
+      "index": 0,
+      "slide": 18
+    },
+    {
+      "width": 1920,
+      "index": 1,
+      "slide": 18
+    },
+    {
+      "width": 1920,
+      "index": 2,
+      "slide": 19
+    },
+    {
+      "width": 1920,
+      "index": 3,
+      "slide": 19
+    },
+    {
+      "width": 1920,
+      "index": 4,
+      "slide": 19
+    },
+    {
+      "width": 1920,
+      "index": 5,
+      "slide": 19
+    },
+    {
+      "width": 1920,
+      "index": 6,
+      "slide": 19
+    },
+    {
+      "width": 1920,
+      "index": 7,
+      "slide": 19
+    },
+    {
+      "width": 1920,
+      "index": 8,
+      "slide": 20
+    },
+    {
+      "width": 1920,
+      "index": 9,
+      "slide": 20
+    },
+    {
+      "width": 1920,
+      "index": 10,
+      "slide": 20
+    },
+    {
+      "width": 1920,
+      "index": 11,
+      "slide": 21
+    },
+    {
+      "width": 1920,
+      "index": 12,
+      "slide": 21
+    },
+    {
+      "width": 1920,
+      "index": 13,
+      "slide": 21
+    },
+    {
+      "width": 1920,
+      "index": 14,
+      "slide": 21
+    },
+    {
+      "width": 1920,
+      "index": 15,
+      "slide": 21
+    },
+    {
+      "width": 1920,
+      "index": 16,
+      "slide": 22
+    },
+    {
+      "width": 1920,
+      "index": 17,
+      "slide": 22
+    },
+    {
+      "width": 1920,
+      "index": 18,
+      "slide": 22
+    },
+    {
+      "width": 1920,
+      "index": 19,
+      "slide": 22
+    },
+    {
+      "width": 1920,
+      "index": 20,
+      "slide": 22
+    },
+    {
+      "width": 1920,
+      "index": 21,
+      "slide": 22
+    },
+    {
+      "width": 1920,
+      "index": 22,
+      "slide": 23
+    },
+    {
+      "width": 1920,
+      "index": 23,
+      "slide": 23
+    },
+    {
+      "width": 1920,
+      "index": 24,
+      "slide": 23
+    },
+    {
+      "width": 1920,
+      "index": 25,
+      "slide": 23
+    },
+    {
+      "width": 1920,
+      "index": 26,
+      "slide": 24
+    },
+    {
+      "width": 1920,
+      "index": 27,
+      "slide": 24
+    },
+    {
+      "width": 1920,
+      "index": 28,
+      "slide": 24
+    },
+    {
+      "width": 1920,
+      "index": 29,
+      "slide": 25
+    },
+    {
+      "width": 1920,
+      "index": 30,
+      "slide": 25
+    },
+    {
+      "width": 1920,
+      "index": 31,
+      "slide": 25
+    },
+    {
+      "width": 1920,
+      "index": 32,
+      "slide": 25
+    },
+    {
+      "width": 1920,
+      "index": 33,
+      "slide": 25
+    },
+    {
+      "width": 1920,
+      "index": 34,
+      "slide": 26
+    },
+    {
+      "width": 1920,
+      "index": 35,
+      "slide": 26
+    },
+    {
+      "width": 1920,
+      "index": 36,
+      "slide": 26
+    },
+    {
+      "width": 1920,
+      "index": 37,
+      "slide": 26
+    },
+    {
+      "width": 1920,
+      "index": 38,
+      "slide": 26
+    },
+    {
+      "width": 1920,
+      "index": 39,
+      "slide": 27
+    },
+    {
+      "width": 1920,
+      "index": 40,
+      "slide": 28
+    },
+    {
+      "width": 1920,
+      "index": 41,
+      "slide": 28
+    },
+    {
+      "width": 1920,
+      "index": 42,
+      "slide": 28
+    },
+    {
+      "width": 1920,
+      "index": 43,
+      "slide": 28
+    },
+    {
+      "width": 1920,
+      "index": 44,
+      "slide": 28
+    },
+    {
+      "width": 1920,
+      "index": 45,
+      "slide": 28
+    },
+    {
+      "width": 1920,
+      "index": 46,
+      "slide": 28
+    },
+    {
+      "width": 1920,
+      "index": 47,
+      "slide": 29
+    },
+    {
+      "width": 1920,
+      "index": 48,
+      "slide": 29
+    },
+    {
+      "width": 1920,
+      "index": 49,
+      "slide": 29
+    },
+    {
+      "width": 1920,
+      "index": 50,
+      "slide": 30
+    },
+    {
+      "width": 1920,
+      "index": 51,
+      "slide": 30
+    },
+    {
+      "width": 1920,
+      "index": 52,
+      "slide": 30
+    },
+    {
+      "width": 1920,
+      "index": 53,
+      "slide": 30
+    },
+    {
+      "width": 1920,
+      "index": 54,
+      "slide": 31
+    },
+    {
+      "width": 1920,
+      "index": 55,
+      "slide": 31
+    },
+    {
+      "width": 1920,
+      "index": 56,
+      "slide": 31
+    },
+    {
+      "width": 1920,
+      "index": 57,
+      "slide": 31
+    },
+    {
+      "width": 1920,
+      "index": 58,
+      "slide": 31
+    },
+    {
+      "width": 1920,
+      "index": 59,
+      "slide": 32
+    },
+    {
+      "width": 1920,
+      "index": 60,
+      "slide": 32
+    },
+    {
+      "width": 1920,
+      "index": 61,
+      "slide": 32
+    },
+    {
+      "width": 1920,
+      "index": 62,
+      "slide": 33
+    },
+    {
+      "width": 1920,
+      "index": 63,
+      "slide": 33
+    }
+  ],
+  "failures": [],
+  "errors": [],
+  "layout": []
+}

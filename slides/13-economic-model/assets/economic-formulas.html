@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Serverless Economic Model</title><style>*{box-sizing:border-box}body{margin:0;background:#f7f9fc}#topic-13{width:1152px}figure{margin:0}/* Native MathML keeps equations editable and available offline. */
+#topic-13 .topic-visual{display:block}
+#topic-13 .economic-model{width:100%;height:360px;display:grid;grid-template-rows:repeat(3,108px);gap:18px;font-family:"Segoe UI",Arial,sans-serif}
+#topic-13 .economic-row{display:grid;grid-template-columns:220px 64px minmax(0,1fr);align-items:stretch;min-width:0}
+#topic-13 .model-tag,#topic-13 .formula-panel{border:1.6px solid #94a3b8;border-radius:9px;min-width:0}
+#topic-13 .model-tag{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;background:#eef3ff}
+#topic-13 .model-name{font:600 25px/32px "Segoe UI",Arial,sans-serif;color:#111827}
+#topic-13 .model-unit{font:400 19px/26px "Segoe UI",Arial,sans-serif;color:#475569}
+#topic-13 .formula-panel{display:grid;grid-template-columns:190px 48px minmax(0,1fr);align-items:baseline;align-content:center;padding:0 28px;background:#fff}
+#topic-13 math{font-family:"Cambria Math","STIX Two Math",serif;font-size:36px;margin:0;color:#111827}
+#topic-13 .formula-lhs{justify-self:end}
+#topic-13 .formula-equals{justify-self:center}
+#topic-13 .formula-rhs{justify-self:start}
+#topic-13 .model-arrow{display:block;width:64px;height:108px;overflow:visible}
+#topic-13 .economic-arrow-line{fill:none;stroke:#64748b;stroke-width:1.8}
+#topic-13 .economic-row.is-active>.diagram-shape{border-color:#647fa5}
+#topic-13 .diagram-shape.hold-kind-outline{animation-name:economic-formula-focus}
+@keyframes economic-formula-focus{0%,100%{border-color:#94a3b8}45%{border-color:#1d4ed8}}
+</style><article id="topic-13"><figure class="topic-visual"><div class="economic-model" aria-label="Economic models with mathematical subscripts and a ceiling fraction">
+<div class="economic-row diagram-unit" data-step="0" data-equation="Cost_perexec = T(m) * C(p,m) + F(p)" role="group" aria-label="FaaS: Cost_perexec = T(m) * C(p,m) + F(p)">
+  <div class="model-tag diagram-shape"><span class="model-name">FaaS</span><span class="model-unit">Function invocation</span></div>
+  <svg class="model-arrow" viewBox="0 0 64 108" aria-hidden="true"><defs><marker id="economic-arrow-0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10" fill="none" stroke="#64748b" stroke-width="1.5"/></marker></defs><path d="M10 54H54" class="economic-arrow-line diagram-edge" marker-end="url(#economic-arrow-0)" data-flow="f-13-0"/></svg>
+  <div class="formula-panel diagram-shape"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block" class="formula-lhs" aria-label="Cost perexec"><mrow><msub><mi mathvariant="normal">Cost</mi><mtext>perexec</mtext></msub></mrow></math><math xmlns="http://www.w3.org/1998/Math/MathML" display="block" class="formula-equals" aria-label="equals"><mrow><mo>=</mo></mrow></math><math xmlns="http://www.w3.org/1998/Math/MathML" display="block" class="formula-rhs" aria-label="T(m) * C(p,m) + F(p)"><mrow><mi>T</mi><mo stretchy="false">(</mo><mi>m</mi><mo stretchy="false">)</mo><mo>⋅</mo><mi>C</mi><mo stretchy="false">(</mo><mi>p</mi><mo>,</mo><mi>m</mi><mo stretchy="false">)</mo><mo>+</mo><mi>F</mi><mo stretchy="false">(</mo><mi>p</mi><mo stretchy="false">)</mo></mrow></math></div>
+</div>
+<div class="economic-row diagram-unit fragment" data-fragment-index="0" data-step="1" data-equation="Cost_IaaS = ceil(N / VM_rmax) * C_VM(p)" role="group" aria-label="IaaS: Cost_IaaS = ceil(N / VM_rmax) * C_VM(p)">
+  <div class="model-tag diagram-shape"><span class="model-name">IaaS</span><span class="model-unit">VM capacity</span></div>
+  <svg class="model-arrow" viewBox="0 0 64 108" aria-hidden="true"><defs><marker id="economic-arrow-1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10" fill="none" stroke="#64748b" stroke-width="1.5"/></marker></defs><path d="M10 54H54" class="economic-arrow-line diagram-edge" marker-end="url(#economic-arrow-1)" data-flow="f-13-1"/></svg>
+  <div class="formula-panel diagram-shape"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block" class="formula-lhs" aria-label="Cost IaaS"><mrow><msub><mi mathvariant="normal">Cost</mi><mtext>IaaS</mtext></msub></mrow></math><math xmlns="http://www.w3.org/1998/Math/MathML" display="block" class="formula-equals" aria-label="equals"><mrow><mo>=</mo></mrow></math><math xmlns="http://www.w3.org/1998/Math/MathML" display="block" class="formula-rhs" aria-label="ceil(N / VM_rmax) * C_VM(p)"><mrow><mo fence="true" stretchy="true" symmetric="true">⌈</mo><mfrac><mi>N</mi><msub><mi mathvariant="normal">VM</mi><mtext>rmax</mtext></msub></mfrac><mo fence="true" stretchy="true" symmetric="true">⌉</mo><mo>⋅</mo><msub><mi>C</mi><mtext>VM</mtext></msub><mo stretchy="false">(</mo><mi>p</mi><mo stretchy="false">)</mo></mrow></math></div>
+</div>
+<div class="economic-row diagram-unit fragment" data-fragment-index="1" data-step="2" data-equation="Cost_PaaS = I * T * C" role="group" aria-label="PaaS: Cost_PaaS = I * T * C">
+  <div class="model-tag diagram-shape"><span class="model-name">PaaS</span><span class="model-unit">Application instance</span></div>
+  <svg class="model-arrow" viewBox="0 0 64 108" aria-hidden="true"><defs><marker id="economic-arrow-2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10" fill="none" stroke="#64748b" stroke-width="1.5"/></marker></defs><path d="M10 54H54" class="economic-arrow-line diagram-edge" marker-end="url(#economic-arrow-2)" data-flow="f-13-2"/></svg>
+  <div class="formula-panel diagram-shape"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block" class="formula-lhs" aria-label="Cost PaaS"><mrow><msub><mi mathvariant="normal">Cost</mi><mtext>PaaS</mtext></msub></mrow></math><math xmlns="http://www.w3.org/1998/Math/MathML" display="block" class="formula-equals" aria-label="equals"><mrow><mo>=</mo></mrow></math><math xmlns="http://www.w3.org/1998/Math/MathML" display="block" class="formula-rhs" aria-label="I * T * C"><mrow><mi>I</mi><mo>⋅</mo><mi>T</mi><mo>⋅</mo><mi>C</mi></mrow></math></div>
+</div>
+</div></figure></article></html>

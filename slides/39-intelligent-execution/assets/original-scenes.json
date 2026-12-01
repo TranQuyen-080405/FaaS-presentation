@@ -1,0 +1,175 @@
+[
+  {
+    "sourceIndex": 62,
+    "scene": {
+      "title": "VM, containers and serverless coexist",
+      "topic": "Conclusion & Research Outlook",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 128,
+          "w": 1278,
+          "h": 166,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "headline",
+          "x": 103,
+          "y": 139,
+          "w": 1234,
+          "h": 144,
+          "cls": "white",
+          "html": "VM, containers and serverless coexist",
+          "size": 64
+        },
+        {
+          "id": "cell0",
+          "x": 81,
+          "y": 375,
+          "w": 403.3333333333333,
+          "h": 245,
+          "cls": "tile",
+          "html": "<strong>VM</strong>",
+          "size": 47,
+          "delay": 0
+        },
+        {
+          "id": "cell1",
+          "x": 518.3333333333333,
+          "y": 375,
+          "w": 403.3333333333333,
+          "h": 245,
+          "cls": "tile",
+          "html": "<strong>Container</strong>",
+          "size": 47,
+          "delay": 65
+        },
+        {
+          "id": "cell2",
+          "x": 955.6666666666666,
+          "y": 375,
+          "w": 403.3333333333333,
+          "h": 245,
+          "cls": "tile",
+          "html": "<strong>Serverless</strong>",
+          "size": 47,
+          "delay": 130
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 754,
+          "w": 1200,
+          "h": 24,
+          "cls": "source",
+          "html": "CONCEPTUAL ILLUSTRATION",
+          "size": 0
+        }
+      ],
+      "sources": [],
+      "context": "",
+      "time": 7,
+      "compare": ""
+    },
+    "note": "To conclude, let's return to our original question. We can see that serverless does not necessarily have to replace virtual machines or containers completely.",
+    "paragraphs": [
+      1
+    ]
+  },
+  {
+    "sourceIndex": 63,
+    "scene": {
+      "title": "From automatic scaling to intelligent execution",
+      "topic": "Conclusion & Research Outlook",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 145,
+          "w": 1278,
+          "h": 225,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "headline",
+          "x": 100,
+          "y": 150,
+          "w": 1240,
+          "h": 210,
+          "cls": "white",
+          "html": "Intelligent Execution",
+          "size": 98
+        },
+        {
+          "id": "cell0",
+          "x": 81,
+          "y": 433,
+          "w": 403.3333333333333,
+          "h": 235,
+          "cls": "tile",
+          "html": "<strong>When?</strong><small>Allocate resources</small>",
+          "size": 47,
+          "delay": 0
+        },
+        {
+          "id": "cell1",
+          "x": 518.3333333333333,
+          "y": 433,
+          "w": 403.3333333333333,
+          "h": 235,
+          "cls": "tile",
+          "html": "<strong>Where?</strong><small>Place computation</small>",
+          "size": 47,
+          "delay": 65
+        },
+        {
+          "id": "cell2",
+          "x": 955.6666666666666,
+          "y": 433,
+          "w": 403.3333333333333,
+          "h": 235,
+          "cls": "tile",
+          "html": "<strong>How?</strong><small>Organize functions</small>",
+          "size": 47,
+          "delay": 130
+        },
+        {
+          "id": "finish",
+          "x": 140,
+          "y": 700,
+          "w": 1160,
+          "h": 46,
+          "cls": "muted",
+          "html": "Beyond automatic scaling",
+          "size": 33
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 754,
+          "w": 1200,
+          "h": 24,
+          "cls": "source",
+          "html": "CONCEPTUAL ILLUSTRATION",
+          "size": 0
+        }
+      ],
+      "sources": [],
+      "context": "",
+      "time": 10.8,
+      "compare": ""
+    },
+    "note": "Instead, one direction for serverless is to enable systems to make decisions that are appropriate for each workload.\n\nPerhaps the future of serverless is not just about automatic scaling, but also about intelligent execution: when to allocate resources, where to execute computations, and how to organize that execution.",
+    "paragraphs": [
+      2,
+      3
+    ]
+  }
+]

@@ -1,0 +1,1006 @@
+{
+  "theme": "light",
+  "referenceFormat": "Source: ... Note: ...; semicolon separators; online paper URLs",
+  "date": "2026-11-30",
+  "browser": "148.0.7778.96",
+  "canvas": "1280x720",
+  "safeArea": "64px horizontal, 40px vertical",
+  "gridColumns": 12,
+  "slides": 10,
+  "reveals": 36,
+  "captures": 92,
+  "scripts": {
+    "00-introduction": "ec9c78b896a060d6a513e76e4be46f6533397e45e8691ef606c039730389d14e",
+    "01-what-is-serverless": "60cf4f39be79ddc3e21653dec3fc58727555237f72b558c6fd68ca5e679a14b0",
+    "02-how-faas-works": "45303ac1da89b8895f339aa3e25a8059d11a64570b031e84727910c383fd8ed7",
+    "03-evolution": "dcabdede349853e2100400d4d7699ba542b882358692ae7dc35f91c8410d8a80",
+    "04-external-state": "a588c427f8c0a35fd0908aad8bd7e2c71d8ae612186b6f0a102035183730a028",
+    "05-beyond-the-handler": "413f43cf275c39243d1ebca132a48fcad7302176e4bf474a24063e943e3d5296",
+    "06-workload-fit": "fbc3d245cb2b3b167a0c9ddd74d4a7ee390a2d4720046c3bce3307ac5d3066bc",
+    "07-cost-metrics": "947b4bcdb617a57ffb9812d2b5f1d3e9ae23ed3fd4627023fbb8110012cfe328",
+    "08-state-and-execution": "7b8ef0399efc6a65cd365091b650d17aaa8af18f06407368ef6ada13c5534452",
+    "09-general-purpose": "c100e659b18465b13aba8b2a796135c17b3513295b29b5daa3a95e0fc6de8e1b"
+  },
+  "citations": [
+    {
+      "slide": "00-introduction",
+      "citation": "Course, topic and members supplied by the group"
+    },
+    {
+      "slide": "01-what-is-serverless",
+      "citation": "Source/Note format; semicolons; verified online primary-source links"
+    },
+    {
+      "slide": "02-how-faas-works",
+      "citation": "Source/Note format; semicolons; verified online primary-source links"
+    },
+    {
+      "slide": "03-evolution",
+      "citation": "Source/Note format; semicolons; verified online primary-source links"
+    },
+    {
+      "slide": "04-external-state",
+      "citation": "Source/Note format; semicolons; verified online primary-source links"
+    },
+    {
+      "slide": "05-beyond-the-handler",
+      "citation": "Source/Note format; semicolons; verified online primary-source links"
+    },
+    {
+      "slide": "06-workload-fit",
+      "citation": "Source/Note format; semicolons; verified online primary-source links"
+    },
+    {
+      "slide": "07-cost-metrics",
+      "citation": "Source/Note format; semicolons; verified online primary-source links"
+    },
+    {
+      "slide": "08-state-and-execution",
+      "citation": "Source/Note format; semicolons; verified online primary-source links"
+    },
+    {
+      "slide": "09-general-purpose",
+      "citation": "Source/Note format; semicolons; verified online primary-source links"
+    }
+  ],
+  "notes": "Verbatim match to all ten source scripts; original nine spoken texts unchanged",
+  "functionalChecks": [
+    "Forward/reverse keyboard navigation",
+    "Home/End",
+    "Notes toggle and keyboard focus",
+    "Fullscreen canvas at both resolutions",
+    "Deep link",
+    "Reduced motion",
+    "Print button and automatic print tab",
+    "Per-stage cue and paragraph mapping",
+    "Visible endpoints for all animated flows",
+    "Markers move without advancing the slide",
+    "Motion clean-up on slide exit",
+    "Reduced motion removes markers",
+    "Timeline focus pulse",
+    "Shuffle transfer activity"
+  ],
+  "print": {
+    "pages": 10,
+    "visibleFragments": true,
+    "controlsHidden": true,
+    "notesHidden": true
+  },
+  "externalRequests": [],
+  "javascriptErrors": [],
+  "geometryIssues": [],
+  "connectorReview": [],
+  "states": [
+    {
+      "viewport": "1280x720",
+      "slide": 1,
+      "step": 0,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-01-step-00.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 2,
+      "step": 0,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-02-step-00.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 2,
+      "step": 1,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-02-step-01.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 2,
+      "step": 2,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-02-step-02.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 3,
+      "step": 0,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-03-step-00.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 3,
+      "step": 1,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-03-step-01.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 3,
+      "step": 2,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-03-step-02.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 3,
+      "step": 3,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-03-step-03.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 4,
+      "step": 0,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-04-step-00.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 4,
+      "step": 1,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-04-step-01.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 4,
+      "step": 2,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-04-step-02.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 4,
+      "step": 3,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-04-step-03.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 4,
+      "step": 4,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-04-step-04.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 4,
+      "step": 5,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-04-step-05.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 4,
+      "step": 6,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-04-step-06.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 5,
+      "step": 0,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-05-step-00.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 5,
+      "step": 1,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-05-step-01.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 5,
+      "step": 2,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-05-step-02.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 5,
+      "step": 3,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-05-step-03.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 5,
+      "step": 4,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-05-step-04.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 5,
+      "step": 5,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-05-step-05.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 6,
+      "step": 0,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-06-step-00.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 6,
+      "step": 1,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-06-step-01.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 6,
+      "step": 2,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-06-step-02.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 6,
+      "step": 3,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-06-step-03.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 6,
+      "step": 4,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-06-step-04.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 6,
+      "step": 5,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-06-step-05.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 7,
+      "step": 0,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-07-step-00.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 7,
+      "step": 1,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-07-step-01.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 7,
+      "step": 2,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-07-step-02.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 8,
+      "step": 0,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-08-step-00.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 8,
+      "step": 1,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-08-step-01.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 8,
+      "step": 2,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-08-step-02.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 8,
+      "step": 3,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-08-step-03.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 8,
+      "step": 4,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-08-step-04.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 9,
+      "step": 0,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-09-step-00.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 9,
+      "step": 1,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-09-step-01.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 9,
+      "step": 2,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-09-step-02.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 9,
+      "step": 3,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-09-step-03.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 9,
+      "step": 4,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-09-step-04.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 9,
+      "step": 5,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-09-step-05.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 10,
+      "step": 0,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-10-step-00.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 10,
+      "step": 1,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-10-step-01.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 10,
+      "step": 2,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-10-step-02.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 10,
+      "step": 3,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-10-step-03.png"
+    },
+    {
+      "viewport": "1280x720",
+      "slide": 10,
+      "step": 4,
+      "geometry": "pass",
+      "screenshot": "screenshots/1280x720/slide-10-step-04.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 1,
+      "step": 0,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-01-step-00.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 2,
+      "step": 0,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-02-step-00.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 2,
+      "step": 1,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-02-step-01.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 2,
+      "step": 2,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-02-step-02.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 3,
+      "step": 0,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-03-step-00.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 3,
+      "step": 1,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-03-step-01.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 3,
+      "step": 2,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-03-step-02.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 3,
+      "step": 3,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-03-step-03.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 4,
+      "step": 0,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-04-step-00.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 4,
+      "step": 1,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-04-step-01.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 4,
+      "step": 2,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-04-step-02.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 4,
+      "step": 3,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-04-step-03.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 4,
+      "step": 4,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-04-step-04.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 4,
+      "step": 5,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-04-step-05.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 4,
+      "step": 6,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-04-step-06.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 5,
+      "step": 0,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-05-step-00.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 5,
+      "step": 1,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-05-step-01.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 5,
+      "step": 2,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-05-step-02.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 5,
+      "step": 3,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-05-step-03.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 5,
+      "step": 4,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-05-step-04.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 5,
+      "step": 5,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-05-step-05.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 6,
+      "step": 0,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-06-step-00.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 6,
+      "step": 1,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-06-step-01.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 6,
+      "step": 2,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-06-step-02.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 6,
+      "step": 3,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-06-step-03.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 6,
+      "step": 4,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-06-step-04.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 6,
+      "step": 5,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-06-step-05.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 7,
+      "step": 0,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-07-step-00.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 7,
+      "step": 1,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-07-step-01.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 7,
+      "step": 2,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-07-step-02.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 8,
+      "step": 0,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-08-step-00.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 8,
+      "step": 1,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-08-step-01.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 8,
+      "step": 2,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-08-step-02.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 8,
+      "step": 3,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-08-step-03.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 8,
+      "step": 4,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-08-step-04.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 9,
+      "step": 0,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-09-step-00.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 9,
+      "step": 1,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-09-step-01.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 9,
+      "step": 2,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-09-step-02.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 9,
+      "step": 3,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-09-step-03.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 9,
+      "step": 4,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-09-step-04.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 9,
+      "step": 5,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-09-step-05.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 10,
+      "step": 0,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-10-step-00.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 10,
+      "step": 1,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-10-step-01.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 10,
+      "step": 2,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-10-step-02.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 10,
+      "step": 3,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-10-step-03.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "slide": 10,
+      "step": 4,
+      "geometry": "pass",
+      "screenshot": "screenshots/1920x1080/slide-10-step-04.png"
+    }
+  ],
+  "pdfInspection": {
+    "pageCount": 10,
+    "pageSizePt": [
+      960,
+      540
+    ],
+    "aspectRatio": "16:9",
+    "allPagesRasterizedForReview": true,
+    "notesExcluded": true,
+    "benchmarkCaveatsPresent": true,
+    "coverNamesAndTopicPresent": true
+  },
+  "sourceVerification": {
+    "chartDataSha256Unchanged": "d70bde8f70f5861dc65a30a23011b7534dee0133d296da7ce21dfa6a2f443c63",
+    "originalCdfVerticesPerCurve": [
+      101,
+      101
+    ],
+    "originalNineSpokenScriptsUnchanged": true,
+    "originalNineSourceFootersUnchanged": true
+  },
+  "readability": {
+    "secondaryTextMinimumContrast": 4.84,
+    "contrasts": {
+      "#f7f9fc @ 1": 8.28,
+      "#f7f9fc @ 0.82": 5.12,
+      "#eef3ff @ 1": 7.86,
+      "#eef3ff @ 0.82": 4.91,
+      "#edf6f3 @ 1": 7.94,
+      "#edf6f3 @ 0.82": 4.95,
+      "#f3effb @ 1": 7.72,
+      "#f3effb @ 0.82": 4.84,
+      "#eef2f7 @ 1": 7.77,
+      "#eef2f7 @ 0.82": 4.86
+    },
+    "titlePx": 48,
+    "coverTitlePx": 52,
+    "subtitlePx": 26,
+    "diagramLabelsPx": "20-24",
+    "secondaryPx": "16-18",
+    "citationPx": 13,
+    "physicalProjectorTest": false
+  },
+  "reviewedContentSha256": "515d84d98462f6fd8e99d375d8b4f6757847eb64d3488029e9ff6e9f689cf0e2",
+  "runtimeSha256": {
+    "index.html": "515d84d98462f6fd8e99d375d8b4f6757847eb64d3488029e9ff6e9f689cf0e2",
+    "styles.css": "e81a52d9f4ce12b3ca8a804088b7e6dfba5404e1a7161c971b2fe7ff4f1b80d5",
+    "presentation.js": "25d772eac2c0457879025c604979eb08dd98770e31731091413cc28d65e9b76c",
+    "slides/00-introduction/styles.css": "8b8f3ba68dabfe722b4b04052a3753a1533f9e04b66167c32014444c70708c5b",
+    "slides/01-what-is-serverless/styles.css": "16443a8e6912f9875109802268abe3dfc74b2e29b2b8b940e6858c007470112f",
+    "slides/02-how-faas-works/styles.css": "b4af33d9bbc0dc7037ccf3a56144392fefbe0448e8196099c1b8f6deb00a8315",
+    "slides/03-evolution/styles.css": "6c2367b6a1b91ef118f98c77603857f48803a39743967677ac3e2692616979b9",
+    "slides/04-external-state/styles.css": "771459200b61ab7934c984d01726b071d2382b4bce813c9b2091a2797a83d4a6",
+    "slides/05-beyond-the-handler/styles.css": "f8c1f505783e64b9b71377a6725ca80b52ba6c9870f62a95051831f6fc1239f5",
+    "slides/06-workload-fit/styles.css": "0cfff2be228e032a813ef837c149a5c33245f608e236d4daab5a589219d4c993",
+    "slides/07-cost-metrics/styles.css": "b56ad8c3e0359581516da03d67ac976c21f0100aed5b719364c1f8e622e819a5",
+    "slides/08-state-and-execution/styles.css": "4f48fbcb128a2f043f3f5b6e744089e30af9d1182b00364a8fdffcae0d46c2e3",
+    "slides/09-general-purpose/styles.css": "fbe710437dcfe5e8f4b3f33f276146680a2e278a930f492364bca8c81fa2cc73",
+    "slides/00-introduction/animation.json": "ceb3c0a180095fe08f269ba82337e6b661918a910bbd5aba6793de66ac4758d3",
+    "slides/01-what-is-serverless/animation.json": "0ee5f8bb69144e0a62a57ded1404ee63d9f75f0eda23f97a9b0af62fbc16e032",
+    "slides/02-how-faas-works/animation.json": "42d4c3bd522054d9b1fd8b807cfa49365c78d6c9cd31101fe09b288e627e4cde",
+    "slides/03-evolution/animation.json": "c5d13ad505330349028706b57f313678b38b3c75fc25b88f30744375d5e874a0",
+    "slides/04-external-state/animation.json": "05fd1f3799c0344dd8cdb3c8893fd19ca661260f4ba78bed6c7721d047a96e8f",
+    "slides/05-beyond-the-handler/animation.json": "84a3748bbe39305029b7b6f97baf11f9609044da41afb5aee225be0374f1e782",
+    "slides/06-workload-fit/animation.json": "fedf33e10f1592446b8821141ebd09b83589d48a4f392d0b4f5ec4a6793b3746",
+    "slides/07-cost-metrics/animation.json": "36bd9f2479fc0f0cfde95dd4899ff6323f55312ddfe413316b69c9beb7870cc9",
+    "slides/08-state-and-execution/animation.json": "baf0034f01bf52138e3dd308449de5c476096b38d9559dbb6c79764862a80df1",
+    "slides/09-general-purpose/animation.json": "d543b22861abe4fa34be457a6f7d2cab9dc28809f39d1b64aee08b021fed783a"
+  },
+  "fullscreenPaintRegression": {
+    "glyphPixelsCenteredAfterScaleChange": true,
+    "checks": [
+      {
+        "resolution": "1280x720",
+        "step": 0,
+        "label": "API",
+        "centeringErrorPx": 1.5
+      },
+      {
+        "resolution": "1280x720",
+        "step": 0,
+        "label": "Application A",
+        "centeringErrorPx": 0.5
+      },
+      {
+        "resolution": "1280x720",
+        "step": 0,
+        "label": "VM 1",
+        "centeringErrorPx": 2.5
+      },
+      {
+        "resolution": "1280x720",
+        "step": 0,
+        "label": "Application B",
+        "centeringErrorPx": 1
+      },
+      {
+        "resolution": "1280x720",
+        "step": 0,
+        "label": "VM 2",
+        "centeringErrorPx": 1
+      },
+      {
+        "resolution": "1280x720",
+        "step": 1,
+        "label": "API",
+        "centeringErrorPx": 1
+      },
+      {
+        "resolution": "1280x720",
+        "step": 1,
+        "label": "Application A",
+        "centeringErrorPx": 0.5
+      },
+      {
+        "resolution": "1280x720",
+        "step": 1,
+        "label": "VM 1",
+        "centeringErrorPx": 2.5
+      },
+      {
+        "resolution": "1280x720",
+        "step": 1,
+        "label": "Application B",
+        "centeringErrorPx": 1
+      },
+      {
+        "resolution": "1280x720",
+        "step": 1,
+        "label": "VM 2",
+        "centeringErrorPx": 1
+      },
+      {
+        "resolution": "1280x720",
+        "step": 2,
+        "label": "API",
+        "centeringErrorPx": 1
+      },
+      {
+        "resolution": "1280x720",
+        "step": 2,
+        "label": "Application A",
+        "centeringErrorPx": 0.5
+      },
+      {
+        "resolution": "1280x720",
+        "step": 2,
+        "label": "VM 1",
+        "centeringErrorPx": 2.5
+      },
+      {
+        "resolution": "1280x720",
+        "step": 2,
+        "label": "Application B",
+        "centeringErrorPx": 1
+      },
+      {
+        "resolution": "1280x720",
+        "step": 2,
+        "label": "VM 2",
+        "centeringErrorPx": 1
+      },
+      {
+        "resolution": "1920x1080",
+        "step": 0,
+        "label": "API",
+        "centeringErrorPx": 1
+      },
+      {
+        "resolution": "1920x1080",
+        "step": 0,
+        "label": "Application A",
+        "centeringErrorPx": 0.333
+      },
+      {
+        "resolution": "1920x1080",
+        "step": 0,
+        "label": "VM 1",
+        "centeringErrorPx": 2.333
+      },
+      {
+        "resolution": "1920x1080",
+        "step": 0,
+        "label": "Application B",
+        "centeringErrorPx": 0.667
+      },
+      {
+        "resolution": "1920x1080",
+        "step": 0,
+        "label": "VM 2",
+        "centeringErrorPx": 0.667
+      },
+      {
+        "resolution": "1920x1080",
+        "step": 1,
+        "label": "API",
+        "centeringErrorPx": 1
+      },
+      {
+        "resolution": "1920x1080",
+        "step": 1,
+        "label": "Application A",
+        "centeringErrorPx": 0.333
+      },
+      {
+        "resolution": "1920x1080",
+        "step": 1,
+        "label": "VM 1",
+        "centeringErrorPx": 2.333
+      },
+      {
+        "resolution": "1920x1080",
+        "step": 1,
+        "label": "Application B",
+        "centeringErrorPx": 0.667
+      },
+      {
+        "resolution": "1920x1080",
+        "step": 1,
+        "label": "VM 2",
+        "centeringErrorPx": 1
+      },
+      {
+        "resolution": "1920x1080",
+        "step": 2,
+        "label": "API",
+        "centeringErrorPx": 1
+      },
+      {
+        "resolution": "1920x1080",
+        "step": 2,
+        "label": "Application A",
+        "centeringErrorPx": 0.333
+      },
+      {
+        "resolution": "1920x1080",
+        "step": 2,
+        "label": "VM 1",
+        "centeringErrorPx": 2.333
+      },
+      {
+        "resolution": "1920x1080",
+        "step": 2,
+        "label": "Application B",
+        "centeringErrorPx": 0.667
+      },
+      {
+        "resolution": "1920x1080",
+        "step": 2,
+        "label": "VM 2",
+        "centeringErrorPx": 1
+      }
+    ]
+  },
+  "reverseReadingCueChecks": 46,
+  "visibilityPauseCheck": "Simulated document visibilitychange: RAF markers cleaned; CSS motion disabled; resume restored",
+  "animation": {
+    "fragmentTransitionMs": 350,
+    "slideTransitionMs": 400,
+    "flowDrawMs": 450,
+    "flowCycleMinimumMs": 5000,
+    "activityCycleMs": 4800,
+    "milestoneCycleMs": 2800,
+    "stageConfiguration": "slides/<folder>/animation.json",
+    "mainTalkSeconds": 900,
+    "openingCoverBeforeTimedTalk": true
+  }
+}

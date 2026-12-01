@@ -1,0 +1,49 @@
+[
+  {
+    "cue": "All warm containers busy",
+    "paragraphs": [
+      1
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "Create another container",
+    "paragraphs": [
+      2
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "Wait for a warm container",
+    "paragraphs": [
+      3,
+      4
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "A wrong prediction costs time",
+    "paragraphs": [
+      5,
+      6
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "Adaptive scheduling",
+    "paragraphs": [
+      7
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  }
+]

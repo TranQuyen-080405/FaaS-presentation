@@ -1,0 +1,85 @@
+[
+  {
+    "sourceIndex": 39,
+    "scene": {
+      "title": "Three research levels",
+      "topic": "Research Landscape",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 128,
+          "w": 1278,
+          "h": 166,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "headline",
+          "x": 103,
+          "y": 139,
+          "w": 1234,
+          "h": 144,
+          "cls": "white",
+          "html": "Three research levels",
+          "size": 76
+        },
+        {
+          "id": "level0",
+          "x": 300,
+          "y": 337,
+          "w": 840,
+          "h": 94,
+          "cls": "tile",
+          "html": "Resource scheduling",
+          "size": 44,
+          "delay": 0
+        },
+        {
+          "id": "level1",
+          "x": 300,
+          "y": 449,
+          "w": 840,
+          "h": 94,
+          "cls": "soft",
+          "html": "Data orchestration",
+          "size": 44,
+          "delay": 0
+        },
+        {
+          "id": "level2",
+          "x": 300,
+          "y": 561,
+          "w": 840,
+          "h": 94,
+          "cls": "soft",
+          "html": "Function composition",
+          "size": 44,
+          "delay": 0
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 754,
+          "w": 1200,
+          "h": 24,
+          "cls": "source",
+          "html": "CONCEPTUAL ILLUSTRATION",
+          "size": 0
+        }
+      ],
+      "sources": [],
+      "context": "",
+      "time": 9.7,
+      "compare": ""
+    },
+    "note": "We have now explored several directions in which serverless is evolving.\n\nBut from the perspective of an engineer who wants to continue researching this model, what problems should we address next?\n\nOur group will focus on three levels: resource allocation, data organization, and function execution.",
+    "paragraphs": [
+      1,
+      2,
+      3
+    ]
+  }
+]

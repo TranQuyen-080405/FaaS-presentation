@@ -1,0 +1,63 @@
+[
+  {
+    "cue": "Ba câu hỏi: mô hình, đơn giá và lượng tài nguyên bị tính phí.",
+    "paragraphs": [
+      1
+    ],
+    "focus": ".cost-tabs"
+  },
+  {
+    "cue": "Công thức toàn khung: giải thích đủ ký hiệu và thống nhất đơn vị.",
+    "paragraphs": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "focus": ".cost-view-1",
+    "idle": [
+      {
+        "selector": ".formula-block",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 180
+      }
+    ]
+  },
+  {
+    "cue": "Công thức thu gọn bên trái; thêm so sánh đơn giá bên cạnh.",
+    "paragraphs": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "focus": ".cost-view-2",
+    "idle": [
+      {
+        "selector": ".unit-price-row",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 180
+      }
+    ]
+  },
+  {
+    "cue": "Giữ công thức và đơn giá; thêm tài nguyên bị tính phí bên phải.",
+    "paragraphs": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "focus": ".cost-view-3",
+    "idle": [
+      {
+        "selector": ".billing-outline",
+        "kind": "frame",
+        "duration": 6500,
+        "stagger": 180
+      }
+    ]
+  }
+]

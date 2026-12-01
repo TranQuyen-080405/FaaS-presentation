@@ -1,0 +1,30 @@
+[
+  {
+    "cue": "ServerlessLLM",
+    "paragraphs": [
+      1
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "Multi-tier loading",
+    "paragraphs": [
+      2,
+      3
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "Locality-aware scheduling",
+    "paragraphs": [
+      4
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  }
+]

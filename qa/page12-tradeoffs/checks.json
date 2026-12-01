@@ -1,0 +1,339 @@
+{
+  "states": [
+    {
+      "width": 1280,
+      "height": 720,
+      "step": 0,
+      "white": true,
+      "scenes": 1,
+      "visibleUnits": 7,
+      "units": 13,
+      "paths": [
+        "scale-request-0",
+        "scale-request-1",
+        "scale-request-2",
+        "scale-dispatch-0",
+        "scale-dispatch-1",
+        "scale-dispatch-2",
+        "shipping-0",
+        "shipping-1",
+        "relay-write",
+        "relay-read"
+      ],
+      "blockedHasMotion": false,
+      "bullets": 0,
+      "bad": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "step": 1,
+      "white": true,
+      "scenes": 2,
+      "visibleUnits": 10,
+      "units": 13,
+      "paths": [
+        "scale-request-0",
+        "scale-request-1",
+        "scale-request-2",
+        "scale-dispatch-0",
+        "scale-dispatch-1",
+        "scale-dispatch-2",
+        "shipping-0",
+        "shipping-1",
+        "relay-write",
+        "relay-read"
+      ],
+      "blockedHasMotion": false,
+      "bullets": 0,
+      "bad": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "step": 2,
+      "white": true,
+      "scenes": 3,
+      "visibleUnits": 13,
+      "units": 13,
+      "paths": [
+        "scale-request-0",
+        "scale-request-1",
+        "scale-request-2",
+        "scale-dispatch-0",
+        "scale-dispatch-1",
+        "scale-dispatch-2",
+        "shipping-0",
+        "shipping-1",
+        "relay-write",
+        "relay-read"
+      ],
+      "blockedHasMotion": false,
+      "bullets": 0,
+      "bad": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "step": 3,
+      "white": true,
+      "scenes": 3,
+      "visibleUnits": 13,
+      "units": 13,
+      "paths": [
+        "scale-request-0",
+        "scale-request-1",
+        "scale-request-2",
+        "scale-dispatch-0",
+        "scale-dispatch-1",
+        "scale-dispatch-2",
+        "shipping-0",
+        "shipping-1",
+        "relay-write",
+        "relay-read"
+      ],
+      "blockedHasMotion": false,
+      "bullets": 0,
+      "bad": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "step": 0,
+      "white": true,
+      "scenes": 1,
+      "visibleUnits": 7,
+      "units": 13,
+      "paths": [
+        "scale-request-0",
+        "scale-request-1",
+        "scale-request-2",
+        "scale-dispatch-0",
+        "scale-dispatch-1",
+        "scale-dispatch-2",
+        "shipping-0",
+        "shipping-1",
+        "relay-write",
+        "relay-read"
+      ],
+      "blockedHasMotion": false,
+      "bullets": 0,
+      "bad": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "step": 1,
+      "white": true,
+      "scenes": 2,
+      "visibleUnits": 10,
+      "units": 13,
+      "paths": [
+        "scale-request-0",
+        "scale-request-1",
+        "scale-request-2",
+        "scale-dispatch-0",
+        "scale-dispatch-1",
+        "scale-dispatch-2",
+        "shipping-0",
+        "shipping-1",
+        "relay-write",
+        "relay-read"
+      ],
+      "blockedHasMotion": false,
+      "bullets": 0,
+      "bad": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "step": 2,
+      "white": true,
+      "scenes": 3,
+      "visibleUnits": 13,
+      "units": 13,
+      "paths": [
+        "scale-request-0",
+        "scale-request-1",
+        "scale-request-2",
+        "scale-dispatch-0",
+        "scale-dispatch-1",
+        "scale-dispatch-2",
+        "shipping-0",
+        "shipping-1",
+        "relay-write",
+        "relay-read"
+      ],
+      "blockedHasMotion": false,
+      "bullets": 0,
+      "bad": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "step": 3,
+      "white": true,
+      "scenes": 3,
+      "visibleUnits": 13,
+      "units": 13,
+      "paths": [
+        "scale-request-0",
+        "scale-request-1",
+        "scale-request-2",
+        "scale-dispatch-0",
+        "scale-dispatch-1",
+        "scale-dispatch-2",
+        "shipping-0",
+        "shipping-1",
+        "relay-write",
+        "relay-read"
+      ],
+      "blockedHasMotion": false,
+      "bullets": 0,
+      "bad": []
+    }
+  ],
+  "motion": [
+    {
+      "step": 0,
+      "held": 7,
+      "packets": 6,
+      "hiddenPackets": 0,
+      "blockedPackets": false,
+      "positions": [
+        [
+          "105.32171630859375",
+          "180",
+          "1"
+        ],
+        [
+          "180",
+          "181.31405639648438",
+          "1"
+        ],
+        [
+          "254.67828369140625",
+          "180",
+          "1"
+        ],
+        [
+          null,
+          null,
+          "0"
+        ],
+        [
+          null,
+          null,
+          "0"
+        ],
+        [
+          null,
+          null,
+          "0"
+        ]
+      ],
+      "moved": true
+    },
+    {
+      "step": 1,
+      "held": 1,
+      "packets": 2,
+      "hiddenPackets": 0,
+      "blockedPackets": false,
+      "positions": [
+        [
+          "530",
+          "207.54559326171875",
+          "0.888210526340886"
+        ],
+        [
+          "622",
+          "207.54559326171875",
+          "0.888210526340886"
+        ]
+      ],
+      "moved": true
+    },
+    {
+      "step": 2,
+      "held": 1,
+      "packets": 2,
+      "hiddenPackets": 0,
+      "blockedPackets": false,
+      "positions": [
+        [
+          "868.715087890625",
+          "242",
+          "1"
+        ],
+        [
+          null,
+          null,
+          "0"
+        ]
+      ],
+      "moved": true
+    },
+    {
+      "step": 3,
+      "held": 3,
+      "packets": 10,
+      "hiddenPackets": 0,
+      "blockedPackets": false,
+      "positions": [
+        [
+          "102.39445495605469",
+          "180",
+          "1"
+        ],
+        [
+          "180",
+          "180.36099243164062",
+          "1"
+        ],
+        [
+          "257.60552978515625",
+          "180",
+          "1"
+        ],
+        [
+          null,
+          null,
+          "0"
+        ],
+        [
+          null,
+          null,
+          "0"
+        ],
+        [
+          null,
+          null,
+          "0"
+        ],
+        [
+          "513.0156860351562",
+          "216",
+          "1"
+        ],
+        [
+          "638.9843139648438",
+          "216",
+          "1"
+        ],
+        [
+          "869.2958374023438",
+          "242",
+          "1"
+        ],
+        [
+          null,
+          null,
+          "0"
+        ]
+      ],
+      "moved": true
+    }
+  ],
+  "failures": []
+}

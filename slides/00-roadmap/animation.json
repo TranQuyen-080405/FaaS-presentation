@@ -1,0 +1,26 @@
+[
+  {
+    "cue": "Giới thiệu ba phần rồi chuyển sang Part 1.",
+    "paragraphs": [
+      1,
+      2
+    ],
+    "focus": ".roadmap-part",
+    "idle": [
+      {
+        "selector": ".roadmap-part circle",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 250
+      }
+    ],
+    "flows": [
+      [
+        "roadmap-next-2"
+      ],
+      [
+        "roadmap-next-3"
+      ]
+    ]
+  }
+]

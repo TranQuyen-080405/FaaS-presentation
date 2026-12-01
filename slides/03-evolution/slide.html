@@ -1,0 +1,81 @@
+<!-- Reading stages: edit animation.json beside this slide. -->
+<section class="deck-slide" id="evolution" data-duration="120" aria-labelledby="title-03">
+  <div class="slide-inner layout-timeline">
+    <header>
+      <h1 id="title-03">Evolution of Cloud Computing</h1>
+      <p class="lede">The unit of deployment changes.</p>
+    </header>
+    <figure class="diagram">
+      <svg viewBox="0 0 1152 456" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="diagram-03-title diagram-03-desc">
+        <title id="diagram-03-title">Cloud milestones and deployment abstractions</title>
+        <desc id="diagram-03-desc">Physical servers precede EC2 beta in 2006 and App Engine preview in 2008. Kubernetes and Lambda preview began in 2014 on parallel branches; Lambda GA followed in 2015. Fargate launched in 2017. Lambda SnapStart launched for Java in 2022. The 2026 marker is a research snapshot from Kumari et al. and Lin et al. about state, costs and scheduling, not a platform launch. These models coexist; horizontal spacing is illustrative, not proportional to years.</desc>
+        <path class="timeline" d="M32 208H1136" />
+        <circle class="timeline-point" cx="48" cy="208" r="7" data-part="year-48" />
+        <circle class="timeline-point" cx="208" cy="208" r="7" data-part="year-208" />
+        <text class="node-label" x="48" y="112" text-anchor="middle">
+          <tspan x="48">Physical</tspan>
+          <tspan x="48" dy="24">servers</tspan>
+        </text>
+        <use class="technical-icon infra-text" href="#icon-server" x="36" y="152" width="24" height="24" />
+        <text class="node-label" text-anchor="middle" x="208" y="112">IaaS / EC2</text>
+        <text class="small-label" text-anchor="middle" x="208" y="144">Beta</text>
+        <text class="year" text-anchor="middle" x="208" y="256">2006</text>
+        <g class="fragment" data-fragment-index="0">
+          <circle class="timeline-point" cx="384" cy="208" r="7" data-part="year-384" />
+          <text class="node-label" text-anchor="middle" x="384" y="112">PaaS / App Engine</text>
+          <text class="small-label" text-anchor="middle" x="384" y="144">Preview</text>
+          <text class="year" text-anchor="middle" x="384" y="256">2008</text>
+        </g>
+        <g class="fragment" data-fragment-index="1">
+          <circle class="timeline-point" cx="560" cy="208" r="7" data-part="year-560" />
+          <path class="structure" d="M560 208V96 M560 208V272" />
+          <text class="year" text-anchor="end" x="536" y="256">2014</text>
+          <text class="node-label" text-anchor="middle" x="560" y="48">Kubernetes</text>
+          <text class="small-label" text-anchor="middle" x="560" y="80">Container orchestration</text>
+          <text class="node-label" text-anchor="middle" x="560" y="304">FaaS / Lambda</text>
+          <text class="small-label" text-anchor="middle" x="560" y="336">Preview · GA 2015</text>
+        </g>
+        <g class="fragment" data-fragment-index="2">
+          <path class="structure" d="M728 208V168" />
+          <circle class="timeline-point" cx="728" cy="208" r="7" data-part="year-728" />
+          <text class="node-label" text-anchor="middle" x="728" y="112">Fargate</text>
+          <text class="small-label" text-anchor="middle" x="728" y="144">Serverless containers</text>
+          <text class="year" text-anchor="middle" x="728" y="256">2017</text>
+        </g>
+        <g class="fragment" data-fragment-index="3">
+          <path class="structure" d="M880 208V272" />
+          <circle class="timeline-point" cx="880" cy="208" r="7" data-part="year-880" />
+          <text class="year" text-anchor="end" x="856" y="256">2022</text>
+          <text class="node-label" text-anchor="middle" x="880" y="304">Lambda SnapStart</text>
+          <text class="small-label" text-anchor="middle" x="880" y="336">Java startup optimization</text>
+        </g>
+        <g class="fragment" data-fragment-index="4">
+          <path class="structure" d="M1040 208V184" />
+          <circle class="timeline-point research-point" cx="1040" cy="208" r="9" data-part="year-1040" />
+          <text class="eyebrow storage-text" text-anchor="middle" x="1040" y="80">SNAPSHOT</text>
+          <text class="node-label" text-anchor="middle" x="1040" y="112">Research</text>
+          <text class="small-label" x="1040" y="144" text-anchor="middle">
+            <tspan x="1040">State · Cost</tspan>
+            <tspan x="1040" dy="24">Scheduling</tspan>
+          </text>
+          <text class="year storage-text" text-anchor="middle" x="1040" y="256">2026</text>
+        </g>
+        <g class="fragment" data-fragment-index="5">
+          <path class="divider" d="M0 368H1152" />
+          <text class="eyebrow" x="0" y="400">DEPLOYMENT UNIT</text>
+          <text class="node-label compute-text" text-anchor="middle" x="1040" y="400">Function</text>
+          <text class="node-label" text-anchor="middle" x="320" y="400">Machine / VM</text>
+          <text class="node-label" text-anchor="middle" x="664" y="400">Application / container</text>
+          <path class="flow muted-flow" d="M0 424H1152" />
+          <text class="small-label" x="0" y="448">More infrastructure managed by the provider</text>
+          <text class="small-label" text-anchor="end" x="1152" y="448">Coexisting models</text>
+        </g>
+      </svg>
+    </figure>
+    <footer class="slide-footer">
+      <p><strong>Source:</strong> <a href="https://aws.amazon.com/about-aws/whats-new/2006/08/24/announcing-amazon-elastic-compute-cloud-amazon-ec2---beta/" target="_blank" rel="noopener">EC2</a>; <a href="https://developers.googleblog.com/en/google-app-engine-at-campfire-one/" target="_blank" rel="noopener">App Engine</a>; <a href="https://kubernetes.io/blog/2024/06/06/10-years-of-kubernetes/" target="_blank" rel="noopener">Kubernetes</a>; <a href="https://docs.aws.amazon.com/lambda/latest/dg/lambda-releases.html" target="_blank" rel="noopener">Lambda</a>; <a href="https://aws.amazon.com/about-aws/whats-new/2017/11/introducing-aws-fargate-a-technology-to-run-containers-without-managing-infrastructure/" target="_blank" rel="noopener">Fargate</a>; <a href="https://aws.amazon.com/about-aws/whats-new/2022/11/aws-lambda-snapstart-java-functions/" target="_blank" rel="noopener">SnapStart</a>; <a href="https://www.sciencedirect.com/science/article/pii/S2666827026000277" target="_blank" rel="noopener">Kumari et al. (2026)</a>; <a href="https://cirrus.ece.ubc.ca/papers/eurosys26_lin.pdf" target="_blank" rel="noopener">Lin et al. (2026)</a>. <strong>Note:</strong> 2026 = research snapshot; spacing not to scale.</p>
+      <span class="page-number">{{slide_number}} / {{slide_count}}</span>
+    </footer>
+  </div>
+  {{speaker_notes}}
+</section>

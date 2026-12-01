@@ -1,0 +1,118 @@
+<!-- Reading stages: edit animation.json beside this slide. -->
+<section class="deck-slide" id="beyond-the-handler" data-duration="105" aria-labelledby="title-05">
+  <div class="slide-inner layout-breakdown">
+    <header>
+      <h1 id="title-05">What Happens Beyond the Handler?</h1>
+      <p class="lede">Billing, request serving and scheduling shape execution.</p>
+    </header>
+    <figure class="diagram">
+      <svg viewBox="0 0 1152 456" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="diagram-05-title diagram-05-desc">
+        <title id="diagram-05-title">Three serving architectures from EuroSys 2026 Figure 7</title>
+        <desc id="diagram-05-desc">API long polling exchanges events and results between a runtime API and a sandboxed function runtime and handler. HTTP serving routes requests and responses through a queue or proxy, HTTP server and handler. Code or binary execution uses a language runtime to execute user code. Dashed boundaries denote sandboxes; the queue can share a sandbox on some platforms. Billing and CPU scheduling strips are illustrative, not measured timelines. Platform examples reflect the study period.</desc>
+        <text class="group-title" x="0" y="68">Billing</text>
+        <path class="bracket overhead-stroke" d="M200 32V28H1152V32" />
+        <text class="eyebrow overhead-text" text-anchor="middle" x="676" y="20">BILLABLE WALL-CLOCK INTERVAL</text>
+        <text class="small-label" text-anchor="middle" x="676" y="104">Allocation × duration · rounding · invocation fee · schematic</text>
+        <path class="divider" d="M368 184V424 M768 184V424" />
+        <g class="fragment" data-fragment-index="0">
+          <rect class="compute-phase activity-segment" x="200" y="40" width="240" height="40" rx="4" style="--activity-delay: 0.0s" />
+          <text class="node-label" text-anchor="middle" x="320.0" y="68">Compute</text>
+          <rect class="wait-phase activity-segment" x="440" y="40" width="472" height="40" rx="4" style="--activity-delay: 1.6s" />
+          <text class="node-label overhead-text" text-anchor="middle" x="676.0" y="68">Wait for I/O</text>
+          <rect class="compute-phase activity-segment" x="912" y="40" width="240" height="40" rx="4" style="--activity-delay: 3.2s" />
+          <text class="node-label" text-anchor="middle" x="1032.0" y="68">Compute</text>
+        </g>
+        <g class="fragment serving-models" data-fragment-index="1">
+          <g class="node neutral ">
+            <rect x="400" y="112" width="352" height="40" rx="8" />
+            <text class="node-label" text-anchor="middle" x="576.0" y="140.0">Ingress / load balancer</text>
+          </g>
+          <path class="structure" d="M576 152V168H176" />
+          <path class="flow " d="M176 168V192" />
+          <g class="node network " data-part="poll">
+            <rect x="64" y="192" width="224" height="40" rx="8" />
+            <text class="node-label" text-anchor="middle" x="176.0" y="220.0">Runtime API</text>
+          </g>
+          <rect class="sandbox" x="16" y="264" width="320" height="128" rx="8" />
+          <g class="node compute " data-part="poll">
+            <rect x="64" y="280" width="224" height="40" rx="8" />
+            <text class="node-label" text-anchor="middle" x="176.0" y="308.0">Function runtime</text>
+          </g>
+          <g class="node compute " data-part="poll">
+            <rect x="64" y="344" width="224" height="40" rx="8" />
+            <text class="node-label" text-anchor="middle" x="176.0" y="372.0">User handler</text>
+          </g>
+          <path class="flow " d="M128 232V280" data-flow="poll-event" />
+          <path class="flow " d="M224 280V232" data-flow="poll-result" />
+          <text class="small-label network-text" text-anchor="end" x="112" y="256">Event</text>
+          <text class="small-label network-text" x="240" y="256">Poll / result</text>
+          <path class="flow " d="M128 320V344" data-flow="poll-call" />
+          <path class="flow " d="M224 344V320" data-flow="poll-return" />
+          <text class="flow-label" text-anchor="end" x="112" y="338">Call</text>
+          <text class="flow-label" x="240" y="338">Return</text>
+          <text class="model-name" text-anchor="middle" x="176" y="416">API long polling</text>
+        </g>
+        <g class="fragment serving-models" data-fragment-index="2">
+          <path class="flow " d="M576 168V192" />
+          <g class="node network " data-part="http">
+            <rect x="464" y="192" width="224" height="40" rx="8" />
+            <text class="node-label" text-anchor="middle" x="576.0" y="220.0">Queue / proxy*</text>
+          </g>
+          <rect class="sandbox" x="416" y="264" width="320" height="128" rx="8" />
+          <g class="node compute " data-part="http">
+            <rect x="464" y="280" width="224" height="40" rx="8" />
+            <text class="node-label" text-anchor="middle" x="576.0" y="308.0">HTTP server</text>
+          </g>
+          <g class="node compute " data-part="http">
+            <rect x="464" y="344" width="224" height="40" rx="8" />
+            <text class="node-label" text-anchor="middle" x="576.0" y="372.0">HTTP handler</text>
+          </g>
+          <path class="flow " d="M528 232V280" data-flow="http-event" />
+          <path class="flow " d="M624 280V232" data-flow="http-result" />
+          <text class="small-label network-text" text-anchor="end" x="512" y="256">Request</text>
+          <text class="small-label network-text" x="640" y="256">Response</text>
+          <path class="flow " d="M528 320V344" data-flow="http-call" />
+          <path class="flow " d="M624 344V320" data-flow="http-return" />
+          <text class="flow-label" text-anchor="end" x="512" y="338">Call</text>
+          <text class="flow-label" x="640" y="338">Return</text>
+          <text class="model-name" text-anchor="middle" x="576" y="416">HTTP server</text>
+        </g>
+        <g class="fragment serving-models" data-fragment-index="3">
+          <path class="structure" d="M576 168H976" />
+          <path class="flow " d="M976 168V192" />
+          <g class="node network " data-part="binary">
+            <rect x="864" y="192" width="224" height="40" rx="8" />
+            <text class="node-label" text-anchor="middle" x="976.0" y="220.0">Language runtime</text>
+          </g>
+          <rect class="sandbox" x="816" y="264" width="320" height="128" rx="8" />
+          <g class="node compute " data-part="binary">
+            <rect x="864" y="304" width="224" height="72" rx="8" />
+            <text class="node-label" text-anchor="middle" x="976.0" y="337.0">User code /</text>
+            <text class="small-label" text-anchor="middle" x="976.0" y="361.0">compiled binary</text>
+          </g>
+          <path class="flow " d="M928 232V304" data-flow="binary-execute" />
+          <path class="flow " d="M1024 304V232" data-flow="binary-output" />
+          <text class="small-label network-text" text-anchor="end" x="912" y="256">Execute</text>
+          <text class="small-label network-text" x="1040" y="256">Output</text>
+          <text class="model-name" text-anchor="middle" x="976" y="416">Code / binary execution</text>
+        </g>
+        <g class="fragment" data-fragment-index="4">
+          <text class="small-label" x="0" y="448">OS scheduling</text>
+          <text class="small-label" x="200" y="448">CPU quota / throttling</text>
+          <rect class="compute-phase activity-segment" x="480" y="440" width="96" height="12" rx="2" style="--activity-delay: 0.0s" />
+          <rect class="idle-phase" x="576" y="440" width="64" height="12" />
+          <rect class="compute-phase activity-segment" x="640" y="440" width="96" height="12" rx="2" style="--activity-delay: 1.6s" />
+          <rect class="idle-phase" x="736" y="440" width="64" height="12" />
+          <rect class="compute-phase activity-segment" x="800" y="440" width="96" height="12" rx="2" style="--activity-delay: 3.2s" />
+          <rect class="idle-phase" x="896" y="440" width="64" height="12" />
+          <text class="small-label" text-anchor="end" x="1152" y="448">Schematic</text>
+        </g>
+      </svg>
+    </figure>
+    <footer class="slide-footer">
+      <p><strong>Source:</strong> Adapted from <a href="https://cirrus.ece.ubc.ca/papers/eurosys26_lin.pdf#page=7" target="_blank" rel="noopener">Lin et al. (2026), Fig. 7</a>. <strong>Note:</strong> Dashed = sandbox; *queue placement varies; study-era models.</p>
+      <span class="page-number">{{slide_number}} / {{slide_count}}</span>
+    </footer>
+  </div>
+  {{speaker_notes}}
+</section>

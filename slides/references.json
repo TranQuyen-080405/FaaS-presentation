@@ -1,0 +1,67 @@
+[
+  {
+    "title": "Demystifying Serverless Costs on Public Platforms: Bridging Billing, Architecture, and OS Scheduling",
+    "url": "https://dl.acm.org/doi/10.1145/3767295.3769374",
+    "year": 2026
+  },
+  {
+    "title": "Emergence of serverless computing in cloud: A state-of-the-art review of challenges and opportunities",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2666827026000277",
+    "year": 2026
+  },
+  {
+    "title": "Serverless Computing: One Step Forward, Two Steps Back",
+    "url": "https://www.vldb.org/cidrdb/2019/serverless-computing-one-step-forward-two-steps-back.html",
+    "year": 2019
+  },
+  {
+    "title": "Cloud Programming Simplified: A Berkeley View on Serverless Computing",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2019/EECS-2019-3.html",
+    "year": 2019
+  },
+  {
+    "title": "Towards High-Performance Transactional Stateful Serverless Workflows with Affinity-Aware Leasing",
+    "url": "https://www.usenix.org/conference/atc25/presentation/zhao-jianjun",
+    "year": 2025
+  },
+  {
+    "title": "Dirigent: Lightweight Serverless Orchestration",
+    "url": "https://www.research-collection.ethz.ch/entities/publication/1b954a8c-a89d-4208-99fd-9a17d0d8b25b",
+    "year": 2024
+  },
+  {
+    "title": "ServerlessLLM: Low-Latency Serverless Inference for Large Language Models",
+    "url": "https://www.usenix.org/conference/osdi24/presentation/fu",
+    "year": 2024
+  },
+  {
+    "title": "Torpor: GPU-Enabled Serverless Computing for Low-Latency, Resource-Efficient Inference",
+    "url": "https://www.usenix.org/conference/atc25/presentation/yu",
+    "year": 2025
+  },
+  {
+    "title": "AlloyStack: A Library Operating System for Serverless Workflow Applications",
+    "url": "https://doi.org/10.1145/3689031.3717490",
+    "year": 2025
+  },
+  {
+    "title": "Concurrency-Informed Orchestration for Serverless Functions",
+    "url": "https://doi.org/10.1145/3676641.3716253",
+    "year": 2025
+  },
+  {
+    "title": "DataFlower: Exploiting the Data-flow Paradigm for Serverless Workflow Orchestration",
+    "url": "https://doi.org/10.1145/3623278.3624755",
+    "year": "ASPLOS ’23 Vol. 4"
+  },
+  {
+    "title": "FUSIONIZE++: Improving Serverless Application Performance Using Dynamic Task Inlining and Infrastructure Optimization",
+    "url": "https://arxiv.org/abs/2311.04875",
+    "year": 2024
+  },
+  {
+    "title": "AdaFuse: Adaptive Function Fusion for Dynamic Serverless Workflows",
+    "url": "https://doi.org/10.1145/3859287",
+    "year": 2026
+  }
+]

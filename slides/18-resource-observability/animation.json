@@ -1,0 +1,70 @@
+[
+  {
+    "cue": "Đặt bài toán quản lý và quan sát cùng một application.",
+    "paragraphs": [
+      1
+    ],
+    "focus": ".diagram-unit[data-step=\"0\"]",
+    "emphasis": ".point-0",
+    "idle": [
+      {
+        "selector": ".diagram-unit[data-step=\"0\"]>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Đi sâu vào cost, latency và utilization.",
+    "paragraphs": [
+      2
+    ],
+    "focus": ".diagram-unit[data-step=\"1\"]",
+    "emphasis": ".point-0",
+    "idle": [
+      {
+        "selector": ".diagram-unit[data-step=\"1\"]>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Theo nhánh tracing và debugging.",
+    "paragraphs": [
+      3
+    ],
+    "focus": ".diagram-unit[data-step=\"2\"]",
+    "emphasis": ".point-0",
+    "idle": [
+      {
+        "selector": ".diagram-unit[data-step=\"2\"]>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Nêu điều kiện để benchmarking có ý nghĩa.",
+    "paragraphs": [
+      4
+    ],
+    "focus": ".diagram-unit",
+    "emphasis": ".point-1",
+    "idle": [
+      {
+        "selector": ".diagram-unit>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 750,
+        "offset": 0
+      }
+    ]
+  }
+]

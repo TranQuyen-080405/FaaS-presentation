@@ -1,0 +1,444 @@
+[
+  {
+    "sourceIndex": 29,
+    "scene": {
+      "title": "Torpor",
+      "topic": "AI & Heterogeneous Computing",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": -36,
+          "y": 233,
+          "w": 620,
+          "h": 480,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title-bg",
+          "x": 590,
+          "y": 65,
+          "w": 850,
+          "h": 125,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title",
+          "x": 610,
+          "y": 73,
+          "w": 810,
+          "h": 109,
+          "cls": "white",
+          "html": "2025: Torpor",
+          "size": 46
+        },
+        {
+          "id": "paper-sub",
+          "x": 610,
+          "y": 202,
+          "w": 810,
+          "h": 50,
+          "cls": "dark",
+          "html": "USENIX ATC 2025",
+          "size": 32
+        },
+        {
+          "id": "paper-tor",
+          "x": 70,
+          "y": 281,
+          "w": 535,
+          "h": 405,
+          "cls": "paper",
+          "html": "<img alt=\"Original research paper excerpt supplied by the presenter\" src=\"assets/part3-papers/tor.webp\">",
+          "size": 0
+        },
+        {
+          "id": "paper-point",
+          "x": 655,
+          "y": 296,
+          "w": 690,
+          "h": 345,
+          "cls": "dark",
+          "html": "Late binding<br><br>Model swapping",
+          "size": 58
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "<a href=\"https://www.usenix.org/conference/atc25/presentation/yu\" target=\"_blank\" rel=\"noopener\">[6] Yu et al. · USENIX ATC 2025 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "tor"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    "note": "In 2025, Torpor took another step toward addressing the cost of GPUs.",
+    "paragraphs": [
+      1
+    ]
+  },
+  {
+    "sourceIndex": 30,
+    "scene": {
+      "title": "Torpor: model A",
+      "topic": "AI & Heterogeneous Computing",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 218,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 105,
+          "y": 140,
+          "w": 1230,
+          "h": 202,
+          "cls": "white",
+          "html": "GPU sharing",
+          "size": 87
+        },
+        {
+          "id": "modelA",
+          "x": 120,
+          "y": 427,
+          "w": 330,
+          "h": 130,
+          "cls": "tile",
+          "html": "Model A",
+          "size": 43,
+          "delay": 0
+        },
+        {
+          "id": "modelB",
+          "x": 120,
+          "y": 580,
+          "w": 330,
+          "h": 130,
+          "cls": "soft",
+          "html": "Model B",
+          "size": 43,
+          "delay": 0
+        },
+        {
+          "id": "sharedGPU",
+          "x": 1010,
+          "y": 466,
+          "w": 320,
+          "h": 180,
+          "cls": "tile",
+          "html": "<strong>GPU</strong><small>Running model A</small>",
+          "size": 47,
+          "delay": 0
+        },
+        {
+          "id": "swap-route",
+          "x": 464,
+          "y": 458,
+          "w": 530,
+          "h": 60,
+          "cls": "arrow-svg",
+          "html": "<svg viewBox=\"0 0 300 70\" preserveAspectRatio=\"none\"><path d=\"M12 35H285M285 35l-20 -14M285 35l-20 14\"/><circle r=\"6\" cy=\"35\"><animate attributeName=\"cx\" values=\"12;285\" dur=\"1.7s\" repeatCount=\"indefinite\"/></circle></svg>",
+          "size": 0
+        },
+        {
+          "id": "swap-label",
+          "x": 485,
+          "y": 393,
+          "w": 500,
+          "h": 45,
+          "cls": "blueText",
+          "html": "Load on request",
+          "size": 33
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "Late binding + model swapping · illustration · <a href=\"https://www.usenix.org/conference/atc25/presentation/yu\" target=\"_blank\" rel=\"noopener\">[6] Yu et al. · USENIX ATC 2025 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "tor"
+      ],
+      "compare": "torpor-swap",
+      "context": ""
+    },
+    "note": "Torpor keeps multiple models in main memory and loads the required model onto the GPU only when a request arrives.",
+    "paragraphs": [
+      2
+    ]
+  },
+  {
+    "sourceIndex": 31,
+    "scene": {
+      "title": "Torpor: model B",
+      "topic": "AI & Heterogeneous Computing",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 218,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 105,
+          "y": 140,
+          "w": 1230,
+          "h": 202,
+          "cls": "white",
+          "html": "GPU sharing",
+          "size": 87
+        },
+        {
+          "id": "modelA",
+          "x": 120,
+          "y": 427,
+          "w": 330,
+          "h": 130,
+          "cls": "soft",
+          "html": "Model A",
+          "size": 43,
+          "delay": 0
+        },
+        {
+          "id": "modelB",
+          "x": 120,
+          "y": 580,
+          "w": 330,
+          "h": 130,
+          "cls": "tile",
+          "html": "Model B",
+          "size": 43,
+          "delay": 0
+        },
+        {
+          "id": "sharedGPU",
+          "x": 1010,
+          "y": 466,
+          "w": 320,
+          "h": 180,
+          "cls": "tile",
+          "html": "<strong>GPU</strong><small>Running model B</small>",
+          "size": 47,
+          "delay": 0
+        },
+        {
+          "id": "swap-route",
+          "x": 464,
+          "y": 611,
+          "w": 530,
+          "h": 60,
+          "cls": "arrow-svg",
+          "html": "<svg viewBox=\"0 0 300 70\" preserveAspectRatio=\"none\"><path d=\"M12 35H285M285 35l-20 -14M285 35l-20 14\"/><circle r=\"6\" cy=\"35\"><animate attributeName=\"cx\" values=\"12;285\" dur=\"1.7s\" repeatCount=\"indefinite\"/></circle></svg>",
+          "size": 0
+        },
+        {
+          "id": "swap-label",
+          "x": 485,
+          "y": 393,
+          "w": 500,
+          "h": 45,
+          "cls": "blueText",
+          "html": "Load on request",
+          "size": 33
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "Late binding + model swapping · illustration · <a href=\"https://www.usenix.org/conference/atc25/presentation/yu\" target=\"_blank\" rel=\"noopener\">[6] Yu et al. · USENIX ATC 2025 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "tor"
+      ],
+      "compare": "torpor-swap",
+      "context": ""
+    },
+    "note": "This allows multiple models to share a GPU instead of requiring a dedicated GPU for every model.",
+    "paragraphs": [
+      3
+    ]
+  },
+  {
+    "sourceIndex": 32,
+    "scene": {
+      "title": "GPU provisioning cost",
+      "topic": "AI & Heterogeneous Computing",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 270,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 110,
+          "y": 142,
+          "w": 1220,
+          "h": 250,
+          "cls": "white",
+          "html": "GPU provisioning cost",
+          "size": 78
+        },
+        {
+          "id": "costvalue",
+          "x": 150,
+          "y": 418,
+          "w": 1140,
+          "h": 160,
+          "cls": "blueText",
+          "html": "−70%",
+          "size": 147
+        },
+        {
+          "id": "costlabel",
+          "x": 130,
+          "y": 585,
+          "w": 1180,
+          "h": 70,
+          "cls": "dark",
+          "html": "For users · pilot deployment",
+          "size": 46
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "Reported GPU provisioning cost · <a href=\"https://www.usenix.org/conference/atc25/presentation/yu\" target=\"_blank\" rel=\"noopener\">[6] Yu et al. · USENIX ATC 2025 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "tor"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    "note": "In a pilot deployment, the system reduced GPU provisioning costs for users by 70 percent.",
+    "paragraphs": [
+      4
+    ]
+  },
+  {
+    "sourceIndex": 33,
+    "scene": {
+      "title": "Beyond simple events",
+      "topic": "AI & Heterogeneous Computing",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 270,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 110,
+          "y": 142,
+          "w": 1220,
+          "h": 250,
+          "cls": "white",
+          "html": "Beyond simple events",
+          "size": 88
+        },
+        {
+          "id": "left-point",
+          "x": 92,
+          "y": 458,
+          "w": 590,
+          "h": 204,
+          "cls": "dark",
+          "html": "Event processing",
+          "size": 55
+        },
+        {
+          "id": "right-point",
+          "x": 758,
+          "y": 458,
+          "w": 590,
+          "h": 204,
+          "cls": "dark",
+          "html": "AI inference",
+          "size": 55
+        },
+        {
+          "id": "arrow",
+          "x": 660,
+          "y": 500,
+          "w": 120,
+          "h": 80,
+          "cls": "arrow",
+          "html": "→",
+          "size": 76
+        },
+        {
+          "id": "caption",
+          "x": 100,
+          "y": 706,
+          "w": 1240,
+          "h": 33,
+          "cls": "muted",
+          "html": "More complex workloads · specialized resources",
+          "size": 23
+        }
+      ],
+      "sources": [
+        "llm",
+        "tor"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    "note": "So, serverless is gradually expanding beyond simple event-processing tasks toward more complex workloads such as AI.",
+    "paragraphs": [
+      5
+    ]
+  }
+]

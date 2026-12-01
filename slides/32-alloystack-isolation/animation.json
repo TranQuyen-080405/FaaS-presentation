@@ -1,0 +1,50 @@
+[
+  {
+    "cue": "Repeated S3 transfers",
+    "paragraphs": [
+      1,
+      2
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "Combine components",
+    "paragraphs": [
+      3,
+      4
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "AlloyStack",
+    "paragraphs": [
+      5
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "Shared address space",
+    "paragraphs": [
+      6
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "Workflow speedup",
+    "paragraphs": [
+      7,
+      8
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  }
+]

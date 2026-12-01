@@ -1,0 +1,81 @@
+[
+  {
+    "cue": "Giới thiệu ba mức phân tích; chỉ bracket và mô hình tính phí theo cấp phát × thời gian.",
+    "paragraphs": [
+      1,
+      2
+    ]
+  },
+  {
+    "cue": "Đến “Ví dụ, hàm trong hình”: hiện Compute → Wait for I/O → Compute; cả khoảng có thể được tính phí.",
+    "paragraphs": [
+      3
+    ],
+    "emphasis": "[data-fragment-index=\"0\"] .activity-segment"
+  },
+  {
+    "cue": "Đến “runtime lấy sự kiện từ API”: hiện đường phục vụ API long polling.",
+    "paragraphs": [
+      4
+    ],
+    "focus": "[data-part=\"poll\"]",
+    "flows": [
+      [
+        "poll-event"
+      ],
+      [
+        "poll-call"
+      ],
+      [
+        "poll-return"
+      ],
+      [
+        "poll-result"
+      ]
+    ]
+  },
+  {
+    "cue": "Đến “hàm xử lý qua HTTP server”: hiện đường HTTP request / response.",
+    "paragraphs": [
+      4
+    ],
+    "focus": "[data-part=\"http\"]",
+    "flows": [
+      [
+        "http-event"
+      ],
+      [
+        "http-call"
+      ],
+      [
+        "http-return"
+      ],
+      [
+        "http-result"
+      ]
+    ]
+  },
+  {
+    "cue": "Đến “thực thi trực tiếp mã chương trình”: hiện runtime và code / binary.",
+    "paragraphs": [
+      4
+    ],
+    "focus": "[data-part=\"binary\"]",
+    "flows": [
+      [
+        "binary-execute"
+      ],
+      [
+        "binary-output"
+      ]
+    ]
+  },
+  {
+    "cue": "Đến “Ở mức hệ điều hành”: hiện quota / throttling; kết luận về nhiều nguồn overhead.",
+    "paragraphs": [
+      5,
+      6
+    ],
+    "emphasis": "[data-fragment-index=\"4\"] .activity-segment"
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "cue": "Specialized hardware",
+    "paragraphs": [
+      1,
+      2
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "Load model weights",
+    "paragraphs": [
+      3,
+      4
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "Scale to zero",
+    "paragraphs": [
+      5
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  },
+  {
+    "cue": "Reload model weights",
+    "paragraphs": [
+      6
+    ],
+    "focus": "",
+    "idle": [],
+    "flows": []
+  }
+]

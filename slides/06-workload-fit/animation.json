@@ -1,0 +1,39 @@
+[
+  {
+    "cue": "Giải thích các tác vụ độc lập: ảnh, sự kiện và API; các lần gọi có thể mở rộng riêng.",
+    "paragraphs": [
+      1
+    ],
+    "focus": ".node.compute",
+    "flows": [
+      [
+        "independent-0"
+      ],
+      [
+        "independent-1"
+      ]
+    ]
+  },
+  {
+    "cue": "Đến “Các tác vụ phụ thuộc lẫn nhau”: hiện các mẫu giao tiếp và ví dụ; tiếp tục phân biệt cách tổ chức ứng dụng.",
+    "paragraphs": [
+      2,
+      3
+    ],
+    "flows": [
+      [
+        "broadcast"
+      ],
+      [
+        "aggregate"
+      ]
+    ],
+    "emphasis": ".transfer-cell"
+  },
+  {
+    "cue": "Đến “Về chi phí”: hiện Traffic / Utilization / Billing model cho cả hai nhóm.",
+    "paragraphs": [
+      4
+    ]
+  }
+]

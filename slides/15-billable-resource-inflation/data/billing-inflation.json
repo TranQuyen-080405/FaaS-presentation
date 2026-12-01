@@ -1,0 +1,51 @@
+{
+  "source": "[A] Section 2.3, Figure 2–3; PDF pages 4–5",
+  "trace_valid_requests": 558740000,
+  "normalization": 1,
+  "cpu": [
+    [
+      "Actual usage",
+      1.0
+    ],
+    [
+      "Cloudflare",
+      1.01
+    ],
+    [
+      "AWS Lambda",
+      2.49
+    ],
+    [
+      "GCP",
+      3.63
+    ]
+  ],
+  "memory": [
+    [
+      "Actual usage",
+      1.0
+    ],
+    [
+      "Azure",
+      1.57
+    ],
+    [
+      "AWS Lambda",
+      2.72
+    ],
+    [
+      "GCP",
+      4.35
+    ]
+  ],
+  "utilization": {
+    "cpu": {
+      "request_share_lower_bound": 0.65,
+      "allocation_fraction_upper_bound": 0.5
+    },
+    "memory": {
+      "request_share_approx": 0.76,
+      "allocation_fraction_upper_bound": 0.5
+    }
+  }
+}

@@ -1,0 +1,7 @@
+flowchart LR
+ subgraph D["Data shipping"]
+ S["External storage"] -->|Data qua network| F["Function code"]
+ end
+ subgraph P["Đề xuất fluid code/data placement"]
+ C["Computation"] -->|Physical placement| N["Gần dữ liệu khi phù hợp"]
+ end

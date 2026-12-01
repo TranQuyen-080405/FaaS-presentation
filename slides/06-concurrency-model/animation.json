@@ -1,0 +1,90 @@
+[
+  {
+    "cue": "Đọc một request trong mỗi sandbox độc lập.",
+    "paragraphs": [
+      1
+    ],
+    "focus": ".single-model",
+    "idle": [
+      {
+        "selector": ".single-model .diagram-shape",
+        "kind": "request",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "single-0",
+        "single-1",
+        "single-2"
+      ]
+    ]
+  },
+  {
+    "cue": "Đưa nhiều request vào cùng một sandbox.",
+    "paragraphs": [
+      2
+    ],
+    "focus": ".multi-model",
+    "idle": [
+      {
+        "selector": ".multi-model .diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "multi-0",
+        "multi-1",
+        "multi-2"
+      ]
+    ]
+  },
+  {
+    "cue": "Giải thích việc dùng chung CPU/memory và liên hệ thử nghiệm PyAES.",
+    "paragraphs": [
+      3
+    ],
+    "focus": ".shared-functions",
+    "idle": [
+      {
+        "selector": ".shared-functions .diagram-shape",
+        "kind": "request",
+        "duration": 6500,
+        "stagger": 1700,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Chốt dual penalty; ví dụ provider theo phân loại của nghiên cứu.",
+    "paragraphs": [
+      4
+    ],
+    "focus": ".single-model,.multi-model,.shared-functions",
+    "idle": [
+      {
+        "selector": ".shared-functions .diagram-shape",
+        "kind": "request",
+        "duration": 6500,
+        "stagger": 1700,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "single-0",
+        "single-1",
+        "single-2",
+        "multi-0",
+        "multi-1",
+        "multi-2"
+      ]
+    ]
+  }
+]

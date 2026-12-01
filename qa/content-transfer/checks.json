@@ -1,0 +1,1473 @@
+{
+  "slides": 25,
+  "screenshots": 194,
+  "noteMatches": [
+    {
+      "section": "01",
+      "match": true
+    },
+    {
+      "section": "02",
+      "match": true
+    },
+    {
+      "section": "03",
+      "match": true
+    },
+    {
+      "section": "04",
+      "match": true
+    },
+    {
+      "section": "05",
+      "match": true
+    },
+    {
+      "section": "06",
+      "match": true
+    },
+    {
+      "section": "07",
+      "match": true
+    },
+    {
+      "section": "08",
+      "match": true
+    },
+    {
+      "section": "09",
+      "match": true
+    },
+    {
+      "section": "10",
+      "match": true
+    },
+    {
+      "section": "11",
+      "match": true
+    },
+    {
+      "section": "12",
+      "match": true
+    },
+    {
+      "section": "13",
+      "match": true
+    },
+    {
+      "section": "14",
+      "match": true
+    },
+    {
+      "section": "15",
+      "match": true
+    },
+    {
+      "section": "16",
+      "match": true
+    },
+    {
+      "section": "17",
+      "match": true
+    },
+    {
+      "section": "18a",
+      "match": true
+    },
+    {
+      "section": "18b",
+      "match": true
+    },
+    {
+      "section": "19",
+      "match": true
+    },
+    {
+      "section": "20",
+      "match": true
+    },
+    {
+      "section": "21",
+      "match": true
+    },
+    {
+      "section": "22",
+      "match": true
+    },
+    {
+      "section": "23",
+      "match": true
+    }
+  ],
+  "controls": {
+    "home": true,
+    "nextSlide": true,
+    "reveal": true,
+    "back": true,
+    "notes": true,
+    "end": true
+  },
+  "failures": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "snapshots": [
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 1,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-01-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 2,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-02-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 2,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-02-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 2,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-02-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 2,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-02-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 3,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-03-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 3,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-03-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 3,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-03-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 3,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-03-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 4,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-04-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 4,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-04-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 4,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-04-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 4,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-04-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 5,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-05-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 5,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-05-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 5,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-05-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 5,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-05-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 6,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-06-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 6,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-06-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 6,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-06-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 6,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-06-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 7,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-07-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 7,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-07-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 7,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-07-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 7,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-07-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 8,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-08-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 8,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-08-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 8,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-08-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 8,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-08-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 9,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-09-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 9,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-09-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 9,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-09-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 9,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-09-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 10,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-10-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 10,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-10-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 10,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-10-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 10,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-10-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 11,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-11-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 11,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-11-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 11,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-11-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 11,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-11-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 12,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-12-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 12,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-12-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 12,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-12-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 12,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-12-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 13,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-13-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 13,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-13-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 13,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-13-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 13,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-13-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 14,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-14-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 14,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-14-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 14,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-14-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 14,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-14-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 15,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-15-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 15,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-15-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 15,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-15-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 15,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-15-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 16,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-16-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 16,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-16-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 16,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-16-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 16,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-16-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 17,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-17-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 17,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-17-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 17,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-17-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 17,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-17-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 18,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-18-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 18,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-18-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 18,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-18-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 18,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-18-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 19,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-19-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 19,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-19-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 19,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-19-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 19,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-19-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 20,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-20-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 20,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-20-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 20,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-20-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 20,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-20-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 21,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-21-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 21,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-21-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 21,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-21-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 21,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-21-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 22,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-22-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 22,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-22-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 22,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-22-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 22,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-22-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 23,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-23-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 23,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-23-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 23,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-23-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 23,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-23-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 24,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-24-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 24,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-24-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 24,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-24-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 24,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-24-step-03.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 25,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-25-step-00.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 25,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-25-step-01.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 25,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-25-step-02.png"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 25,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1280x720\\slide-25-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 1,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-01-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 2,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-02-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 2,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-02-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 2,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-02-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 2,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-02-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 3,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-03-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 3,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-03-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 3,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-03-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 3,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-03-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 4,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-04-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 4,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-04-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 4,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-04-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 4,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-04-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 5,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-05-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 5,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-05-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 5,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-05-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 5,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-05-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 6,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-06-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 6,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-06-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 6,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-06-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 6,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-06-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 7,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-07-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 7,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-07-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 7,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-07-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 7,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-07-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 8,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-08-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 8,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-08-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 8,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-08-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 8,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-08-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 9,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-09-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 9,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-09-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 9,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-09-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 9,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-09-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 10,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-10-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 10,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-10-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 10,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-10-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 10,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-10-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 11,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-11-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 11,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-11-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 11,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-11-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 11,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-11-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 12,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-12-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 12,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-12-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 12,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-12-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 12,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-12-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 13,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-13-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 13,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-13-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 13,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-13-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 13,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-13-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 14,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-14-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 14,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-14-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 14,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-14-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 14,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-14-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 15,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-15-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 15,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-15-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 15,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-15-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 15,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-15-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 16,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-16-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 16,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-16-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 16,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-16-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 16,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-16-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 17,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-17-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 17,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-17-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 17,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-17-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 17,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-17-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 18,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-18-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 18,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-18-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 18,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-18-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 18,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-18-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 19,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-19-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 19,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-19-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 19,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-19-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 19,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-19-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 20,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-20-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 20,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-20-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 20,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-20-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 20,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-20-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 21,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-21-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 21,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-21-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 21,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-21-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 21,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-21-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 22,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-22-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 22,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-22-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 22,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-22-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 22,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-22-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 23,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-23-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 23,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-23-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 23,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-23-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 23,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-23-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 24,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-24-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 24,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-24-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 24,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-24-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 24,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-24-step-03.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 25,
+      "step": 0,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-25-step-00.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 25,
+      "step": 1,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-25-step-01.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 25,
+      "step": 2,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-25-step-02.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": 25,
+      "step": 3,
+      "path": "D:\\QUYEN_LAPTOP\\my_desk\\HCMUT STUDY K261\\Cloud Computing\\Seminar\\serverless-presentation\\qa\\content-transfer\\1920x1080\\slide-25-step-03.png"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+[
+  {
+    "cue": "Đọc baseline Lambda và điều kiện cấu hình.",
+    "paragraphs": [
+      1
+    ],
+    "focus": ".diagram-unit[data-step=\"0\"]",
+    "emphasis": ".point-0",
+    "idle": [
+      {
+        "selector": ".diagram-unit[data-step=\"0\"]>.reading-outline",
+        "kind": "frame",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "So đơn giá EC2 với baseline.",
+    "paragraphs": [
+      2
+    ],
+    "focus": ".diagram-unit[data-step=\"1\"]",
+    "emphasis": ".point-0",
+    "idle": [
+      {
+        "selector": ".diagram-unit[data-step=\"1\"]>.reading-outline",
+        "kind": "frame",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "So đơn giá Fargate với baseline.",
+    "paragraphs": [
+      3
+    ],
+    "focus": ".diagram-unit[data-step=\"2\"]",
+    "emphasis": ".point-0",
+    "idle": [
+      {
+        "selector": ".diagram-unit[data-step=\"2\"]>.reading-outline",
+        "kind": "frame",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Tách đơn giá khỏi tổng bill và giữ caveat invocation fee.",
+    "paragraphs": [
+      4
+    ],
+    "focus": ".diagram-unit[data-step=\"2\"]",
+    "emphasis": ".point-1",
+    "idle": [
+      {
+        "selector": ".diagram-unit[data-step=\"2\"]>.reading-outline",
+        "kind": "frame",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  }
+]

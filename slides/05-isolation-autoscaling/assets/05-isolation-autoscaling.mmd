@@ -1,0 +1,5 @@
+flowchart LR
+ L["Nhu cầu thấp: ít execution environments"] -->|Workload tăng| H["Nhu cầu cao: thêm execution environments"]
+ H -->|Workload giảm| L
+ I["Security và performance isolation"] --- L
+ I --- H

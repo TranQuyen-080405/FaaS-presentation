@@ -1,0 +1,85 @@
+<svg id="abstraction-stack" xmlns="http://www.w3.org/2000/svg" width="1152" height="456" viewBox="0 0 1152 456" role="img" aria-labelledby="abstraction-title abstraction-desc">
+<title id="abstraction-title">Serverless abstraction — four layers, adapted from Berkeley Figure 1</title>
+<desc id="abstraction-desc">Applications above the Serverless Layer; Base Cloud Platform and Hardware underneath. The Serverless Layer contains cloud functions, object storage, key-value database, messaging, big data query and data transform.</desc>
+<style>#abstraction-stack .layer-frame{fill:#fff;stroke:#94a3b8;stroke-width:2}
+#abstraction-stack .layer-heading{fill:#111827;font:600 23px "Segoe UI",Arial,sans-serif}
+#abstraction-stack .layer-node{fill:#fff;stroke:#94a3b8;stroke-width:1.6}
+#abstraction-stack .layer-node-label{fill:#111827;font:400 21px "Segoe UI",Arial,sans-serif}
+#abstraction-stack .base-layer .layer-node-label{font-size:19px}
+#abstraction-stack .serverless-layer .layer-frame{stroke:#b26700;stroke-width:2.2}
+#abstraction-stack .serverless-layer .layer-node{fill:#fffaf2;stroke:#b26700}
+#abstraction-stack .layer-heading.is-emphasized{fill:#0f172a}
+#abstraction-stack .serverless-layer .layer-heading.is-emphasized{fill:#945600}
+</style>
+<rect width="1152" height="456" fill="#fff" aria-hidden="true"/>
+<g class="abstraction-layer applications-layer" data-layer="0">
+<rect x="1.2" y="1" width="1149.6" height="77.6" rx="12" class="layer-frame"/>
+<text x="22" y="25" class="layer-heading">Applications</text>
+<g class="diagram-unit" data-step="0" data-unit="0">
+<rect x="22" y="39" width="546" height="30" rx="7" class="diagram-shape layer-node"/>
+<text x="295" y="54.5" text-anchor="middle" dominant-baseline="central" class="layer-node-label">Web APIs</text></g>
+<g class="diagram-unit" data-step="0" data-unit="1">
+<rect x="584" y="39" width="546" height="30" rx="7" class="diagram-shape layer-node"/>
+<text x="857" y="54.5" text-anchor="middle" dominant-baseline="central" class="layer-node-label">Event Processing</text></g>
+</g>
+<g class="abstraction-layer serverless-layer" data-layer="1">
+<rect x="1.2" y="89" width="1149.6" height="163.6" rx="12" class="layer-frame"/>
+<text x="22" y="114" class="layer-heading">Serverless Layer</text>
+<g class="diagram-unit fragment" data-fragment-index="0" data-step="1" data-unit="2">
+<rect x="22" y="128" width="358.667" height="45" rx="7" class="diagram-shape layer-node"/>
+<text x="201.333" y="151" text-anchor="middle" dominant-baseline="central" class="layer-node-label">Cloud Functions</text></g>
+<g class="diagram-unit fragment" data-fragment-index="0" data-step="1" data-unit="3">
+<rect x="396.667" y="128" width="358.667" height="45" rx="7" class="diagram-shape layer-node"/>
+<text x="576" y="151" text-anchor="middle" dominant-baseline="central" class="layer-node-label">Object Storage</text></g>
+<g class="diagram-unit fragment" data-fragment-index="0" data-step="1" data-unit="4">
+<rect x="771.333" y="128" width="358.667" height="45" rx="7" class="diagram-shape layer-node"/>
+<text x="950.667" y="151" text-anchor="middle" dominant-baseline="central" class="layer-node-label">Key-Value DB</text></g>
+<g class="diagram-unit fragment" data-fragment-index="0" data-step="1" data-unit="5">
+<rect x="22" y="185" width="358.667" height="45" rx="7" class="diagram-shape layer-node"/>
+<text x="201.333" y="208" text-anchor="middle" dominant-baseline="central" class="layer-node-label">Messaging</text></g>
+<g class="diagram-unit fragment" data-fragment-index="0" data-step="1" data-unit="6">
+<rect x="396.667" y="185" width="358.667" height="45" rx="7" class="diagram-shape layer-node"/>
+<text x="576" y="208" text-anchor="middle" dominant-baseline="central" class="layer-node-label">Big Data Query</text></g>
+<g class="diagram-unit fragment" data-fragment-index="0" data-step="1" data-unit="7">
+<rect x="771.333" y="185" width="358.667" height="45" rx="7" class="diagram-shape layer-node"/>
+<text x="950.667" y="208" text-anchor="middle" dominant-baseline="central" class="layer-node-label">Data Transform</text></g>
+</g>
+<g class="abstraction-layer base-layer" data-layer="2">
+<rect x="1.2" y="263" width="1149.6" height="87.6" rx="12" class="layer-frame"/>
+<text x="22" y="288" class="layer-heading">Base Cloud Platform</text>
+<g class="diagram-unit fragment" data-fragment-index="1" data-step="2" data-unit="8">
+<rect x="22" y="304" width="173" height="34" rx="7" class="diagram-shape layer-node"/>
+<text x="108.5" y="321.5" text-anchor="middle" dominant-baseline="central" class="layer-node-label">VM</text></g>
+<g class="diagram-unit fragment" data-fragment-index="1" data-step="2" data-unit="9">
+<rect x="209" y="304" width="173" height="34" rx="7" class="diagram-shape layer-node"/>
+<text x="295.5" y="321.5" text-anchor="middle" dominant-baseline="central" class="layer-node-label">VPC</text></g>
+<g class="diagram-unit fragment" data-fragment-index="1" data-step="2" data-unit="10">
+<rect x="396" y="304" width="173" height="34" rx="7" class="diagram-shape layer-node"/>
+<text x="482.5" y="321.5" text-anchor="middle" dominant-baseline="central" class="layer-node-label">Block Storage</text></g>
+<g class="diagram-unit fragment" data-fragment-index="1" data-step="2" data-unit="11">
+<rect x="583" y="304" width="173" height="34" rx="7" class="diagram-shape layer-node"/>
+<text x="669.5" y="321.5" text-anchor="middle" dominant-baseline="central" class="layer-node-label">IAM</text></g>
+<g class="diagram-unit fragment" data-fragment-index="1" data-step="2" data-unit="12">
+<rect x="770" y="304" width="173" height="34" rx="7" class="diagram-shape layer-node"/>
+<text x="856.5" y="321.5" text-anchor="middle" dominant-baseline="central" class="layer-node-label">Billing</text></g>
+<g class="diagram-unit fragment" data-fragment-index="1" data-step="2" data-unit="13">
+<rect x="957" y="304" width="173" height="34" rx="7" class="diagram-shape layer-node"/>
+<text x="1043.5" y="321.5" text-anchor="middle" dominant-baseline="central" class="layer-node-label">Monitoring</text></g>
+</g>
+<g class="abstraction-layer hardware-layer" data-layer="3">
+<rect x="1.2" y="361" width="1149.6" height="93.6" rx="12" class="layer-frame"/>
+<text x="22" y="386" class="layer-heading">Hardware</text>
+<g class="diagram-unit fragment" data-fragment-index="2" data-step="3" data-unit="14">
+<rect x="22" y="402" width="265" height="38" rx="7" class="diagram-shape layer-node"/>
+<text x="154.5" y="421.5" text-anchor="middle" dominant-baseline="central" class="layer-node-label">Server</text></g>
+<g class="diagram-unit fragment" data-fragment-index="2" data-step="3" data-unit="15">
+<rect x="303" y="402" width="265" height="38" rx="7" class="diagram-shape layer-node"/>
+<text x="435.5" y="421.5" text-anchor="middle" dominant-baseline="central" class="layer-node-label">Network</text></g>
+<g class="diagram-unit fragment" data-fragment-index="2" data-step="3" data-unit="16">
+<rect x="584" y="402" width="265" height="38" rx="7" class="diagram-shape layer-node"/>
+<text x="716.5" y="421.5" text-anchor="middle" dominant-baseline="central" class="layer-node-label">Storage</text></g>
+<g class="diagram-unit fragment" data-fragment-index="2" data-step="3" data-unit="17">
+<rect x="865" y="402" width="265" height="38" rx="7" class="diagram-shape layer-node"/>
+<text x="997.5" y="421.5" text-anchor="middle" dominant-baseline="central" class="layer-node-label">Accelerator</text></g>
+</g>
+</svg>

@@ -1,0 +1,91 @@
+<!-- Reading stages: edit animation.json beside this slide. -->
+<section class="deck-slide" id="workload-fit" data-duration="75" aria-labelledby="title-06">
+  <div class="slide-inner layout-comparison">
+    <header>
+      <h1 id="title-06">Workload Fit Depends on the System</h1>
+      <p class="lede">Data dependencies change how well functions scale.</p>
+    </header>
+    <figure class="diagram">
+      <svg viewBox="0 0 1152 456" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="diagram-06-title diagram-06-desc">
+        <title id="diagram-06-title">Independent and communicating function workloads</title>
+        <desc id="diagram-06-desc">Image resizing, event processing and API handlers can consist of independent tasks. Broadcast and aggregation flows and an all-to-all shuffle transfer matrix are simplified from Berkeley 2019 Figure 2(b). They show logical communication, without asserting direct network connectivity between function instances. Traffic, utilization and billing matter for both groups.</desc>
+        <text class="group-title" x="0" y="32">Independent tasks</text>
+        <path class="divider" d="M568 0V344" />
+        <g class="node compute ">
+          <rect x="144" y="72" width="224" height="56" rx="8" />
+          <text class="node-label" text-anchor="middle" x="256.0" y="108.0">Resize image</text>
+        </g>
+        <text class="small-label" x="0" y="108">Input</text>
+        <text class="small-label" x="472" y="108">Result</text>
+        <path class="flow " d="M64 100H144" data-flow="independent-0" />
+        <path class="flow " d="M368 100H448" data-flow="independent-1" />
+        <g class="node compute ">
+          <rect x="144" y="168" width="224" height="56" rx="8" />
+          <text class="node-label" text-anchor="middle" x="256.0" y="204.0">Process event</text>
+        </g>
+        <text class="small-label" x="0" y="204">Input</text>
+        <text class="small-label" x="472" y="204">Result</text>
+        <path class="flow " d="M64 196H144" data-flow="independent-0" />
+        <path class="flow " d="M368 196H448" data-flow="independent-1" />
+        <g class="node compute ">
+          <rect x="144" y="264" width="224" height="56" rx="8" />
+          <text class="node-label" text-anchor="middle" x="256.0" y="300.0">API handler</text>
+        </g>
+        <text class="small-label" x="0" y="300">Input</text>
+        <text class="small-label" x="472" y="300">Result</text>
+        <path class="flow " d="M64 292H144" data-flow="independent-0" />
+        <path class="flow " d="M368 292H448" data-flow="independent-1" />
+        <g class="fragment" data-fragment-index="0">
+          <text class="group-title" x="600" y="32">Coupled tasks</text>
+          <path class="flow  trace" pathLength="1" d="M688 104L632 200" data-flow="broadcast" />
+          <path class="flow  trace" pathLength="1" d="M688 104L688 200" data-flow="broadcast" />
+          <path class="flow  trace" pathLength="1" d="M688 104L744 200" data-flow="broadcast" />
+          <circle class="task-point" cx="688" cy="88" r="16" />
+          <circle class="task-point" cx="632" cy="216" r="16" />
+          <circle class="task-point" cx="688" cy="216" r="16" />
+          <circle class="task-point" cx="744" cy="216" r="16" />
+          <text class="small-label" text-anchor="middle" x="688" y="272">Broadcast</text>
+          <path class="flow  trace" pathLength="1" d="M824 200L880 104" data-flow="aggregate" />
+          <path class="flow  trace" pathLength="1" d="M880 200L880 104" data-flow="aggregate" />
+          <path class="flow  trace" pathLength="1" d="M936 200L880 104" data-flow="aggregate" />
+          <circle class="task-point" cx="880" cy="88" r="16" />
+          <circle class="task-point" cx="824" cy="216" r="16" />
+          <circle class="task-point" cx="880" cy="216" r="16" />
+          <circle class="task-point" cx="936" cy="216" r="16" />
+          <text class="small-label" text-anchor="middle" x="880" y="272">Aggregation</text>
+          <text class="matrix-axis" text-anchor="middle" x="1080" y="64">Receivers</text>
+          <text class="matrix-axis" text-anchor="end" x="1008" y="88">Senders</text>
+          <circle class="task-point" cx="1016" cy="112" r="16" />
+          <rect class="transfer-cell activity-segment" x="1040" y="96" width="24" height="24" rx="4" style="--activity-delay: 0.0s" />
+          <rect class="transfer-cell activity-segment" x="1072" y="96" width="24" height="24" rx="4" style="--activity-delay: 0.0s" />
+          <rect class="transfer-cell activity-segment" x="1104" y="96" width="24" height="24" rx="4" style="--activity-delay: 0.0s" />
+          <circle class="task-point" cx="1016" cy="152" r="16" />
+          <rect class="transfer-cell activity-segment" x="1040" y="136" width="24" height="24" rx="4" style="--activity-delay: 1.6s" />
+          <rect class="transfer-cell activity-segment" x="1072" y="136" width="24" height="24" rx="4" style="--activity-delay: 1.6s" />
+          <rect class="transfer-cell activity-segment" x="1104" y="136" width="24" height="24" rx="4" style="--activity-delay: 1.6s" />
+          <circle class="task-point" cx="1016" cy="192" r="16" />
+          <rect class="transfer-cell activity-segment" x="1040" y="176" width="24" height="24" rx="4" style="--activity-delay: 3.2s" />
+          <rect class="transfer-cell activity-segment" x="1072" y="176" width="24" height="24" rx="4" style="--activity-delay: 3.2s" />
+          <rect class="transfer-cell activity-segment" x="1104" y="176" width="24" height="24" rx="4" style="--activity-delay: 3.2s" />
+          <text class="small-label" text-anchor="middle" x="1080" y="272">Shuffle</text>
+          <text class="matrix-axis" text-anchor="middle" x="1080" y="304">All-to-all transfers</text>
+          <text class="small-label" text-anchor="middle" x="876" y="344">Tasks / transfer matrix · transport omitted</text>
+          <text class="small-label" text-anchor="middle" x="876" y="368">ML training · Shuffle · Database engine</text>
+        </g>
+        <g class="fragment" data-fragment-index="1">
+          <path class="divider" d="M0 392H1152" />
+          <text class="node-label" text-anchor="middle" x="200" y="424">Traffic</text>
+          <text class="node-label" text-anchor="middle" x="576" y="424">Utilization</text>
+          <text class="node-label" text-anchor="middle" x="984" y="424">Billing model</text>
+          <path class="structure" d="M296 416H424 M712 416H848" />
+          <text class="small-label" text-anchor="middle" x="576" y="448">Measure with your workload · qualitative guide</text>
+        </g>
+      </svg>
+    </figure>
+    <footer class="slide-footer">
+      <p><strong>Source:</strong> Adapted from <a href="https://www2.eecs.berkeley.edu/Pubs/TechRpts/2019/EECS-2019-3.html" target="_blank" rel="noopener">Jonas et al. (2019), Fig. 2(b)</a>; workload fit: <a href="https://www.sciencedirect.com/science/article/pii/S2666827026000277" target="_blank" rel="noopener">Kumari et al. (2026), §7</a>. <strong>Note:</strong> Logical communication; transport omitted.</p>
+      <span class="page-number">{{slide_number}} / {{slide_count}}</span>
+    </footer>
+  </div>
+  {{speaker_notes}}
+</section>

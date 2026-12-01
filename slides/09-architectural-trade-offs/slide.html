@@ -1,0 +1,56 @@
+<section class="deck-slide topic-slide" data-animation-version="2" data-visual-kind="diagram" id="topic-09" data-duration="40" aria-labelledby="title-topic-09">
+  <div class="slide-inner">
+    <header><h1 id="title-topic-09">One Step Forward</h1><p class="lede">PART 02. Cost Analysis &amp; Architectural Trade-offs</p></header>
+    <div class="topic-body"><figure class="topic-visual">
+<svg id="one-step-forward" xmlns="http://www.w3.org/2000/svg" width="1152" height="456" viewBox="0 0 1152 456" role="img" aria-labelledby="one-step-forward-title one-step-forward-desc">
+<title id="one-step-forward-title">One Step Forward: workload-driven autoscaling</title>
+<desc id="one-step-forward-desc">Requests drive a provider-managed autoscaler which allocates and deallocates function execution environments. Developers focus on application logic rather than manually managing VM capacity. Instance counts and motion are schematic, not measurements.</desc>
+<defs><marker id="one-step-forward-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10" fill="none" stroke="#0f766e" stroke-width="1.5"/></marker></defs>
+<rect width="1152" height="456" fill="#fff" aria-hidden="true"/>
+<path d="M4 70H38V26H84" class="step-up" marker-end="url(#one-step-forward-arrow)"/>
+<text x="108" y="32" dominant-baseline="central" text-anchor="start" class="forward-text focus-title">Autoscaling</text>
+<text x="108" y="70" dominant-baseline="central" text-anchor="start" class="forward-text subtitle">Workload-driven resource allocation and release</text>
+<g class="workload-group" data-step="0">
+<g class="diagram-unit request" data-step="0"><rect x="24" y="126" width="208" height="56" rx="9" class="diagram-shape forward-node request"/>
+<text x="128" y="154" dominant-baseline="central" text-anchor="middle" class="forward-text ">Request 1</text>
+</g>
+<g class="diagram-unit request" data-step="0"><rect x="24" y="208" width="208" height="56" rx="9" class="diagram-shape forward-node request"/>
+<text x="128" y="236" dominant-baseline="central" text-anchor="middle" class="forward-text ">Request 2</text>
+</g>
+<g class="diagram-unit request" data-step="0"><rect x="24" y="290" width="208" height="56" rx="9" class="diagram-shape forward-node request"/>
+<text x="128" y="318" dominant-baseline="central" text-anchor="middle" class="forward-text ">Request 3</text>
+</g>
+</g>
+<g class="provider-group fragment" data-step="1" data-fragment-index="0">
+<rect x="308" y="104" width="820" height="270" rx="14" class="provider-boundary"/>
+<text x="332" y="125" dominant-baseline="central" text-anchor="start" class="forward-text provider-caption">Provider-managed compute</text>
+<path d="M232 154H280V236H356" class="forward-edge" data-flow="workload-0" marker-end="url(#one-step-forward-arrow)"/>
+<path d="M232 236H280V236H356" class="forward-edge" data-flow="workload-1" marker-end="url(#one-step-forward-arrow)"/>
+<path d="M232 318H280V236H356" class="forward-edge" data-flow="workload-2" marker-end="url(#one-step-forward-arrow)"/>
+<g class="diagram-unit autoscaler" data-step="1"><rect x="356" y="202" width="244" height="68" rx="9" class="diagram-shape forward-node autoscaler"/>
+<text x="478" y="236" dominant-baseline="central" text-anchor="middle" class="forward-text ">Autoscaler</text>
+</g>
+</g>
+<g class="instance-group fragment" data-step="2" data-fragment-index="1">
+<path d="M600 236H650V188H716" class="forward-edge" data-flow="capacity-0" marker-end="url(#one-step-forward-arrow)"/>
+<g class="diagram-unit function" data-step="2"><rect x="716" y="164" width="372" height="48" rx="9" class="diagram-shape forward-node function"/>
+<text x="902" y="188" dominant-baseline="central" text-anchor="middle" class="forward-text ">Function instance A</text>
+</g>
+<path d="M600 236H650V262H716" class="forward-edge" data-flow="capacity-1" marker-end="url(#one-step-forward-arrow)"/>
+<g class="diagram-unit function" data-step="2"><rect x="716" y="238" width="372" height="48" rx="9" class="diagram-shape forward-node function"/>
+<text x="902" y="262" dominant-baseline="central" text-anchor="middle" class="forward-text ">Function instance B</text>
+</g>
+<path d="M600 236H650V336H716" class="forward-edge" data-flow="capacity-2" marker-end="url(#one-step-forward-arrow)"/>
+<g class="diagram-unit function" data-step="2"><rect x="716" y="312" width="372" height="48" rx="9" class="diagram-shape forward-node function"/>
+<text x="902" y="336" dominant-baseline="central" text-anchor="middle" class="forward-text ">Function instance C</text>
+</g>
+</g>
+<g class="benefit-group fragment" data-step="3" data-fragment-index="2">
+<text x="24" y="416" dominant-baseline="central" text-anchor="start" class="forward-text benefit">Developers focus on application logic</text>
+<text x="1128" y="416" dominant-baseline="central" text-anchor="end" class="forward-text benefit provider-ink">Provider handles provisioning and scaling</text>
+</g></svg>
+</figure></div>
+    <footer class="slide-footer reference-footer"><p class="slide-references"><span class="reference-entry"><a href="https://www.vldb.org/cidrdb/2019/serverless-computing-one-step-forward-two-steps-back.html" target="_blank" rel="noopener">Serverless Computing: One Step Forward, Two Steps Back</a> (2019)</span></p><span class="page-number">{{slide_number}} / {{slide_count}}</span></footer>
+  </div>
+  {{speaker_notes}}
+</section>

@@ -1,0 +1,13 @@
+/* Page 2: four framed layers, following the supplied reference on white. */
+.reveal .slides section#topic-01,#topic-01 .slide-inner{background:#fff}
+#topic-01 .topic-body{display:block;height:456px}
+#topic-01 .topic-visual{height:456px}
+#abstraction-stack .layer-frame{fill:#fff;stroke:#94a3b8;stroke-width:2}
+#abstraction-stack .layer-heading{fill:#111827;font:600 23px "Segoe UI",Arial,sans-serif}
+#abstraction-stack .layer-node{fill:#fff;stroke:#94a3b8;stroke-width:1.6}
+#abstraction-stack .layer-node-label{fill:#111827;font:400 21px "Segoe UI",Arial,sans-serif}
+#abstraction-stack .base-layer .layer-node-label{font-size:19px}
+#abstraction-stack .serverless-layer .layer-frame{stroke:#b26700;stroke-width:2.2}
+#abstraction-stack .serverless-layer .layer-node{fill:#fffaf2;stroke:#b26700}
+#abstraction-stack .layer-heading.is-emphasized{fill:#0f172a}
+#abstraction-stack .serverless-layer .layer-heading.is-emphasized{fill:#945600}

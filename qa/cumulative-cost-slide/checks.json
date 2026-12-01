@@ -1,0 +1,182 @@
+{
+  "states": [
+    {
+      "width": 1280,
+      "k": 0,
+      "bad": [],
+      "panels": [
+        false,
+        false,
+        false
+      ],
+      "widths": [
+        1152,
+        658,
+        454
+      ],
+      "definitions": "flex",
+      "fragments": 3,
+      "notes": 13
+    },
+    {
+      "width": 1280,
+      "k": 1,
+      "bad": [],
+      "panels": [
+        true,
+        false,
+        false
+      ],
+      "widths": [
+        1152,
+        658,
+        454
+      ],
+      "definitions": "flex",
+      "fragments": 3,
+      "notes": 13
+    },
+    {
+      "width": 1280,
+      "k": 2,
+      "bad": [],
+      "panels": [
+        true,
+        true,
+        false
+      ],
+      "widths": [
+        470,
+        658,
+        454
+      ],
+      "definitions": "none",
+      "fragments": 3,
+      "notes": 13
+    },
+    {
+      "width": 1280,
+      "k": 3,
+      "bad": [],
+      "panels": [
+        true,
+        true,
+        true
+      ],
+      "widths": [
+        390,
+        260,
+        454
+      ],
+      "definitions": "none",
+      "fragments": 3,
+      "notes": 13
+    },
+    {
+      "width": 1920,
+      "k": 0,
+      "bad": [],
+      "panels": [
+        false,
+        false,
+        false
+      ],
+      "widths": [
+        1152,
+        658,
+        454
+      ],
+      "definitions": "flex",
+      "fragments": 3,
+      "notes": 13
+    },
+    {
+      "width": 1920,
+      "k": 1,
+      "bad": [],
+      "panels": [
+        true,
+        false,
+        false
+      ],
+      "widths": [
+        1152,
+        658,
+        454
+      ],
+      "definitions": "flex",
+      "fragments": 3,
+      "notes": 13
+    },
+    {
+      "width": 1920,
+      "k": 2,
+      "bad": [],
+      "panels": [
+        true,
+        true,
+        false
+      ],
+      "widths": [
+        470,
+        658,
+        454
+      ],
+      "definitions": "none",
+      "fragments": 3,
+      "notes": 13
+    },
+    {
+      "width": 1920,
+      "k": 3,
+      "bad": [],
+      "panels": [
+        true,
+        true,
+        true
+      ],
+      "widths": [
+        390,
+        260,
+        454
+      ],
+      "definitions": "none",
+      "fragments": 3,
+      "notes": 13
+    }
+  ],
+  "during": 638.062,
+  "motion": [
+    {
+      "k": 1,
+      "held": 3,
+      "running": 3
+    },
+    {
+      "k": 2,
+      "held": 3,
+      "running": 3
+    },
+    {
+      "k": 3,
+      "held": 8,
+      "running": 8
+    }
+  ],
+  "print": {
+    "bad": [],
+    "panels": [
+      true,
+      true,
+      true
+    ],
+    "widths": [
+      390,
+      260,
+      454
+    ],
+    "definitions": "none",
+    "fragments": 3,
+    "notes": 13
+  }
+}

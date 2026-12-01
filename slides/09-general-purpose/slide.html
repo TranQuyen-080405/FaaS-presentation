@@ -1,0 +1,122 @@
+<!-- Reading stages: edit animation.json beside this slide. -->
+<section class="deck-slide" id="general-purpose" data-duration="120" aria-labelledby="title-09">
+  <div class="slide-inner layout-layers">
+    <header>
+      <h1 id="title-09">Towards General-Purpose Serverless</h1>
+      <p class="lede">A programming model for compute, data and performance goals.</p>
+    </header>
+    <figure class="diagram">
+      <svg viewBox="0 0 1152 456" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="diagram-09-title diagram-09-desc">
+        <title id="diagram-09-title">Serverless cloud layers, adapted from Berkeley 2019 Figure 1</title>
+        <desc id="diagram-09-desc">Applications use a serverless layer of cloud functions and backend services. Below are base cloud primitives and hardware. The four-layer organization comes from Berkeley Figure 1; selected components are shown. Asterisks mark added application goals, scheduling and telemetry feedback from the research synthesis. CPU, GPU and TPU illustrate heterogeneous hardware, not universal FaaS capabilities.</desc>
+        <text class="group-title" x="8" y="48">Applications</text>
+        <rect class="boundary" x="192" y="0" width="912" height="72" rx="8" />
+        <g class="node neutral ">
+          <rect x="224" y="16" width="112" height="40" rx="8" />
+          <text class="node-label" text-anchor="middle" x="280.0" y="44.0">Task</text>
+        </g>
+        <g class="node neutral ">
+          <rect x="384" y="16" width="112" height="40" rx="8" />
+          <text class="node-label" text-anchor="middle" x="440.0" y="44.0">Task</text>
+        </g>
+        <g class="node neutral ">
+          <rect x="544" y="16" width="112" height="40" rx="8" />
+          <text class="node-label" text-anchor="middle" x="600.0" y="44.0">Task</text>
+        </g>
+        <path class="flow " d="M336 36H384" />
+        <path class="flow " d="M496 36H544" />
+        <text class="small-label" text-anchor="middle" x="904" y="44">Latency / cost goals*</text>
+        <path class="flow muted-flow" d="M648 72V96" />
+        <text class="group-title" x="8" y="144">Serverless</text>
+        <rect class="serverless-boundary" x="192" y="96" width="912" height="136" rx="8" />
+        <g class="node compute ">
+          <rect x="208" y="112" width="208" height="64" rx="8" />
+          <text class="node-label" text-anchor="middle" x="312.0" y="141.0">Cloud functions</text>
+          <text class="small-label" text-anchor="middle" x="312.0" y="165.0">FaaS</text>
+        </g>
+        <g class="node storage ">
+          <rect x="432" y="112" width="208" height="64" rx="8" />
+          <text class="node-label" text-anchor="middle" x="536.0" y="141.0">Object storage</text>
+          <text class="small-label" text-anchor="middle" x="536.0" y="165.0">BaaS</text>
+        </g>
+        <g class="node storage ">
+          <rect x="656" y="112" width="208" height="64" rx="8" />
+          <text class="node-label" text-anchor="middle" x="760.0" y="141.0">Key-value DB</text>
+          <text class="small-label" text-anchor="middle" x="760.0" y="165.0">BaaS</text>
+        </g>
+        <g class="node network ">
+          <rect x="880" y="112" width="208" height="64" rx="8" />
+          <text class="node-label" text-anchor="middle" x="984.0" y="141.0">Messaging</text>
+          <text class="small-label" text-anchor="middle" x="984.0" y="165.0">BaaS</text>
+        </g>
+        <g class="fragment" data-fragment-index="0">
+          <path class="flow muted-flow" d="M648 232V256" />
+          <text class="group-title" x="8" y="280" text-anchor="start">
+            <tspan x="8">Base cloud</tspan>
+            <tspan x="8" dy="24">platform</tspan>
+          </text>
+          <rect class="boundary" x="192" y="256" width="912" height="64" rx="8" />
+          <g class="node neutral ">
+            <rect x="208" y="264" width="160" height="48" rx="8" />
+            <text class="node-label" text-anchor="middle" x="288.0" y="296.0">VM</text>
+          </g>
+          <g class="node neutral ">
+            <rect x="384" y="264" width="160" height="48" rx="8" />
+            <text class="node-label" text-anchor="middle" x="464.0" y="296.0">VPC</text>
+          </g>
+          <g class="node neutral " data-part="iam">
+            <rect x="560" y="264" width="160" height="48" rx="8" />
+            <text class="node-label" text-anchor="middle" x="640.0" y="296.0">IAM</text>
+          </g>
+          <g class="node neutral ">
+            <rect x="736" y="264" width="160" height="48" rx="8" />
+            <text class="node-label" text-anchor="middle" x="816.0" y="296.0">Billing</text>
+          </g>
+          <g class="node neutral ">
+            <rect x="912" y="264" width="176" height="48" rx="8" />
+            <text class="node-label" text-anchor="middle" x="1000.0" y="296.0">Monitoring</text>
+          </g>
+          <path class="flow muted-flow" d="M648 320V344" />
+          <text class="group-title" x="8" y="384">Hardware</text>
+          <rect class="boundary" x="192" y="344" width="912" height="64" rx="8" />
+          <g class="node compute ">
+            <rect x="208" y="352" width="160" height="48" rx="8" />
+            <text class="node-label" text-anchor="middle" x="288.0" y="384.0">CPU</text>
+          </g>
+          <g class="node compute ">
+            <rect x="384" y="352" width="160" height="48" rx="8" />
+            <text class="node-label" text-anchor="middle" x="464.0" y="384.0">GPU</text>
+          </g>
+          <g class="node compute ">
+            <rect x="560" y="352" width="160" height="48" rx="8" />
+            <text class="node-label" text-anchor="middle" x="640.0" y="384.0">TPU</text>
+          </g>
+          <g class="node network ">
+            <rect x="736" y="352" width="160" height="48" rx="8" />
+            <text class="node-label" text-anchor="middle" x="816.0" y="384.0">Network</text>
+          </g>
+          <g class="node storage ">
+            <rect x="912" y="352" width="176" height="48" rx="8" />
+            <text class="node-label" text-anchor="middle" x="1000.0" y="384.0">Storage</text>
+          </g>
+          <use class="technical-icon compute-text" href="#icon-chip" x="216" y="364" width="24" height="24" />
+        </g>
+        <g class="fragment" data-fragment-index="1">
+          <text class="node-label" text-anchor="middle" x="648" y="212">Runtime / scheduling* · Placement · State · Isolation</text>
+        </g>
+        <g class="fragment" data-fragment-index="2">
+          <path class="flow  trace" pathLength="1" d="M1104 376H1120V208H1104" data-flow="feedback" />
+          <text class="small-label network-text" transform="translate(1144 296) rotate(-90)" text-anchor="middle">Feedback*</text>
+        </g>
+        <g class="fragment" data-fragment-index="3">
+          <text class="closing" text-anchor="middle" x="648" y="448">Simplicity · Autoscaling · Usage-based billing</text>
+        </g>
+      </svg>
+    </figure>
+    <footer class="slide-footer">
+      <p><strong>Source:</strong> Adapted from <a href="https://www2.eecs.berkeley.edu/Pubs/TechRpts/2019/EECS-2019-3.html" target="_blank" rel="noopener">Jonas et al. (2019), Fig. 1</a>. <strong>Note:</strong> *research extensions; hardware examples; capabilities vary.</p>
+      <span class="page-number">{{slide_number}} / {{slide_count}}</span>
+    </footer>
+  </div>
+  {{speaker_notes}}
+</section>

@@ -1,0 +1,67 @@
+<!-- Reading stages: edit animation.json beside this slide. -->
+<section class="deck-slide" id="external-state" data-duration="105" aria-labelledby="title-04">
+  <div class="slide-inner layout-comparison">
+    <header>
+      <h1 id="title-04">Stateless Compute, External State</h1>
+      <p class="lede">Durable state outlives an execution environment.</p>
+    </header>
+    <figure class="diagram">
+      <svg viewBox="0 0 1152 456" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="diagram-04-title diagram-04-desc">
+        <title id="diagram-04-title">Local state and external state across invocations</title>
+        <desc id="diagram-04-desc">A long-lived process can reuse local memory and checkpoint durable state. Separate function invocations use external state to survive environment replacement. Local caching is optional; managed state or workflows can provide persistence.</desc>
+        <text class="group-title" x="0" y="32">Long-lived process</text>
+        <path class="divider" d="M568 0V456" />
+        <rect class="boundary" x="80" y="88" width="384" height="176" rx="8" />
+        <text class="node-label compute-text" text-anchor="middle" x="272" y="128">Application process</text>
+        <g class="node storage ">
+          <rect x="112" y="176" width="320" height="64" rx="8" />
+          <text class="node-label" text-anchor="middle" x="272.0" y="216.0">Local memory</text>
+        </g>
+        <path class="flow " d="M272 136V176" />
+        <path class="flow " d="M272 264V328" />
+        <text class="small-label" x="296" y="304">Checkpoint</text>
+        <g class="node storage ">
+          <rect x="160" y="328" width="224" height="64" rx="8" />
+          <text class="node-label" text-anchor="middle" x="272.0" y="368.0">Durable storage</text>
+        </g>
+        <g class="fragment" data-fragment-index="0">
+          <text class="group-title" x="616" y="32">Separate invocations</text>
+          <g class="node compute " data-part="invocation-a">
+            <rect x="616" y="88" width="208" height="96" rx="8" />
+            <text class="node-label" text-anchor="middle" x="720.0" y="133.0">Invocation A</text>
+          </g>
+          <g class="node compute " data-part="invocation-b">
+            <rect x="920" y="88" width="232" height="96" rx="8" />
+            <text class="node-label" text-anchor="middle" x="1036.0" y="133.0">Invocation B</text>
+          </g>
+          <g class="node storage " data-part="state">
+            <rect x="744" y="328" width="280" height="64" rx="8" />
+            <text class="node-label" text-anchor="middle" x="884.0" y="368.0">External state</text>
+          </g>
+          <path class="boundary-line" d="M600 232H1152" />
+          <text class="eyebrow" text-anchor="middle" x="884" y="256">NETWORK BOUNDARY</text>
+        </g>
+        <g class="fragment" data-fragment-index="1">
+          <path class="flow  trace" pathLength="1" d="M720 184V280H800V328" data-flow="state-write" />
+          <text class="small-label network-text" text-anchor="end" x="672" y="280">Write</text>
+        </g>
+        <g class="fragment" data-fragment-index="2">
+          <path class="flow  trace" pathLength="1" d="M968 328V280H1036V184" data-flow="state-read" />
+          <text class="small-label network-text" x="1080" y="280">Read</text>
+        </g>
+        <g class="fragment" data-fragment-index="3">
+          <text class="small-label" text-anchor="middle" x="720.0" y="157.0">Optional cache</text>
+          <text class="small-label" text-anchor="middle" x="1036.0" y="157.0">Reuse not guaranteed</text>
+        </g>
+        <g class="fragment" data-fragment-index="4">
+          <text class="small-label" text-anchor="middle" x="884" y="440">Persistence via managed state / workflows</text>
+        </g>
+      </svg>
+    </figure>
+    <footer class="slide-footer">
+      <p><strong>Source:</strong> Based on <a href="https://www.sciencedirect.com/science/article/pii/S2666827026000277" target="_blank" rel="noopener">Kumari et al. (2026), Fig. 2, §9.4</a> and <a href="https://aws.amazon.com/blogs/compute/modeling-business-logic-flows-in-serverless-applications/" target="_blank" rel="noopener">AWS state-management example</a>. <strong>Note:</strong> Schematic; external state via network.</p>
+      <span class="page-number">{{slide_number}} / {{slide_count}}</span>
+    </footer>
+  </div>
+  {{speaker_notes}}
+</section>

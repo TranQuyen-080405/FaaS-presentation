@@ -1,0 +1,78 @@
+<!-- Reading stages: edit animation.json beside this slide. -->
+<section class="deck-slide" id="how-faas-works" data-duration="60" aria-labelledby="title-02">
+  <div class="slide-inner layout-hero">
+    <header>
+      <h1 id="title-02">How FaaS Works</h1>
+      <p class="lede">An object event becomes a function invocation.</p>
+    </header>
+    <figure class="diagram">
+      <svg viewBox="0 0 1152 456" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="diagram-02-title diagram-02-desc">
+        <title id="diagram-02-title">An S3-triggered thumbnail function</title>
+        <desc id="diagram-02-desc">A client uploads an image. S3 sends object metadata to Lambda. Lambda initializes or reuses an isolated execution environment. The handler reads image bytes and writes a thumbnail to a different output bucket.</desc>
+        <g class="node neutral ">
+          <rect x="0" y="184" width="96" height="56" rx="8" />
+          <text class="node-label" text-anchor="middle" x="48.0" y="220.0">Client</text>
+        </g>
+        <path class="flow " d="M96 212H160" data-flow="upload" />
+        <text class="small-label" text-anchor="middle" x="128" y="184">Upload</text>
+        <g class="node storage">
+          <path d="M160 176C160 155 312 155 312 176V248C312 269 160 269 160 248Z" />
+          <ellipse cx="236.0" cy="176" rx="76.0" ry="16" />
+          <text class="node-label" text-anchor="middle" x="236.0" y="226.0">Input S3</text>
+        </g>
+        <path class="flow event-flow trace" d="M312 212H400" data-flow="event" />
+        <text class="small-label network-text" x="356" y="144" text-anchor="middle">
+          <tspan x="356">ObjectCreated</tspan>
+          <tspan x="356" dy="24">metadata</tspan>
+        </text>
+        <g class="node compute service" data-part="lambda">
+          <rect x="400" y="184" width="152" height="56" rx="8" />
+          <text class="node-label" text-anchor="middle" x="476.0" y="220.0">Lambda service</text>
+        </g>
+        <text class="callout" x="0" y="424">Notification ≠ object bytes</text>
+        <g class="fragment" data-fragment-index="0">
+          <rect class="boundary" x="624" y="48" width="312" height="240" rx="8" />
+          <text class="eyebrow" text-anchor="middle" x="780" y="80">EXECUTION ENVIRONMENT</text>
+          <g class="node neutral ">
+            <rect x="648" y="104" width="112" height="40" rx="8" />
+            <text class="node-label" text-anchor="middle" x="704.0" y="132.0">New: Init</text>
+          </g>
+          <g class="node neutral ">
+            <rect x="800" y="104" width="112" height="40" rx="8" />
+            <text class="node-label" text-anchor="middle" x="856.0" y="132.0">Reuse</text>
+          </g>
+          <path class="flow  trace" pathLength="1" d="M704 144V184" />
+          <path class="flow  trace" pathLength="1" d="M856 144V184" />
+          <g class="node compute handler" data-part="handler">
+            <rect x="648" y="184" width="264" height="56" rx="8" />
+            <text class="node-label" text-anchor="middle" x="780.0" y="220.0">resize(image)</text>
+          </g>
+          <path class="flow  trace" pathLength="1" d="M552 212H648" data-flow="invoke" />
+        </g>
+        <g class="fragment" data-fragment-index="1">
+          <path class="divider" d="M624 336H1152" />
+          <text class="small-label" x="624" y="360">Handler · pseudocode</text>
+          <!-- Keep tspans adjacent: whitespace is significant in this code label. -->
+          <text class="code-label" x="624" y="384" text-anchor="start"><tspan x="624">def handler(event, context):</tspan><tspan x="624" dy="22">  key = object_key(event)</tspan><tspan x="624" dy="22">  image = read(INPUT, key)</tspan><tspan x="624" dy="22">  write(OUTPUT, key, resize(image))</tspan></text>
+          <path class="flow  trace" pathLength="1" d="M236 264V312H896V240" data-flow="read" />
+          <text class="small-label network-text" text-anchor="middle" x="432" y="296">Read image bytes</text>
+          <path class="flow  trace" pathLength="1" d="M912 212H1000" data-flow="write" />
+          <text class="small-label network-text" text-anchor="middle" x="1076" y="144">Write thumbnail</text>
+          <g class="node storage">
+            <path d="M1000 176C1000 155 1152 155 1152 176V248C1152 269 1000 269 1000 248Z" />
+            <ellipse cx="1076.0" cy="176" rx="76.0" ry="16" />
+            <text class="node-label" text-anchor="middle" x="1076.0" y="226.0">Output S3</text>
+          </g>
+        </g>
+        <g class="fragment" data-fragment-index="2">
+          <text class="small-label" text-anchor="middle" x="780" y="272">Keep-alive / Shutdown</text>
+        </g>
+      </svg>
+    </figure>
+    <footer class="slide-footer">
+      <p><strong>Source:</strong> Adapted from <a href="https://docs.aws.amazon.com/lambda/latest/dg/with-s3-tutorial.html" target="_blank" rel="noopener">AWS S3 tutorial</a> and <a href="https://www.sciencedirect.com/science/article/pii/S2666827026000277" target="_blank" rel="noopener">Kumari et al. (2026), Fig. 2</a>. <strong>Note:</strong> <a href="https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtime-environment.html" target="_blank" rel="noopener">AWS execution lifecycle</a>; notification carries metadata.</p>
+      <span class="page-number">{{slide_number}} / {{slide_count}}</span>
+    </footer>
+  </div>
+  {{speaker_notes}}
+</section>

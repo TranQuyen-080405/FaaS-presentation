@@ -1,0 +1,119 @@
+{
+  "checks": [
+    {
+      "kind": "keyed-morph",
+      "from": 0,
+      "to": 1,
+      "key": "main",
+      "property": "width",
+      "old": 583,
+      "middle": 1124.06,
+      "after": 1278,
+      "same": true,
+      "pass": true
+    },
+    {
+      "kind": "keyed-morph",
+      "from": 30,
+      "to": 31,
+      "key": "swap-route",
+      "property": "top",
+      "old": 326.04,
+      "middle": 423.833,
+      "after": 445.38,
+      "same": true,
+      "pass": true
+    },
+    {
+      "kind": "keyed-morph",
+      "from": 47,
+      "to": 48,
+      "key": "time-second",
+      "property": "left",
+      "old": 841.7,
+      "middle": 640.525,
+      "after": 592.5,
+      "same": true,
+      "pass": true
+    },
+    {
+      "kind": "keyed-morph",
+      "from": 50,
+      "to": 51,
+      "key": "data-job3",
+      "property": "left",
+      "old": 555,
+      "middle": 338.751,
+      "after": 287,
+      "same": true,
+      "pass": true
+    },
+    {
+      "kind": "keyed-morph",
+      "from": 51,
+      "to": 52,
+      "key": "data-job3",
+      "property": "left",
+      "old": 287,
+      "middle": 550.985,
+      "after": 609,
+      "same": true,
+      "pass": true
+    },
+    {
+      "kind": "keyed-morph",
+      "from": 54,
+      "to": 55,
+      "key": "fn0",
+      "property": "left",
+      "old": 185,
+      "middle": 381.993,
+      "after": 443,
+      "same": true,
+      "pass": true
+    },
+    {
+      "kind": "keyed-morph",
+      "from": 55,
+      "to": 54,
+      "key": "fn0",
+      "property": "left",
+      "old": 443,
+      "middle": 238.215,
+      "after": 185,
+      "same": true,
+      "pass": true
+    },
+    {
+      "kind": "original-smil",
+      "x1": 674.8914794921875,
+      "x2": 731.564697265625,
+      "pass": true
+    },
+    {
+      "kind": "motion-toggle",
+      "pass": true
+    },
+    {
+      "kind": "compare",
+      "pass": true
+    },
+    {
+      "kind": "replay",
+      "pass": true
+    },
+    {
+      "kind": "original-English-note",
+      "pass": true
+    },
+    {
+      "kind": "reduced-motion",
+      "pass": true
+    },
+    {
+      "kind": "print-34-pages",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

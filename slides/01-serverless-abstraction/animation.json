@@ -1,0 +1,70 @@
+[
+  {
+    "cue": "Nhìn bốn lớp của sơ đồ, bắt đầu từ Applications.",
+    "paragraphs": [
+      1
+    ],
+    "focus": ".diagram-unit[data-step=\"0\"]",
+    "emphasis": ".applications-layer .layer-heading",
+    "idle": [
+      {
+        "selector": ".diagram-unit[data-step=\"0\"]>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Giải thích Cloud Functions (FaaS) và các backend service (BaaS).",
+    "paragraphs": [
+      2
+    ],
+    "focus": ".diagram-unit[data-step=\"1\"]",
+    "emphasis": ".serverless-layer .layer-heading",
+    "idle": [
+      {
+        "selector": ".diagram-unit[data-step=\"1\"]>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 180,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Đọc sáu thành phần trong Base Cloud Platform.",
+    "paragraphs": [
+      3
+    ],
+    "focus": ".diagram-unit[data-step=\"2\"]",
+    "emphasis": ".base-layer .layer-heading",
+    "idle": [
+      {
+        "selector": ".diagram-unit[data-step=\"2\"]>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 180,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Đọc lớp Hardware rồi chốt ý nghĩa của abstraction serverless.",
+    "paragraphs": [
+      4
+    ],
+    "focus": ".diagram-unit[data-step=\"1\"],.diagram-unit[data-step=\"3\"]",
+    "emphasis": ".hardware-layer .layer-heading,.serverless-layer .layer-heading",
+    "idle": [
+      {
+        "selector": ".diagram-unit[data-step=\"1\"]>.diagram-shape,.diagram-unit[data-step=\"3\"]>.diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 180,
+        "offset": 0
+      }
+    ]
+  }
+]

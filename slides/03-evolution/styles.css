@@ -1,0 +1,25 @@
+/* Slide 03: local layout and visual overrides. */
+#evolution .timeline {
+  fill: none;
+  stroke: var(--line-strong);
+  stroke-width: 3;
+}
+
+#evolution .timeline-point {
+  fill: var(--compute);
+  stroke: var(--paper);
+  stroke-width: 3;
+}
+
+#evolution .year {
+  fill: var(--ink);
+  font: 500 22px var(--mono);
+}
+
+#evolution .research-point {
+  fill: var(--storage);
+}
+
+#evolution .year.storage-text {
+  fill: var(--storage);
+}

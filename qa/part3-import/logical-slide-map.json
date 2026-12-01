@@ -1,0 +1,570 @@
+[
+  {
+    "folder": "24-part-03-transition",
+    "section": "part3-00",
+    "part": 3,
+    "role": "content",
+    "title": "Future Directions & Open Research Problems",
+    "sources": "[Cloud Programming Simplified: A Berkeley View on Serverless Computing](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2019/EECS-2019-3.html); [Serverless Computing: One Step Forward, Two Steps Back](https://www.vldb.org/cidrdb/2019/serverless-computing-one-step-forward-two-steps-back.html)",
+    "references": [
+      {
+        "title": "Cloud Programming Simplified: A Berkeley View on Serverless Computing",
+        "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2019/EECS-2019-3.html",
+        "year": 2019
+      },
+      {
+        "title": "Serverless Computing: One Step Forward, Two Steps Back",
+        "url": "https://www.vldb.org/cidrdb/2019/serverless-computing-one-step-forward-two-steps-back.html",
+        "year": 2019
+      }
+    ],
+    "assets": [
+      "original-scenes.json"
+    ],
+    "source_images": [
+      "assets/part3-papers/vision.png",
+      "assets/part3-papers/critique.png"
+    ],
+    "source_file": "Serverless_Presentation_part3.html",
+    "source_sha256": "3cedb824bb5398987935ae5b1ee399ebcdb00053627ac16270c02ba242850edd",
+    "source_scene_indices": [
+      0,
+      1
+    ],
+    "page": 19,
+    "reveal_stages": 2,
+    "notes_language": "en",
+    "notes_fidelity": "verbatim",
+    "animation_fidelity": "original keyed scenes and timing"
+  },
+  {
+    "folder": "25-vision-and-research",
+    "section": "part3-01",
+    "part": 3,
+    "role": "content",
+    "title": "From Vision to Research",
+    "sources": "[Cloud Programming Simplified: A Berkeley View on Serverless Computing](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2019/EECS-2019-3.html); [Serverless Computing: One Step Forward, Two Steps Back](https://www.vldb.org/cidrdb/2019/serverless-computing-one-step-forward-two-steps-back.html)",
+    "references": [
+      {
+        "title": "Cloud Programming Simplified: A Berkeley View on Serverless Computing",
+        "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2019/EECS-2019-3.html",
+        "year": 2019
+      },
+      {
+        "title": "Serverless Computing: One Step Forward, Two Steps Back",
+        "url": "https://www.vldb.org/cidrdb/2019/serverless-computing-one-step-forward-two-steps-back.html",
+        "year": 2019
+      }
+    ],
+    "assets": [
+      "original-scenes.json"
+    ],
+    "source_images": [
+      "assets/part3-papers/vision.png",
+      "assets/part3-papers/critique.png"
+    ],
+    "source_file": "Serverless_Presentation_part3.html",
+    "source_sha256": "3cedb824bb5398987935ae5b1ee399ebcdb00053627ac16270c02ba242850edd",
+    "source_scene_indices": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "page": 20,
+    "reveal_stages": 6,
+    "notes_language": "en",
+    "notes_fidelity": "verbatim",
+    "animation_fidelity": "original keyed scenes and timing"
+  },
+  {
+    "folder": "27-rtsfaas-leasing",
+    "section": "part3-03",
+    "part": 3,
+    "role": "content",
+    "title": "RTSFaaS: Affinity-aware Leasing",
+    "sources": "[Towards High-Performance Transactional Stateful Serverless Workflows with Affinity-Aware Leasing](https://www.usenix.org/conference/atc25/presentation/zhao-jianjun)",
+    "references": [
+      {
+        "title": "Towards High-Performance Transactional Stateful Serverless Workflows with Affinity-Aware Leasing",
+        "url": "https://www.usenix.org/conference/atc25/presentation/zhao-jianjun",
+        "year": 2025
+      }
+    ],
+    "assets": [
+      "original-scenes.json"
+    ],
+    "source_images": [
+      "assets/part3-papers/rt.png"
+    ],
+    "source_file": "Serverless_Presentation_part3.html",
+    "source_sha256": "3cedb824bb5398987935ae5b1ee399ebcdb00053627ac16270c02ba242850edd",
+    "source_scene_indices": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "page": 21,
+    "reveal_stages": 5,
+    "notes_language": "en",
+    "notes_fidelity": "verbatim",
+    "animation_fidelity": "original keyed scenes and timing"
+  },
+  {
+    "folder": "28-specialized-orchestration",
+    "section": "part3-04",
+    "part": 3,
+    "role": "content",
+    "title": "Specialized FaaS Orchestration",
+    "sources": "[Dirigent: Lightweight Serverless Orchestration](https://www.research-collection.ethz.ch/entities/publication/1b954a8c-a89d-4208-99fd-9a17d0d8b25b)",
+    "references": [
+      {
+        "title": "Dirigent: Lightweight Serverless Orchestration",
+        "url": "https://www.research-collection.ethz.ch/entities/publication/1b954a8c-a89d-4208-99fd-9a17d0d8b25b",
+        "year": 2024
+      }
+    ],
+    "assets": [
+      "original-scenes.json"
+    ],
+    "source_images": [
+      "assets/part3-papers/dir.png"
+    ],
+    "source_file": "Serverless_Presentation_part3.html",
+    "source_sha256": "3cedb824bb5398987935ae5b1ee399ebcdb00053627ac16270c02ba242850edd",
+    "source_scene_indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "page": 22,
+    "reveal_stages": 6,
+    "notes_language": "en",
+    "notes_fidelity": "verbatim",
+    "animation_fidelity": "original keyed scenes and timing"
+  },
+  {
+    "folder": "29-serverless-ai-lifecycle",
+    "section": "part3-05",
+    "part": 3,
+    "role": "content",
+    "title": "Serverless AI and Scale to Zero",
+    "sources": "[ServerlessLLM: Low-Latency Serverless Inference for Large Language Models](https://www.usenix.org/conference/osdi24/presentation/fu); [Torpor: GPU-Enabled Serverless Computing for Low-Latency, Resource-Efficient Inference](https://www.usenix.org/conference/atc25/presentation/yu)",
+    "references": [
+      {
+        "title": "ServerlessLLM: Low-Latency Serverless Inference for Large Language Models",
+        "url": "https://www.usenix.org/conference/osdi24/presentation/fu",
+        "year": 2024
+      },
+      {
+        "title": "Torpor: GPU-Enabled Serverless Computing for Low-Latency, Resource-Efficient Inference",
+        "url": "https://www.usenix.org/conference/atc25/presentation/yu",
+        "year": 2025
+      }
+    ],
+    "assets": [
+      "original-scenes.json"
+    ],
+    "source_images": [
+      "assets/part3-papers/llm.webp",
+      "assets/part3-papers/tor.webp"
+    ],
+    "source_file": "Serverless_Presentation_part3.html",
+    "source_sha256": "3cedb824bb5398987935ae5b1ee399ebcdb00053627ac16270c02ba242850edd",
+    "source_scene_indices": [
+      22,
+      23,
+      24,
+      25
+    ],
+    "page": 23,
+    "reveal_stages": 4,
+    "notes_language": "en",
+    "notes_fidelity": "verbatim",
+    "animation_fidelity": "original keyed scenes and timing"
+  },
+  {
+    "folder": "30-serverlessllm-startup",
+    "section": "part3-06",
+    "part": 3,
+    "role": "content",
+    "title": "ServerlessLLM: Fast Model Startup",
+    "sources": "[ServerlessLLM: Low-Latency Serverless Inference for Large Language Models](https://www.usenix.org/conference/osdi24/presentation/fu)",
+    "references": [
+      {
+        "title": "ServerlessLLM: Low-Latency Serverless Inference for Large Language Models",
+        "url": "https://www.usenix.org/conference/osdi24/presentation/fu",
+        "year": 2024
+      }
+    ],
+    "assets": [
+      "original-scenes.json"
+    ],
+    "source_images": [
+      "assets/part3-papers/llm.webp"
+    ],
+    "source_file": "Serverless_Presentation_part3.html",
+    "source_sha256": "3cedb824bb5398987935ae5b1ee399ebcdb00053627ac16270c02ba242850edd",
+    "source_scene_indices": [
+      26,
+      27,
+      28
+    ],
+    "page": 24,
+    "reveal_stages": 3,
+    "notes_language": "en",
+    "notes_fidelity": "verbatim",
+    "animation_fidelity": "original keyed scenes and timing"
+  },
+  {
+    "folder": "31-torpor-gpu-sharing",
+    "section": "part3-07",
+    "part": 3,
+    "role": "content",
+    "title": "Torpor: Share GPUs Across Models",
+    "sources": "[Torpor: GPU-Enabled Serverless Computing for Low-Latency, Resource-Efficient Inference](https://www.usenix.org/conference/atc25/presentation/yu)",
+    "references": [
+      {
+        "title": "Torpor: GPU-Enabled Serverless Computing for Low-Latency, Resource-Efficient Inference",
+        "url": "https://www.usenix.org/conference/atc25/presentation/yu",
+        "year": 2025
+      }
+    ],
+    "assets": [
+      "original-scenes.json"
+    ],
+    "source_images": [
+      "assets/part3-papers/tor.webp"
+    ],
+    "source_file": "Serverless_Presentation_part3.html",
+    "source_sha256": "3cedb824bb5398987935ae5b1ee399ebcdb00053627ac16270c02ba242850edd",
+    "source_scene_indices": [
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "page": 25,
+    "reveal_stages": 5,
+    "notes_language": "en",
+    "notes_fidelity": "verbatim",
+    "animation_fidelity": "original keyed scenes and timing"
+  },
+  {
+    "folder": "32-alloystack-isolation",
+    "section": "part3-08",
+    "part": 3,
+    "role": "content",
+    "title": "Rethinking Function Isolation",
+    "sources": "[AlloyStack: A Library Operating System for Serverless Workflow Applications](https://doi.org/10.1145/3689031.3717490)",
+    "references": [
+      {
+        "title": "AlloyStack: A Library Operating System for Serverless Workflow Applications",
+        "url": "https://doi.org/10.1145/3689031.3717490",
+        "year": 2025
+      }
+    ],
+    "assets": [
+      "original-scenes.json"
+    ],
+    "source_images": [
+      "assets/part3-papers/alloy.webp"
+    ],
+    "source_file": "Serverless_Presentation_part3.html",
+    "source_sha256": "3cedb824bb5398987935ae5b1ee399ebcdb00053627ac16270c02ba242850edd",
+    "source_scene_indices": [
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "page": 26,
+    "reveal_stages": 5,
+    "notes_language": "en",
+    "notes_fidelity": "verbatim",
+    "animation_fidelity": "original keyed scenes and timing"
+  },
+  {
+    "folder": "33-research-levels",
+    "section": "part3-09",
+    "part": 3,
+    "role": "content",
+    "title": "Three Levels of Research",
+    "sources": "[Concurrency-Informed Orchestration for Serverless Functions](https://doi.org/10.1145/3676641.3716253); [DataFlower: Exploiting the Data-flow Paradigm for Serverless Workflow Orchestration](https://doi.org/10.1145/3623278.3624755); [FUSIONIZE++: Improving Serverless Application Performance Using Dynamic Task Inlining and Infrastructure Optimization](https://arxiv.org/abs/2311.04875)",
+    "references": [
+      {
+        "title": "Concurrency-Informed Orchestration for Serverless Functions",
+        "url": "https://doi.org/10.1145/3676641.3716253",
+        "year": 2025
+      },
+      {
+        "title": "DataFlower: Exploiting the Data-flow Paradigm for Serverless Workflow Orchestration",
+        "url": "https://doi.org/10.1145/3623278.3624755",
+        "year": "ASPLOS ’23 Vol. 4"
+      },
+      {
+        "title": "FUSIONIZE++: Improving Serverless Application Performance Using Dynamic Task Inlining and Infrastructure Optimization",
+        "url": "https://arxiv.org/abs/2311.04875",
+        "year": 2024
+      }
+    ],
+    "assets": [
+      "original-scenes.json"
+    ],
+    "source_images": [
+      "assets/part3-papers/cid.webp",
+      "assets/part3-papers/df.webp",
+      "assets/part3-papers/fus.webp"
+    ],
+    "source_file": "Serverless_Presentation_part3.html",
+    "source_sha256": "3cedb824bb5398987935ae5b1ee399ebcdb00053627ac16270c02ba242850edd",
+    "source_scene_indices": [
+      39
+    ],
+    "page": 27,
+    "reveal_stages": 1,
+    "notes_language": "en",
+    "notes_fidelity": "verbatim",
+    "animation_fidelity": "original keyed scenes and timing"
+  },
+  {
+    "folder": "34-cidre-scheduling",
+    "section": "part3-10",
+    "part": 3,
+    "role": "content",
+    "title": "Adaptive Scheduling: Wait or Cold Start?",
+    "sources": "[Concurrency-Informed Orchestration for Serverless Functions](https://doi.org/10.1145/3676641.3716253)",
+    "references": [
+      {
+        "title": "Concurrency-Informed Orchestration for Serverless Functions",
+        "url": "https://doi.org/10.1145/3676641.3716253",
+        "year": 2025
+      }
+    ],
+    "assets": [
+      "original-scenes.json"
+    ],
+    "source_images": [
+      "assets/part3-papers/cid.webp"
+    ],
+    "source_file": "Serverless_Presentation_part3.html",
+    "source_sha256": "3cedb824bb5398987935ae5b1ee399ebcdb00053627ac16270c02ba242850edd",
+    "source_scene_indices": [
+      40,
+      41,
+      42,
+      45,
+      46
+    ],
+    "page": 28,
+    "reveal_stages": 5,
+    "notes_language": "en",
+    "notes_fidelity": "verbatim",
+    "animation_fidelity": "original keyed scenes and timing",
+    "editorial_scope": "Diagrams and research ideas; paper introduction and experiment results omitted by user request."
+  },
+  {
+    "folder": "35-dataflower-orchestration",
+    "section": "part3-11",
+    "part": 3,
+    "role": "content",
+    "title": "Control Flow vs. Data Flow",
+    "sources": "[DataFlower: Exploiting the Data-flow Paradigm for Serverless Workflow Orchestration](https://doi.org/10.1145/3623278.3624755)",
+    "references": [
+      {
+        "title": "DataFlower: Exploiting the Data-flow Paradigm for Serverless Workflow Orchestration",
+        "url": "https://doi.org/10.1145/3623278.3624755",
+        "year": "ASPLOS ’23 Vol. 4"
+      }
+    ],
+    "assets": [
+      "original-scenes.json"
+    ],
+    "source_images": [
+      "assets/part3-papers/df.webp"
+    ],
+    "source_file": "Serverless_Presentation_part3.html",
+    "source_sha256": "3cedb824bb5398987935ae5b1ee399ebcdb00053627ac16270c02ba242850edd",
+    "source_scene_indices": [
+      47,
+      48
+    ],
+    "page": 29,
+    "reveal_stages": 2,
+    "notes_language": "en",
+    "notes_fidelity": "edited to omit paper discussion",
+    "animation_fidelity": "original keyed scenes and timing",
+    "editorial_scope": "Diagrams and research ideas; paper introduction and experiment results omitted by user request."
+  },
+  {
+    "folder": "36-locality-load-balancing",
+    "section": "part3-12",
+    "part": 3,
+    "role": "content",
+    "title": "Data Locality vs. Load Balancing",
+    "sources": "[Towards High-Performance Transactional Stateful Serverless Workflows with Affinity-Aware Leasing](https://www.usenix.org/conference/atc25/presentation/zhao-jianjun); [DataFlower: Exploiting the Data-flow Paradigm for Serverless Workflow Orchestration](https://doi.org/10.1145/3623278.3624755)",
+    "references": [
+      {
+        "title": "Towards High-Performance Transactional Stateful Serverless Workflows with Affinity-Aware Leasing",
+        "url": "https://www.usenix.org/conference/atc25/presentation/zhao-jianjun",
+        "year": 2025
+      },
+      {
+        "title": "DataFlower: Exploiting the Data-flow Paradigm for Serverless Workflow Orchestration",
+        "url": "https://doi.org/10.1145/3623278.3624755",
+        "year": "ASPLOS ’23 Vol. 4"
+      }
+    ],
+    "assets": [
+      "original-scenes.json"
+    ],
+    "source_images": [
+      "assets/part3-papers/rt.png",
+      "assets/part3-papers/df.webp"
+    ],
+    "source_file": "Serverless_Presentation_part3.html",
+    "source_sha256": "3cedb824bb5398987935ae5b1ee399ebcdb00053627ac16270c02ba242850edd",
+    "source_scene_indices": [
+      50,
+      51,
+      52,
+      53
+    ],
+    "page": 30,
+    "reveal_stages": 4,
+    "notes_language": "en",
+    "notes_fidelity": "verbatim",
+    "animation_fidelity": "original keyed scenes and timing"
+  },
+  {
+    "folder": "37-selective-function-fusion",
+    "section": "part3-13",
+    "part": 3,
+    "role": "content",
+    "title": "Adaptive Function Fusion",
+    "sources": "[FUSIONIZE++: Improving Serverless Application Performance Using Dynamic Task Inlining and Infrastructure Optimization](https://arxiv.org/abs/2311.04875)",
+    "references": [
+      {
+        "title": "FUSIONIZE++: Improving Serverless Application Performance Using Dynamic Task Inlining and Infrastructure Optimization",
+        "url": "https://arxiv.org/abs/2311.04875",
+        "year": 2024
+      }
+    ],
+    "assets": [
+      "original-scenes.json"
+    ],
+    "source_images": [
+      "assets/part3-papers/fus.webp"
+    ],
+    "source_file": "Serverless_Presentation_part3.html",
+    "source_sha256": "3cedb824bb5398987935ae5b1ee399ebcdb00053627ac16270c02ba242850edd",
+    "source_scene_indices": [
+      54,
+      55,
+      58
+    ],
+    "page": 31,
+    "reveal_stages": 3,
+    "notes_language": "en",
+    "notes_fidelity": "verbatim",
+    "animation_fidelity": "original keyed scenes and timing",
+    "editorial_scope": "Diagrams and research ideas; paper introduction and experiment results omitted by user request."
+  },
+  {
+    "folder": "38-adafuse-adaptation",
+    "section": "part3-14",
+    "part": 3,
+    "role": "content",
+    "title": "Adapting Function Groups to Workload",
+    "sources": "[AdaFuse: Adaptive Function Fusion for Dynamic Serverless Workflows](https://doi.org/10.1145/3859287); [FUSIONIZE++: Improving Serverless Application Performance Using Dynamic Task Inlining and Infrastructure Optimization](https://arxiv.org/abs/2311.04875)",
+    "references": [
+      {
+        "title": "AdaFuse: Adaptive Function Fusion for Dynamic Serverless Workflows",
+        "url": "https://doi.org/10.1145/3859287",
+        "year": 2026
+      },
+      {
+        "title": "FUSIONIZE++: Improving Serverless Application Performance Using Dynamic Task Inlining and Infrastructure Optimization",
+        "url": "https://arxiv.org/abs/2311.04875",
+        "year": 2024
+      }
+    ],
+    "assets": [
+      "original-scenes.json"
+    ],
+    "source_images": [
+      "assets/part3-papers/ada.webp",
+      "assets/part3-papers/fus.webp"
+    ],
+    "source_file": "Serverless_Presentation_part3.html",
+    "source_sha256": "3cedb824bb5398987935ae5b1ee399ebcdb00053627ac16270c02ba242850edd",
+    "source_scene_indices": [
+      60
+    ],
+    "page": 32,
+    "reveal_stages": 1,
+    "notes_language": "en",
+    "notes_fidelity": "edited to omit paper discussion",
+    "animation_fidelity": "original keyed scenes and timing",
+    "editorial_scope": "Diagrams and research ideas; paper introduction and experiment results omitted by user request."
+  },
+  {
+    "folder": "39-intelligent-execution",
+    "section": "part3-15",
+    "part": 3,
+    "role": "content",
+    "title": "From Autoscaling to Intelligent Execution",
+    "sources": "[Cloud Programming Simplified: A Berkeley View on Serverless Computing](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2019/EECS-2019-3.html); [Serverless Computing: One Step Forward, Two Steps Back](https://www.vldb.org/cidrdb/2019/serverless-computing-one-step-forward-two-steps-back.html); [DataFlower: Exploiting the Data-flow Paradigm for Serverless Workflow Orchestration](https://doi.org/10.1145/3623278.3624755); [AdaFuse: Adaptive Function Fusion for Dynamic Serverless Workflows](https://doi.org/10.1145/3859287)",
+    "references": [
+      {
+        "title": "Cloud Programming Simplified: A Berkeley View on Serverless Computing",
+        "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2019/EECS-2019-3.html",
+        "year": 2019
+      },
+      {
+        "title": "Serverless Computing: One Step Forward, Two Steps Back",
+        "url": "https://www.vldb.org/cidrdb/2019/serverless-computing-one-step-forward-two-steps-back.html",
+        "year": 2019
+      },
+      {
+        "title": "DataFlower: Exploiting the Data-flow Paradigm for Serverless Workflow Orchestration",
+        "url": "https://doi.org/10.1145/3623278.3624755",
+        "year": "ASPLOS ’23 Vol. 4"
+      },
+      {
+        "title": "AdaFuse: Adaptive Function Fusion for Dynamic Serverless Workflows",
+        "url": "https://doi.org/10.1145/3859287",
+        "year": 2026
+      }
+    ],
+    "assets": [
+      "original-scenes.json"
+    ],
+    "source_images": [
+      "assets/part3-papers/vision.png",
+      "assets/part3-papers/critique.png",
+      "assets/part3-papers/df.webp",
+      "assets/part3-papers/ada.webp"
+    ],
+    "source_file": "Serverless_Presentation_part3.html",
+    "source_sha256": "3cedb824bb5398987935ae5b1ee399ebcdb00053627ac16270c02ba242850edd",
+    "source_scene_indices": [
+      62,
+      63
+    ],
+    "page": 33,
+    "reveal_stages": 2,
+    "notes_language": "en",
+    "notes_fidelity": "verbatim",
+    "animation_fidelity": "original keyed scenes and timing"
+  }
+]

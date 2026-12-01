@@ -1,0 +1,70 @@
+[
+  {
+    "cue": "Đọc reciprocal scaling và đường expected trên AWS.",
+    "paragraphs": [
+      1
+    ],
+    "focus": ".panel-left",
+    "emphasis": ".point-0",
+    "idle": [
+      {
+        "selector": ".panel-left-outline",
+        "kind": "frame",
+        "duration": 7000,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "So empirical với expected trên hai panel gốc.",
+    "paragraphs": [
+      2
+    ],
+    "focus": ".panel-left",
+    "emphasis": ".point-0",
+    "idle": [
+      {
+        "selector": ".panel-left-outline",
+        "kind": "frame",
+        "duration": 7000,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Nhận diện overallocation trong các phép đo.",
+    "paragraphs": [
+      3
+    ],
+    "focus": ".panel-right",
+    "emphasis": ".point-0",
+    "idle": [
+      {
+        "selector": ".panel-right-outline",
+        "kind": "frame",
+        "duration": 7000,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "cue": "Chỉ quantization jumps rồi chuyển xuống CPU bandwidth control.",
+    "paragraphs": [
+      4
+    ],
+    "focus": ".figure-panel",
+    "emphasis": ".point-1",
+    "idle": [
+      {
+        "selector": ".figure-reading-outline",
+        "kind": "frame",
+        "duration": 7000,
+        "stagger": 0,
+        "offset": 0
+      }
+    ]
+  }
+]

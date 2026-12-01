@@ -1,0 +1,239 @@
+{
+  "states": [
+    {
+      "width": 1280,
+      "height": 720,
+      "step": 0,
+      "white": true,
+      "scenes": 1,
+      "visibleUnits": 4,
+      "allUnits": 15,
+      "blockedFlow": false,
+      "bandwidth": [
+        {
+          "count": 1,
+          "value": 538,
+          "width": 320
+        },
+        {
+          "count": 20,
+          "value": 28.7,
+          "width": 17.070632
+        }
+      ],
+      "points": 0,
+      "bad": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "step": 1,
+      "white": true,
+      "scenes": 2,
+      "visibleUnits": 8,
+      "allUnits": 15,
+      "blockedFlow": false,
+      "bandwidth": [
+        {
+          "count": 1,
+          "value": 538,
+          "width": 320
+        },
+        {
+          "count": 20,
+          "value": 28.7,
+          "width": 17.070632
+        }
+      ],
+      "points": 0,
+      "bad": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "step": 2,
+      "white": true,
+      "scenes": 3,
+      "visibleUnits": 11,
+      "allUnits": 15,
+      "blockedFlow": false,
+      "bandwidth": [
+        {
+          "count": 1,
+          "value": 538,
+          "width": 320
+        },
+        {
+          "count": 20,
+          "value": 28.7,
+          "width": 17.070632
+        }
+      ],
+      "points": 0,
+      "bad": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "step": 3,
+      "white": true,
+      "scenes": 4,
+      "visibleUnits": 15,
+      "allUnits": 15,
+      "blockedFlow": false,
+      "bandwidth": [
+        {
+          "count": 1,
+          "value": 538,
+          "width": 320
+        },
+        {
+          "count": 20,
+          "value": 28.7,
+          "width": 17.070632
+        }
+      ],
+      "points": 0,
+      "bad": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "step": 0,
+      "white": true,
+      "scenes": 1,
+      "visibleUnits": 4,
+      "allUnits": 15,
+      "blockedFlow": false,
+      "bandwidth": [
+        {
+          "count": 1,
+          "value": 538,
+          "width": 320
+        },
+        {
+          "count": 20,
+          "value": 28.7,
+          "width": 17.070632
+        }
+      ],
+      "points": 0,
+      "bad": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "step": 1,
+      "white": true,
+      "scenes": 2,
+      "visibleUnits": 8,
+      "allUnits": 15,
+      "blockedFlow": false,
+      "bandwidth": [
+        {
+          "count": 1,
+          "value": 538,
+          "width": 320
+        },
+        {
+          "count": 20,
+          "value": 28.7,
+          "width": 17.070632
+        }
+      ],
+      "points": 0,
+      "bad": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "step": 2,
+      "white": true,
+      "scenes": 3,
+      "visibleUnits": 11,
+      "allUnits": 15,
+      "blockedFlow": false,
+      "bandwidth": [
+        {
+          "count": 1,
+          "value": 538,
+          "width": 320
+        },
+        {
+          "count": 20,
+          "value": 28.7,
+          "width": 17.070632
+        }
+      ],
+      "points": 0,
+      "bad": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "step": 3,
+      "white": true,
+      "scenes": 4,
+      "visibleUnits": 15,
+      "allUnits": 15,
+      "blockedFlow": false,
+      "bandwidth": [
+        {
+          "count": 1,
+          "value": 538,
+          "width": 320
+        },
+        {
+          "count": 20,
+          "value": 28.7,
+          "width": 17.070632
+        }
+      ],
+      "points": 0,
+      "bad": []
+    }
+  ],
+  "motion": [
+    {
+      "step": 0,
+      "held": 2,
+      "packets": 0,
+      "running": 2,
+      "hidden": 0,
+      "changed": true,
+      "moved": false,
+      "fixed": true
+    },
+    {
+      "step": 1,
+      "held": 1,
+      "packets": 3,
+      "running": 1,
+      "hidden": 0,
+      "changed": true,
+      "moved": true,
+      "fixed": true
+    },
+    {
+      "step": 2,
+      "held": 1,
+      "packets": 2,
+      "running": 1,
+      "hidden": 0,
+      "changed": true,
+      "moved": true,
+      "fixed": true
+    },
+    {
+      "step": 3,
+      "held": 3,
+      "packets": 2,
+      "running": 3,
+      "hidden": 0,
+      "changed": true,
+      "moved": true,
+      "fixed": true
+    }
+  ],
+  "failures": []
+}

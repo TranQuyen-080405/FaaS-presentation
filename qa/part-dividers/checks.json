@@ -1,0 +1,89 @@
+{
+  "results": [
+    {
+      "folder": "01-part-01-overview",
+      "id": "part-01",
+      "next": "topic-01",
+      "page": 2,
+      "layout": {
+        "bg": "rgb(255, 255, 255)",
+        "titleRight": 704,
+        "figureLeft": 784,
+        "figureWidth": 432,
+        "slideWidth": 1280,
+        "fragments": 0,
+        "cues": 1,
+        "paragraphs": 2,
+        "pageNumber": "02 / 28",
+        "outsideCell": []
+      },
+      "forward": {
+        "id": "topic-01",
+        "fragment": -1
+      },
+      "returned": "part-01",
+      "motion": {
+        "held": 3,
+        "dots": 2,
+        "running": 3
+      }
+    },
+    {
+      "folder": "08-part-02-overview",
+      "id": "part-02",
+      "next": "topic-08",
+      "page": 10,
+      "layout": {
+        "bg": "rgb(255, 255, 255)",
+        "titleRight": 704,
+        "figureLeft": 784,
+        "figureWidth": 432,
+        "slideWidth": 1280,
+        "fragments": 0,
+        "cues": 1,
+        "paragraphs": 2,
+        "pageNumber": "10 / 28",
+        "outsideCell": []
+      },
+      "forward": {
+        "id": "topic-08",
+        "fragment": -1
+      },
+      "returned": "part-02",
+      "motion": {
+        "held": 3,
+        "dots": 2,
+        "running": 3
+      }
+    },
+    {
+      "folder": "20-part-03-overview",
+      "id": "part-03",
+      "next": "topic-20",
+      "page": 23,
+      "layout": {
+        "bg": "rgb(255, 255, 255)",
+        "titleRight": 704,
+        "figureLeft": 784,
+        "figureWidth": 432,
+        "slideWidth": 1280,
+        "fragments": 0,
+        "cues": 1,
+        "paragraphs": 2,
+        "pageNumber": "23 / 28",
+        "outsideCell": []
+      },
+      "forward": {
+        "id": "topic-20",
+        "fragment": -1
+      },
+      "returned": "part-03",
+      "motion": {
+        "held": 3,
+        "dots": 2,
+        "running": 3
+      }
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,515 @@
+{
+  "states": [
+    {
+      "width": 1280,
+      "height": 720,
+      "step": 0,
+      "id": "topic-01",
+      "bg": "rgb(255, 255, 255)",
+      "innerBg": "rgb(255, 255, 255)",
+      "layers": [
+        {
+          "heading": "Applications",
+          "labels": [
+            "Web APIs",
+            "Event Processing"
+          ]
+        },
+        {
+          "heading": "Serverless Layer",
+          "labels": [
+            "Cloud Functions",
+            "Object Storage",
+            "Key-Value DB",
+            "Messaging",
+            "Big Data Query",
+            "Data Transform"
+          ]
+        },
+        {
+          "heading": "Base Cloud Platform",
+          "labels": [
+            "VM",
+            "VPC",
+            "Block Storage",
+            "IAM",
+            "Billing",
+            "Monitoring"
+          ]
+        },
+        {
+          "heading": "Hardware",
+          "labels": [
+            "Server",
+            "Network",
+            "Storage",
+            "Accelerator"
+          ]
+        }
+      ],
+      "visibleCells": 2,
+      "fragments": 16,
+      "visibleFragments": 0,
+      "points": 0,
+      "issues": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "step": 1,
+      "id": "topic-01",
+      "bg": "rgb(255, 255, 255)",
+      "innerBg": "rgb(255, 255, 255)",
+      "layers": [
+        {
+          "heading": "Applications",
+          "labels": [
+            "Web APIs",
+            "Event Processing"
+          ]
+        },
+        {
+          "heading": "Serverless Layer",
+          "labels": [
+            "Cloud Functions",
+            "Object Storage",
+            "Key-Value DB",
+            "Messaging",
+            "Big Data Query",
+            "Data Transform"
+          ]
+        },
+        {
+          "heading": "Base Cloud Platform",
+          "labels": [
+            "VM",
+            "VPC",
+            "Block Storage",
+            "IAM",
+            "Billing",
+            "Monitoring"
+          ]
+        },
+        {
+          "heading": "Hardware",
+          "labels": [
+            "Server",
+            "Network",
+            "Storage",
+            "Accelerator"
+          ]
+        }
+      ],
+      "visibleCells": 8,
+      "fragments": 16,
+      "visibleFragments": 6,
+      "points": 0,
+      "issues": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "step": 2,
+      "id": "topic-01",
+      "bg": "rgb(255, 255, 255)",
+      "innerBg": "rgb(255, 255, 255)",
+      "layers": [
+        {
+          "heading": "Applications",
+          "labels": [
+            "Web APIs",
+            "Event Processing"
+          ]
+        },
+        {
+          "heading": "Serverless Layer",
+          "labels": [
+            "Cloud Functions",
+            "Object Storage",
+            "Key-Value DB",
+            "Messaging",
+            "Big Data Query",
+            "Data Transform"
+          ]
+        },
+        {
+          "heading": "Base Cloud Platform",
+          "labels": [
+            "VM",
+            "VPC",
+            "Block Storage",
+            "IAM",
+            "Billing",
+            "Monitoring"
+          ]
+        },
+        {
+          "heading": "Hardware",
+          "labels": [
+            "Server",
+            "Network",
+            "Storage",
+            "Accelerator"
+          ]
+        }
+      ],
+      "visibleCells": 14,
+      "fragments": 16,
+      "visibleFragments": 12,
+      "points": 0,
+      "issues": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "step": 3,
+      "id": "topic-01",
+      "bg": "rgb(255, 255, 255)",
+      "innerBg": "rgb(255, 255, 255)",
+      "layers": [
+        {
+          "heading": "Applications",
+          "labels": [
+            "Web APIs",
+            "Event Processing"
+          ]
+        },
+        {
+          "heading": "Serverless Layer",
+          "labels": [
+            "Cloud Functions",
+            "Object Storage",
+            "Key-Value DB",
+            "Messaging",
+            "Big Data Query",
+            "Data Transform"
+          ]
+        },
+        {
+          "heading": "Base Cloud Platform",
+          "labels": [
+            "VM",
+            "VPC",
+            "Block Storage",
+            "IAM",
+            "Billing",
+            "Monitoring"
+          ]
+        },
+        {
+          "heading": "Hardware",
+          "labels": [
+            "Server",
+            "Network",
+            "Storage",
+            "Accelerator"
+          ]
+        }
+      ],
+      "visibleCells": 18,
+      "fragments": 16,
+      "visibleFragments": 16,
+      "points": 0,
+      "issues": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "step": 0,
+      "id": "topic-01",
+      "bg": "rgb(255, 255, 255)",
+      "innerBg": "rgb(255, 255, 255)",
+      "layers": [
+        {
+          "heading": "Applications",
+          "labels": [
+            "Web APIs",
+            "Event Processing"
+          ]
+        },
+        {
+          "heading": "Serverless Layer",
+          "labels": [
+            "Cloud Functions",
+            "Object Storage",
+            "Key-Value DB",
+            "Messaging",
+            "Big Data Query",
+            "Data Transform"
+          ]
+        },
+        {
+          "heading": "Base Cloud Platform",
+          "labels": [
+            "VM",
+            "VPC",
+            "Block Storage",
+            "IAM",
+            "Billing",
+            "Monitoring"
+          ]
+        },
+        {
+          "heading": "Hardware",
+          "labels": [
+            "Server",
+            "Network",
+            "Storage",
+            "Accelerator"
+          ]
+        }
+      ],
+      "visibleCells": 2,
+      "fragments": 16,
+      "visibleFragments": 0,
+      "points": 0,
+      "issues": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "step": 1,
+      "id": "topic-01",
+      "bg": "rgb(255, 255, 255)",
+      "innerBg": "rgb(255, 255, 255)",
+      "layers": [
+        {
+          "heading": "Applications",
+          "labels": [
+            "Web APIs",
+            "Event Processing"
+          ]
+        },
+        {
+          "heading": "Serverless Layer",
+          "labels": [
+            "Cloud Functions",
+            "Object Storage",
+            "Key-Value DB",
+            "Messaging",
+            "Big Data Query",
+            "Data Transform"
+          ]
+        },
+        {
+          "heading": "Base Cloud Platform",
+          "labels": [
+            "VM",
+            "VPC",
+            "Block Storage",
+            "IAM",
+            "Billing",
+            "Monitoring"
+          ]
+        },
+        {
+          "heading": "Hardware",
+          "labels": [
+            "Server",
+            "Network",
+            "Storage",
+            "Accelerator"
+          ]
+        }
+      ],
+      "visibleCells": 8,
+      "fragments": 16,
+      "visibleFragments": 6,
+      "points": 0,
+      "issues": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "step": 2,
+      "id": "topic-01",
+      "bg": "rgb(255, 255, 255)",
+      "innerBg": "rgb(255, 255, 255)",
+      "layers": [
+        {
+          "heading": "Applications",
+          "labels": [
+            "Web APIs",
+            "Event Processing"
+          ]
+        },
+        {
+          "heading": "Serverless Layer",
+          "labels": [
+            "Cloud Functions",
+            "Object Storage",
+            "Key-Value DB",
+            "Messaging",
+            "Big Data Query",
+            "Data Transform"
+          ]
+        },
+        {
+          "heading": "Base Cloud Platform",
+          "labels": [
+            "VM",
+            "VPC",
+            "Block Storage",
+            "IAM",
+            "Billing",
+            "Monitoring"
+          ]
+        },
+        {
+          "heading": "Hardware",
+          "labels": [
+            "Server",
+            "Network",
+            "Storage",
+            "Accelerator"
+          ]
+        }
+      ],
+      "visibleCells": 14,
+      "fragments": 16,
+      "visibleFragments": 12,
+      "points": 0,
+      "issues": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "step": 3,
+      "id": "topic-01",
+      "bg": "rgb(255, 255, 255)",
+      "innerBg": "rgb(255, 255, 255)",
+      "layers": [
+        {
+          "heading": "Applications",
+          "labels": [
+            "Web APIs",
+            "Event Processing"
+          ]
+        },
+        {
+          "heading": "Serverless Layer",
+          "labels": [
+            "Cloud Functions",
+            "Object Storage",
+            "Key-Value DB",
+            "Messaging",
+            "Big Data Query",
+            "Data Transform"
+          ]
+        },
+        {
+          "heading": "Base Cloud Platform",
+          "labels": [
+            "VM",
+            "VPC",
+            "Block Storage",
+            "IAM",
+            "Billing",
+            "Monitoring"
+          ]
+        },
+        {
+          "heading": "Hardware",
+          "labels": [
+            "Server",
+            "Network",
+            "Storage",
+            "Accelerator"
+          ]
+        }
+      ],
+      "visibleCells": 18,
+      "fragments": 16,
+      "visibleFragments": 16,
+      "points": 0,
+      "issues": []
+    }
+  ],
+  "motion": [
+    {
+      "step": 0,
+      "held": 2,
+      "running": 2,
+      "hiddenHeld": 0,
+      "emphasis": [
+        "Applications"
+      ],
+      "stroke": [
+        "0.59594",
+        "0.59594"
+      ],
+      "strokeChanged": true
+    },
+    {
+      "step": 1,
+      "held": 6,
+      "running": 6,
+      "hiddenHeld": 0,
+      "emphasis": [
+        "Serverless Layer"
+      ],
+      "stroke": [
+        "0.596941",
+        "0.626973",
+        "0.663904",
+        "0.706519",
+        "0.75289",
+        "0.800519"
+      ],
+      "strokeChanged": true
+    },
+    {
+      "step": 2,
+      "held": 6,
+      "running": 6,
+      "hiddenHeld": 0,
+      "emphasis": [
+        "Base Cloud Platform"
+      ],
+      "stroke": [
+        "0.595964",
+        "0.625725",
+        "0.662415",
+        "0.704849",
+        "0.751122",
+        "0.798752"
+      ],
+      "strokeChanged": true
+    },
+    {
+      "step": 3,
+      "held": 10,
+      "running": 10,
+      "hiddenHeld": 0,
+      "emphasis": [
+        "Serverless Layer",
+        "Hardware"
+      ],
+      "stroke": [
+        "0.595939",
+        "0.625693",
+        "0.662377",
+        "0.704806",
+        "0.751077",
+        "0.798707",
+        "0.84499",
+        "0.887441",
+        "0.924155",
+        "0.953942"
+      ],
+      "strokeChanged": true
+    }
+  ],
+  "transition": {
+    "mid": 0.762188,
+    "end": 1
+  },
+  "printState": {
+    "pages": 25,
+    "cells": 18,
+    "moving": 0
+  },
+  "failures": [],
+  "errors": [],
+  "requests": []
+}

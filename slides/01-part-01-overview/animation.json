@@ -1,0 +1,27 @@
+[
+  {
+    "cue": "Giới thiệu phạm vi phần 1; bấm tiếp để vào slide nội dung.",
+    "paragraphs": [
+      1,
+      2
+    ],
+    "focus": ".diagram-unit",
+    "idle": [
+      {
+        "selector": ".diagram-shape",
+        "kind": "outline",
+        "duration": 6500,
+        "stagger": 180,
+        "offset": 0
+      }
+    ],
+    "flows": [
+      [
+        "part-01-event"
+      ],
+      [
+        "part-01-backend"
+      ]
+    ]
+  }
+]

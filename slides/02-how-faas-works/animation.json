@@ -1,0 +1,51 @@
+[
+  {
+    "cue": "Đọc ví dụ tải ảnh: Upload → S3 → thông báo metadata đến Lambda.",
+    "paragraphs": [
+      1
+    ],
+    "focus": "[data-part=\"lambda\"]",
+    "flows": [
+      [
+        "upload"
+      ],
+      [
+        "event"
+      ]
+    ]
+  },
+  {
+    "cue": "Đến “Lambda có thể dùng lại”: hiện hai khả năng Init / Reuse và handler.",
+    "paragraphs": [
+      2
+    ],
+    "focus": "[data-part=\"handler\"]",
+    "flows": [
+      [
+        "invoke"
+      ]
+    ]
+  },
+  {
+    "cue": "Đến “Hàm đọc ảnh từ S3”: hiện dữ liệu ảnh, pseudocode và bucket kết quả.",
+    "paragraphs": [
+      3
+    ],
+    "focus": "[data-part=\"handler\"],.node.storage",
+    "flows": [
+      [
+        "read"
+      ],
+      [
+        "write"
+      ]
+    ]
+  },
+  {
+    "cue": "Đến “Sau khi thực thi”: hiện vòng đời môi trường; nhấn mạnh việc dùng lại không được bảo đảm.",
+    "paragraphs": [
+      4
+    ],
+    "emphasis": ".boundary"
+  }
+]

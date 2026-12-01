@@ -1,0 +1,38 @@
+[
+  {
+    "cue": "Giới thiệu cấu hình ARM, us-east-2, một vCPU; chỉ các điều kiện so sánh trước khi đọc số.",
+    "paragraphs": [
+      1
+    ],
+    "emphasis": ".price-panel figcaption"
+  },
+  {
+    "cue": "Đến “Nếu lấy giá Lambda”: hiện đồng thời ba giá trị 100%, 47,8% và 41,1%.",
+    "paragraphs": [
+      2
+    ],
+    "emphasis": ".price-panel .chart-bar"
+  },
+  {
+    "cue": "Đến “Tiếp theo, tác giả phân tích”: hiện trace Huawei và hai đường CDF gốc.",
+    "paragraphs": [
+      3
+    ],
+    "emphasis": ".cdf-curve[data-source-drawing]"
+  },
+  {
+    "cue": "Đến “Với cách tính phí của GCP”: hiện mean 4,35×; đơn vị là GB-giây, không phải tỷ số tổng hóa đơn.",
+    "paragraphs": [
+      4
+    ],
+    "emphasis": ".metric-hero"
+  },
+  {
+    "cue": "Đến “Đây là kết quả tính toán”: hiện dòng phân biệt ba metric; chốt phạm vi và thời điểm nghiên cứu.",
+    "paragraphs": [
+      5,
+      6
+    ],
+    "emphasis": ".qualification"
+  }
+]

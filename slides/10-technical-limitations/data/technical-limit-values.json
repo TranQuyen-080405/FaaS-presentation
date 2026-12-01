@@ -1,0 +1,16 @@
+{
+  "source": "[C] Section 3, PDF page 3, citing [27] for bandwidth",
+  "context": "AWS Lambda late 2018; CIDR 2019",
+  "invocation_limit_minutes": 15,
+  "bandwidth": [
+    {
+      "function_count": 1,
+      "mbps_per_function": 538
+    },
+    {
+      "function_count": 20,
+      "mbps_per_function": 28.7
+    }
+  ],
+  "scale_max_mbps": 538
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "cue": "Đối chiếu hai kiến trúc: lập trình viên triển khai hàm; nền tảng quản lý môi trường và co giãn.",
+    "paragraphs": [
+      1,
+      2
+    ],
+    "focus": ".node.compute",
+    "flows": [
+      [
+        "placement"
+      ]
+    ]
+  },
+  {
+    "cue": "Đến “FaaS, hay Function as a Service”: hiện công thức FaaS + BaaS.",
+    "paragraphs": [
+      3
+    ],
+    "emphasis": ".formula"
+  },
+  {
+    "cue": "Đến “Serverless kết hợp”: hiện ba đặc điểm của mô hình.",
+    "paragraphs": [
+      4
+    ],
+    "flows": [
+      [
+        "placement"
+      ]
+    ],
+    "emphasis": ".formula"
+  }
+]
