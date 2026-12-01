@@ -1,0 +1,19 @@
+/* Two-window presentation. Slide content and the exported PDF keep their existing layout. */
+html.audience-view body{grid-template-rows:minmax(0,1fr)!important;background:#10151e}
+html.audience-view .workspace,html.audience-view .workspace.notes-open{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr)!important}
+html.audience-view .toolbar,html.audience-view .notes-panel,html.audience-view .toast,html.audience-view .presenter-help,html.audience-view .reveal>.progress{display:none!important}
+html.presenter-view .workspace.notes-open{grid-template-columns:minmax(0,1fr) clamp(350px,37vw,560px);grid-template-rows:minmax(0,1fr)}
+html.presenter-view #toggle-notes,html.presenter-view #close-notes{display:none}
+html.presenter-view .notes-panel{border-left:1px solid var(--line);border-top:0}
+html.presenter-view .notes-header{padding:16px 20px 12px}
+html.presenter-view .reading-cue{padding:12px 20px}
+html.presenter-view .notes-content{flex:1;min-height:0;padding:4px 20px 20px;overscroll-behavior:contain}
+.presenter-help{padding:12px 20px;border-bottom:1px solid var(--line);font:13px/1.5 var(--font);color:var(--muted);flex-shrink:0}
+.presenter-help strong{color:var(--compute);font-weight:600}
+.presenter-help #presenter-connection{float:right;font-size:12px}
+.presenter-help p{margin-top:6px}
+#presenter-connection[data-connected="true"]{color:var(--storage)}
+#start-presenter[aria-pressed="true"]{color:var(--compute);background:var(--compute-fill)}
+@media(max-width:1200px){.view-controls{gap:2px}.view-controls button{padding:7px 6px;font-size:13px}.view-controls kbd{display:none}.toolbar{padding:0 8px;gap:8px}}
+@media(max-width:760px){html.presenter-view .workspace.notes-open{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(180px,42%) minmax(0,1fr)}html.presenter-view .notes-panel{border-left:0;border-top:1px solid var(--line)}html.presenter-view #toggle-fullscreen,html.presenter-view #print-pdf{display:none}.presenter-help #presenter-connection{float:none;display:block}}
+@media print{.presenter-help{display:none!important}}

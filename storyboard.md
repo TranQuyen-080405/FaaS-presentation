@@ -316,9 +316,8 @@ English Notes đi theo các trạng thái được giữ lại.
 2. Combine components
 3. AlloyStack
 4. Shared address space
-5. Workflow speedup
 
-English Notes đi theo các trạng thái được giữ lại.
+Từ việc truyền dữ liệu qua external storage, đặt câu hỏi giảm chi phí giao tiếp bằng cách kết hợp các thành phần và dùng shared address space với cơ chế bảo vệ bộ nhớ. Mạch hình tập trung vào cách tổ chức môi trường thực thi của workflow.
 
 ## Slide 26. Three Levels of Research
 

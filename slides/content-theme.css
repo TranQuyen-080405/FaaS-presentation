@@ -33,3 +33,5 @@
 .topic-slide .cdf-panel figcaption{font-size:17px;color:var(--muted);line-height:24px;margin-top:10px}
 
 .topic-slide .host-boundary{fill:var(--infra-fill);stroke:var(--line-strong);stroke-width:2}
+
+.part3-exact .p3-source-caption,.part3-exact .p3-takeaway{display:none!important}

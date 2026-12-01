@@ -2,7 +2,7 @@
 
 ### Ý nghĩa và mạch lập luận
 
-Tách ranh giới logic giữa các function khỏi yêu cầu phải dùng những address space riêng biệt. AlloyStack kết hợp reference passing trong shared address space với MPK để giảm overhead dữ liệu, giữ đúng phạm vi ranh giới bảo vệ giữa user functions và LibOS.
+Từ việc truyền dữ liệu qua external storage, đặt câu hỏi giảm chi phí giao tiếp bằng cách kết hợp các thành phần và dùng shared address space với cơ chế bảo vệ bộ nhớ. Mạch hình tập trung vào cách tổ chức môi trường thực thi của workflow.
 
 ### Nội dung trên slide
 
@@ -10,7 +10,6 @@ Tách ranh giới logic giữa các function khỏi yêu cầu phải dùng nh�
 - Combine components
 - AlloyStack
 - Shared address space
-- Workflow speedup
 
 ### Speaker Script
 
@@ -26,10 +25,6 @@ In 2025, AlloyStack introduced an interesting approach.
 
 Instead of running functions in the same workflow in completely separate address spaces, AlloyStack allows them to share an address space while using memory protection mechanisms.
 
-In some of the tested workflows, the system achieved a speedup of up to 78.3 times.
-
-This opens up another direction: functions do not necessarily need separate execution environments just because they are defined as separate functions.
-
 ### Điều khiển diagram và figure
 
 Khi vào slide — trạng thái nguồn 35: Repeated external storage transfers. English Notes: đoạn 1, 2.
@@ -39,8 +34,6 @@ Bấm 1 — trạng thái nguồn 36: Combine components. English Notes: đoạn
 Bấm 2 — trạng thái nguồn 37: AlloyStack. English Notes: đoạn 5.
 
 Bấm 3 — trạng thái nguồn 38: Shared address space. English Notes: đoạn 6.
-
-Bấm 4 — trạng thái nguồn 39: Workflow speedup. English Notes: đoạn 7, 8.
 
 ### Nguồn và phạm vi
 

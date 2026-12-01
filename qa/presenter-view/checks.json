@@ -1,0 +1,42 @@
+{
+  "states": 103,
+  "checks": [
+    {
+      "name": "all-slide-and-fragment-states",
+      "count": 103
+    },
+    {
+      "name": "compare-both-directions",
+      "pass": true
+    },
+    {
+      "name": "replay-and-motion",
+      "pass": true
+    },
+    {
+      "name": "audience-keyboard-and-reload",
+      "pass": true
+    },
+    {
+      "name": "presenter-reload",
+      "pass": true
+    },
+    {
+      "name": "close-and-reopen",
+      "pass": true
+    },
+    {
+      "name": "exit-presenter",
+      "pass": true
+    },
+    {
+      "name": "popup-blocked-recovery",
+      "pass": true
+    },
+    {
+      "name": "print",
+      "pages": 33
+    }
+  ],
+  "errors": []
+}

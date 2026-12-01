@@ -53,8 +53,40 @@ Slide 17 gộp fee/rounding và cold-start billing: hiện fee/rounding trước
 
 Roadmap ở trang 2 tóm tắt ba phần, hiện đủ trong một khung hình. Trang 33 là Thank you for your listening. Số trang tiếp tục tính theo slide, không theo animation.
 
-Part 3 giữ trang mở đầu ở trang 18, sau đó là 14 slide nội dung từ trang 19–32 với 48 trạng thái animation. Trang 21 cũ (From Stateless Functions to Data Locality) được bỏ. Các trang 27, 28, 30, 31 chỉ giữ diagram và ý tưởng nghiên cứu; bỏ phần giới thiệu/kết quả của CIDRE, DataFlower, FUSIONIZE++ và AdaFuse. Nguồn tham khảo vẫn đặt ở chân slide.
+Part 3 giữ trang mở đầu ở trang 18, sau đó là 14 slide nội dung từ trang 19–32 với 47 trạng thái animation. Trang 21 cũ (From Stateless Functions to Data Locality) được bỏ. Các trang 27, 28, 30, 31 chỉ giữ diagram và ý tưởng nghiên cứu; bỏ phần giới thiệu/kết quả của CIDRE, DataFlower, FUSIONIZE++ và AdaFuse. Nguồn tham khảo vẫn đặt ở chân slide.
 
 Notes hiện theo đúng trạng thái đang xem. Hai đoạn dẫn nhắc bài báo đã được chỉnh trong tiếng Anh để khớp nội dung còn lại; các notes được giữ khác không đổi. Bấm N xem notes; C so sánh; R phát lại; A bật/tắt chuyển động. Quyết định biên tập nằm ở qa/part3-exact/editorial.json.
 
 Đã bỏ toàn bộ trang Torpor (trang 25 trước chỉnh sửa), gồm các trạng thái và notes của trang đó.
+
+## Presenter View: slide và notes ở hai cửa sổ
+
+1. Mở index.html, bấm **Presenter View** hoặc phím **P**. Cửa sổ hiện tại giữ slide cùng notes; cửa sổ mới có tiêu đề **Audience** chỉ hiện slide.
+2. Trong ứng dụng họp, chọn chia sẻ riêng cửa sổ **Audience**. Có thể đưa cửa sổ đó sang màn hình thứ hai; nhấn **F** trong Audience để toàn màn hình.
+3. Điều khiển bằng Previous/Next, phím mũi tên hoặc Space ở Presenter. Slide và từng bước animation đồng bộ sang Audience. Notes tiếng Anh của Part 3 đi theo trạng thái hiện tại; Compare, Replay và bật/tắt chuyển động cũng đồng bộ.
+
+Có thể dùng phím chuyển slide trong Audience; cửa sổ Presenter và notes sẽ cập nhật theo. Notes luôn được ẩn trong Audience. Nếu Audience bị đóng, bấm **Open audience** để mở lại đúng vị trí. **Exit Presenter** đóng Audience và trở về chế độ xem thường. Nếu trình duyệt chặn pop-up, cho phép mở cửa sổ rồi bấm **Open audience**.
+
+Cơ chế chạy trực tiếp với file HTML offline và khi phục vụ trên web. Hai cửa sổ liên lạc qua postMessage với mã phiên riêng, không cần dịch vụ đồng bộ bên ngoài.
+
+## Presenter View — hai cửa sổ đồng bộ
+
+1. Mở index.html và bấm **Presenter View** hoặc phím **P**. Cửa sổ hiện tại giữ slide và notes; cửa sổ mới có tên **Audience** chỉ hiện slide.
+2. Trong ứng dụng họp, chọn chia sẻ riêng cửa sổ **Audience**. Nhấn **F** trong cửa sổ Audience để toàn màn hình. Giữ cửa sổ này mở trong lúc thuyết trình.
+3. Điều khiển từ cửa sổ Presenter bằng Previous/Next, phím mũi tên hoặc Space. Slide, bước animation, Compare, Replay và tùy chọn motion của Part 3 đồng bộ sang Audience. Notes luôn ở cửa sổ Presenter.
+
+**Audience window** đưa cửa sổ trình chiếu ra phía trước; nếu đã đóng, bấm **Open audience** để mở lại ở đúng bước hiện tại. **Exit Presenter** kết thúc chế độ hai cửa sổ. Nếu trình duyệt chặn pop-up, cho phép pop-up rồi bấm Open audience. Cơ chế dùng postMessage giữa hai cửa sổ, chạy được trực tiếp bằng file:// và khi phục vụ qua HTTP/HTTPS.
+
+QR mới nằm ở assets/presentation-qr.png, hiện trên trang đầu và trang cuối. Trang cuối có diagram Event → Function → Cloud và chuyển động dẫn luồng. Các dòng takeaway xám nhỏ ở dưới nội dung Part 3 được ẩn; giữ citations và notes.
+
+## Presenter View: slide riêng cho người xem
+
+1. Mở index.html rồi bấm **Presenter View** hoặc phím **P**. Cho phép pop-up nếu trình duyệt hỏi.
+2. Cửa sổ hiện tại trở thành **Presenter**, có slide và notes. Cửa sổ mới tên **Audience** chỉ hiện slide.
+3. Trong ứng dụng họp, chọn chia sẻ riêng cửa sổ **Audience**. Nhấn **F** trong cửa sổ đó để toàn màn hình; quay lại Presenter để điều khiển và đọc notes.
+
+Chuyển trang, các bước animation, Compare, Replay và bật/tắt chuyển động của Part 3 được đồng bộ. Phím chuyển slide trong cửa sổ Audience cũng cập nhật Presenter. Nếu đóng cửa sổ Audience, bấm Open audience để mở lại đúng vị trí. Exit Presenter kết thúc chế độ hai cửa sổ. Cơ chế hoạt động khi mở file HTML trực tiếp và khi chạy trên web.
+
+QR do người dùng cung cấp được sao chép nguyên trạng vào assets/presentation-qr.png, hiển thị ở trang đầu và trang cảm ơn. Trang cuối có diagram trang trí Event → Function → Cloud; mã QR không chuyển động.
+
+Điều khiển bằng chuột trên vùng slide: chuột trái tiến một bước, chuột phải sang thẳng trang kế tiếp và bỏ qua các bước còn lại của trang hiện tại. Áp dụng cả Presenter và Audience, đồng bộ từng bước animation. Các nút, liên kết, vùng notes và thao tác chọn chữ vẫn giữ chức năng thông thường.

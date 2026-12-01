@@ -4,8 +4,33 @@
     "paragraphs": [
       1
     ],
-    "focus": "",
-    "idle": [],
-    "flows": []
+    "focus": ".diagram-unit",
+    "idle": [
+      {
+        "selector": ".closing-boundary,.closing-function",
+        "kind": "outline",
+        "duration": 6200,
+        "stagger": 300
+      }
+    ],
+    "flows": [
+      [
+        "closing-ingress"
+      ],
+      [
+        "closing-control"
+      ],
+      [
+        "closing-dispatch-0",
+        "closing-dispatch-1",
+        "closing-dispatch-2"
+      ],
+      [
+        "closing-write"
+      ],
+      [
+        "closing-read"
+      ]
+    ]
   }
 ]

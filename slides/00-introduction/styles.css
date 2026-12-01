@@ -12,3 +12,11 @@
 #introduction .cover-members p { font: 400 20px/24px var(--mono); color: var(--muted); }
 #introduction .slide-footer { align-self: end; height: 40px; }
 #introduction h1 strong { font-weight: 700; }
+
+#introduction .cover-title{display:flex;align-items:center;justify-content:space-between;gap:32px}#introduction .cover-qr{margin:0;flex:0 0 216px;text-align:center}#introduction .cover-qr img{display:block;width:216px;height:216px}#introduction .cover-qr figcaption{font:16px/24px var(--font);color:var(--ink);margin-top:8px}#introduction .slide-inner{background:#fff}
+
+#introduction .cover-title{display:flex;align-items:center;justify-content:space-between;gap:32px}#introduction .cover-title h1{flex:1;min-width:0}#introduction .presentation-qr{flex:0 0 224px;width:224px;margin:0;text-align:center}#introduction .presentation-qr img{display:block;width:224px;height:224px;image-rendering:pixelated}#introduction .presentation-qr figcaption{font:16px/24px var(--font);color:var(--muted);margin-top:8px}
+
+#introduction .presentation-qr figcaption{font-size:14px;line-height:20px;white-space:nowrap;margin-left:-35px;margin-right:-35px}#introduction .presentation-qr a{color:var(--compute);text-decoration:underline;text-underline-offset:3px}
+
+#introduction .cover-qr img{image-rendering:pixelated}#introduction .cover-qr figcaption{font-size:14px;line-height:20px;white-space:nowrap;margin-left:-40px;margin-right:-40px}#introduction .cover-qr a{color:var(--compute);text-decoration:underline;text-underline-offset:3px}

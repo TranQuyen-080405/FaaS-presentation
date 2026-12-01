@@ -13,6 +13,7 @@
     31,
     32,
     33,
+    38,
     43,
     44,
     49,
@@ -31,7 +32,8 @@
     "35-dataflower-orchestration": "Dùng hai timeline để so sánh điều phối theo control flow với điều phối theo data flow. Giữ chuyển động cho thấy function tiếp theo có thể bắt đầu khi input cần thiết sẵn sàng; bỏ phần giới thiệu và kết quả của bài báo.",
     "37-selective-function-fusion": "Từ các function tách rời, thử gom toàn bộ rồi chuyển sang grouping có chọn lọc. Mạch hình đặt câu hỏi nên nhóm function nào để cân nhắc giao tiếp và khả năng scale; bỏ phần giới thiệu bài báo và các tỷ lệ cost/latency của benchmark.",
     "38-adafuse-adaptation": "Giữ diagram grouping để đặt bài toán thích nghi khi workload thay đổi và cân nhắc việc chuyển giữa các cấu hình. Bỏ phần giới thiệu AdaFuse, kết quả cấp phát tài nguyên và khẳng định thực nghiệm.",
-    "27-rtsfaas-leasing": "Giải thích worker-local cache qua hai cơ chế RDMA và affinity-aware leasing, sau đó nối sang hướng hỗ trợ stateful serverless."
+    "27-rtsfaas-leasing": "Giải thích worker-local cache qua hai cơ chế RDMA và affinity-aware leasing, sau đó nối sang hướng hỗ trợ stateful serverless.",
+    "32-alloystack-isolation": "Từ việc truyền dữ liệu qua external storage, đặt câu hỏi giảm chi phí giao tiếp bằng cách kết hợp các thành phần và dùng shared address space với cơ chế bảo vệ bộ nhớ. Mạch hình tập trung vào cách tổ chức môi trường thực thi của workflow."
   },
   "reason": "User requested removing the old slide 21 and paper introductions/results from the four research slides, keeping diagrams and research ideas.",
   "removed_slides": [

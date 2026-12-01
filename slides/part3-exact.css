@@ -103,3 +103,6 @@
 .p3-motion-off .p3-stage .p3-el,.p3-motion-off .p3-stage .p3-el *{animation:none!important}.p3-motion-off .p3-stage .barfill,.p3-motion-off .p3-stage .timebar{transform:none!important}
 @media(prefers-reduced-motion:reduce){.part3-exact .p3-el,.part3-exact .p3-el *{animation:none!important;transition:none!important}.part3-exact .p3-stage .barfill,.part3-exact .p3-stage .timebar{transform:none!important}}
 @media print{.part3-exact .p3-el,.part3-exact .p3-el *{animation:none!important;transition:none!important}.part3-exact .p3-el.out{display:none!important}.part3-exact .p3-stage .barfill,.part3-exact .p3-stage .timebar{transform:none!important}}
+
+/* Takeaway copy is retained in notes, omitted from the projected slide. */
+.part3-exact .p3-source-caption,.part3-exact .p3-takeaway,#part-03 .part-subtitle{display:none!important}

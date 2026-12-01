@@ -249,14 +249,14 @@
       34,
       35,
       36,
-      37,
-      38
+      37
     ],
     "page": 25,
-    "reveal_stages": 5,
+    "reveal_stages": 4,
     "notes_language": "en",
     "notes_fidelity": "Source English Notes with user-requested external storage terminology.",
-    "animation_fidelity": "original keyed scenes and timing"
+    "animation_fidelity": "original keyed scenes and timing",
+    "editorial_scope": "External storage terminology; workflow speedup step omitted by user request."
   },
   {
     "folder": "33-research-levels",

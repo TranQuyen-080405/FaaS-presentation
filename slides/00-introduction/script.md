@@ -11,3 +11,11 @@ Nhóm trình bày về Serverless Computing và Function as a Service. Bài bắ
 Trước hết, chúng ta tìm hiểu developer triển khai gì và platform thực thi function như thế nào. Sau đó, chúng ta phân tích các giới hạn cùng những yếu tố tạo ra chi phí. Phần cuối đi xuống cách quản lý tài nguyên và scheduling để giải thích các hướng tối ưu.
 
 Trong suốt bài, các kết quả được giữ trong điều kiện nghiên cứu của từng paper. Mục tiêu là hiểu vì sao một mô hình đơn giản ở phía lập trình viên vẫn có nhiều quyết định kiến trúc và vận hành ở phía dưới.
+
+### Hình ảnh trên slide
+
+QR mới nằm bên phải tiêu đề; không cần đọc dòng hướng dẫn quét mã.
+
+### QR và trang trí
+
+Mã QR do người dùng cung cấp được giữ nguyên, không chuyển động để dễ quét. Đặt QR bên phải tiêu đề, giữ nguyên tên các thành viên.

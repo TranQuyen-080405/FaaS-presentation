@@ -17,7 +17,7 @@ Slide Billing Overheads gộp fee/rounding và cold-start billing: hiện phần
 
 Part 3 giữ slide mở đầu và các trạng thái nguồn còn lại sau chỉnh sửa nội dung theo yêu cầu. Số trang chỉ tăng khi đổi slide chủ đề. C: so sánh; R: phát lại; A: bật/tắt chuyển động.
 
-Part 3 giữ trang mở đầu và 48 trạng thái trong 14 slide nội dung. Trang 21 cũ được bỏ; các trang 27, 28, 30, 31 tập trung vào diagram và ý tưởng nghiên cứu, bỏ phần giới thiệu/kết quả thực nghiệm của các bài báo.
+Part 3 giữ trang mở đầu và 47 trạng thái trong 14 slide nội dung. Trang 21 cũ được bỏ; các trang 27, 28, 30, 31 tập trung vào diagram và ý tưởng nghiên cứu, bỏ phần giới thiệu/kết quả thực nghiệm của các bài báo.
 
 Đã bỏ toàn bộ trang Torpor (trang 25 trước chỉnh sửa), gồm các trạng thái và notes của trang đó.
 
@@ -34,6 +34,14 @@ Nhóm trình bày về Serverless Computing và Function as a Service. Bài bắ
 Trước hết, chúng ta tìm hiểu developer triển khai gì và platform thực thi function như thế nào. Sau đó, chúng ta phân tích các giới hạn cùng những yếu tố tạo ra chi phí. Phần cuối đi xuống cách quản lý tài nguyên và scheduling để giải thích các hướng tối ưu.
 
 Trong suốt bài, các kết quả được giữ trong điều kiện nghiên cứu của từng paper. Mục tiêu là hiểu vì sao một mô hình đơn giản ở phía lập trình viên vẫn có nhiều quyết định kiến trúc và vận hành ở phía dưới.
+
+### Hình ảnh trên slide
+
+QR mới nằm bên phải tiêu đề; không cần đọc dòng hướng dẫn quét mã.
+
+### QR và trang trí
+
+Mã QR do người dùng cung cấp được giữ nguyên, không chuyển động để dễ quét. Đặt QR bên phải tiêu đề, giữ nguyên tên các thành viên.
 
 ## Slide 02 — Roadmap
 
@@ -1101,7 +1109,7 @@ English Notes theo các trạng thái được giữ lại từ Serverless_Prese
 
 ### Ý nghĩa và mạch lập luận
 
-Tách ranh giới logic giữa các function khỏi yêu cầu phải dùng những address space riêng biệt. AlloyStack kết hợp reference passing trong shared address space với MPK để giảm overhead dữ liệu, giữ đúng phạm vi ranh giới bảo vệ giữa user functions và LibOS.
+Từ việc truyền dữ liệu qua external storage, đặt câu hỏi giảm chi phí giao tiếp bằng cách kết hợp các thành phần và dùng shared address space với cơ chế bảo vệ bộ nhớ. Mạch hình tập trung vào cách tổ chức môi trường thực thi của workflow.
 
 ### Nội dung trên slide
 
@@ -1109,7 +1117,6 @@ Tách ranh giới logic giữa các function khỏi yêu cầu phải dùng nh�
 - Combine components
 - AlloyStack
 - Shared address space
-- Workflow speedup
 
 ### Speaker Script
 
@@ -1125,10 +1132,6 @@ In 2025, AlloyStack introduced an interesting approach.
 
 Instead of running functions in the same workflow in completely separate address spaces, AlloyStack allows them to share an address space while using memory protection mechanisms.
 
-In some of the tested workflows, the system achieved a speedup of up to 78.3 times.
-
-This opens up another direction: functions do not necessarily need separate execution environments just because they are defined as separate functions.
-
 ### Điều khiển diagram và figure
 
 Khi vào slide — trạng thái nguồn 35: Repeated external storage transfers. English Notes: đoạn 1, 2.
@@ -1138,8 +1141,6 @@ Bấm 1 — trạng thái nguồn 36: Combine components. English Notes: đoạn
 Bấm 2 — trạng thái nguồn 37: AlloyStack. English Notes: đoạn 5.
 
 Bấm 3 — trạng thái nguồn 38: Shared address space. English Notes: đoạn 6.
-
-Bấm 4 — trạng thái nguồn 39: Workflow speedup. English Notes: đoạn 7, 8.
 
 ### Nguồn và phạm vi
 
@@ -1403,6 +1404,10 @@ Phần trình bày của nhóm đến đây là kết thúc. Nhóm xin cảm ơn
 ### Điều khiển diagram và figure
 
 Hiện chữ Thank you for your listening khi vào slide. Không có bước animation nội dung.
+
+### Hình ảnh trên slide
+
+QR giữ ở bên phải lời cảm ơn. Diagram trang trí phía dưới dùng lại cách vẽ ở Part 1: Event, Controller, khung Cloud Vendor Services, ba sandbox có function bên trong và External storage với hai chiều dữ liệu. Các gói tin chạy theo nhịp, viền function nhấn nhẹ; hình chỉ gợi lại chủ đề, không phải số đo hay một kết quả nghiên cứu mới.
 
 # Tài liệu tham chiếu
 

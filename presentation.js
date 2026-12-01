@@ -193,7 +193,7 @@
     const slide = deck.getCurrentSlide();
     if (!slide) return;
     const { h, f = -1 } = deck.getIndices();
-    const title = slide.querySelector('h1').textContent;
+    const title = slide.querySelector('h1').innerText.replace(/\s+/g, ' ').trim();
     const fragments = [...slide.querySelectorAll('.fragment')];
     const indices = [...new Set(fragments.map(fragment => fragment.dataset.fragmentIndex))];
     const visible = new Set(fragments.filter(fragment => fragment.classList.contains('visible')).map(fragment => fragment.dataset.fragmentIndex));
@@ -227,8 +227,8 @@
   }
 
   function toggleNotes(force) {
-    if (printMode) return;
-    const open = typeof force === 'boolean' ? force : panel.hidden;
+    if (printMode || document.documentElement.classList.contains('audience-view')) return;
+    const open = document.documentElement.classList.contains('presenter-view') ? true : typeof force === 'boolean' ? force : panel.hidden;
     const focusWasInside = panel.contains(document.activeElement);
     panel.hidden = !open;
     workspace.classList.toggle('notes-open', open);
@@ -253,6 +253,8 @@
       return;
     }
     const url = new URL(location.href);
+    url.searchParams.delete('view');
+    url.searchParams.delete('session');
     url.searchParams.set('print-pdf', '');
     url.searchParams.set('autoprint', '1');
     url.hash = '';
@@ -270,7 +272,7 @@
     const target = event.target;
     if (target.closest('input, textarea, select, [contenteditable="true"]')) return;
     if (target.closest('button, a, [role="button"]') && [' ', 'Enter'].includes(event.key)) return;
-    if (panel.contains(target) && ['ArrowLeft', 'ArrowRight', 'PageUp', 'PageDown', 'Home', 'End', ' '].includes(event.key)) return;
+    if (!document.documentElement.classList.contains('presenter-view') && panel.contains(target) && ['ArrowLeft', 'ArrowRight', 'PageUp', 'PageDown', 'Home', 'End', ' '].includes(event.key)) return;
     const actions = {
       ArrowRight: () => deck.next(),
       PageDown: () => deck.next(),
@@ -289,6 +291,34 @@
       actions[event.key]();
     }
   }
+
+  // Mouse navigation is confined to the slide canvas. Keep notes, links,
+  // form controls, text selection and dragging available for their normal use.
+  const slideCanvas = document.getElementById('presentation');
+  let pointerStart = null;
+  slideCanvas.addEventListener('pointerdown', event => {
+    pointerStart = { x: event.clientX, y: event.clientY };
+  });
+  function mouseNavigation(event, action) {
+    if (printMode || !deck.isReady() || event.defaultPrevented || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+    if (event.pointerType && event.pointerType !== 'mouse') return;
+    if (event.target.closest('a,button,input,textarea,select,[contenteditable="true"],[role="button"]')) return;
+    if (pointerStart && Math.hypot(event.clientX-pointerStart.x,event.clientY-pointerStart.y)>6) return;
+    if (action === 'next' && window.getSelection()?.toString()) return;
+    event.preventDefault();
+    if (window.presenterSession?.navigate) window.presenterSession.navigate(action);
+    else if (action === 'next') deck.next();
+    else if (action === 'next-slide' && deck.getIndices().h < slides.length - 1) deck.slide(deck.getIndices().h + 1, 0, -1);
+    else if (action === 'previous') deck.prev();
+  }
+  slideCanvas.addEventListener('click', event => {
+    if (event.button === 0) mouseNavigation(event, 'next');
+  });
+  slideCanvas.addEventListener('contextmenu', event => {
+    if (event.button === 2) mouseNavigation(event, 'next-slide');
+  });
+
+  window.presentationUI = { setNotes: toggleNotes, notify };
 
   previousButton.addEventListener('click', () => deck.prev());
   nextButton.addEventListener('click', () => deck.next());

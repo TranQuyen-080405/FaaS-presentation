@@ -25,3 +25,5 @@
 @media(prefers-reduced-motion:reduce){#part-03 .part-title-block,#part-03 .part-visual{animation:none!important;transform:none!important}}
 @media print{#part-03 .part-title-block,#part-03 .part-visual{animation:none!important;transform:none!important}}
 html.print-pdf #part-03 .part-title-block,html.print-pdf #part-03 .part-visual{animation:none!important;transform:none!important}
+
+#part-03 .part-subtitle{display:none}
