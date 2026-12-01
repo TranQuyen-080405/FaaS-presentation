@@ -1,6 +1,6 @@
 # Storyboard và animation theo kịch bản
 
-Bản 35 slide: 1 bìa, 1 roadmap, 3 slide mở đầu part, 28 slide nội dung và 1 slide Thank you for your listening. Slide mở đầu part hiện trọn sơ đồ trong một nhịp; đa số slide nội dung có bốn nhịp. Slide 7 có hai lần bấm; slide 15 gộp ba chủ đề với ba lần bấm và 13 đoạn lời nói.
+Bản 34 slide: 1 bìa, 1 roadmap, 3 slide mở đầu part, 28 slide nội dung và 1 slide Thank you for your listening. Slide mở đầu part hiện trọn sơ đồ trong một nhịp; đa số slide nội dung có bốn nhịp. Slide 7 có hai lần bấm; slide 15 gộp ba chủ đề với ba lần bấm và 13 đoạn lời nói.
 
 ## Slide 1. Serverless Functions: From Concept to Reality
 
@@ -253,19 +253,16 @@ Bấm tiếp — Chuyển sang phần Modern Serverless Optimization. Bấm lùi
 
 ## Slide 18. Future Directions & Open Research Problems
 
-Slide mở đầu Part 3 được giữ theo bản trước: tiêu đề bên trái và diagram nhỏ bên phải. Sau đó mới tới chuỗi 64 trạng thái nguồn và English Notes.
+Giữ trang mở đầu Part 3: tiêu đề bên trái và diagram nhỏ bên phải.
 
 ## Slide 19. Future Directions & Open Research Problems
-
-Trạng thái nguồn 1, 2. Mỗi lần bấm chuyển một trạng thái, giữ English Notes nguyên văn.
 
 1. Limits & Trade-offs
 2. What’s next?
 
+English Notes đi theo các trạng thái được giữ lại.
 
 ## Slide 20. From Vision to Research
-
-Trạng thái nguồn 3, 4, 5, 6, 7, 8. Mỗi lần bấm chuyển một trạng thái, giữ English Notes nguyên văn.
 
 1. UC Berkeley — 2019
 2. The vision
@@ -274,19 +271,9 @@ Trạng thái nguồn 3, 4, 5, 6, 7, 8. Mỗi lần bấm chuyển một trạng
 5. The critique
 6. Another question
 
+English Notes đi theo các trạng thái được giữ lại.
 
-## Slide 21. From Stateless Functions to Data Locality
-
-Trạng thái nguồn 9, 10, 11. Mỗi lần bấm chuyển một trạng thái, giữ English Notes nguyên văn.
-
-1. Stateless
-2. Network bottleneck
-3. Solution
-
-
-## Slide 22. RTSFaaS: Affinity-aware Leasing
-
-Trạng thái nguồn 12, 13, 14, 15, 16. Mỗi lần bấm chuyển một trạng thái, giữ English Notes nguyên văn.
+## Slide 21. RTSFaaS: Affinity-aware Leasing
 
 1. RTSFaaS
 2. RDMA
@@ -294,10 +281,9 @@ Trạng thái nguồn 12, 13, 14, 15, 16. Mỗi lần bấm chuyển một trạ
 4. Higher throughput
 5. Towards stateful serverless
 
+English Notes đi theo các trạng thái được giữ lại.
 
-## Slide 23. Specialized FaaS Orchestration
-
-Trạng thái nguồn 17, 18, 19, 20, 21, 22. Mỗi lần bấm chuyển một trạng thái, giữ English Notes nguyên văn.
+## Slide 22. Specialized FaaS Orchestration
 
 1. FaaS built on K8s
 2. Short-lived functions
@@ -306,29 +292,26 @@ Trạng thái nguồn 17, 18, 19, 20, 21, 22. Mỗi lần bấm chuyển một t
 5. Sandbox startup throughput
 6. Specialized runtime
 
+English Notes đi theo các trạng thái được giữ lại.
 
-## Slide 24. Serverless AI and Scale to Zero
-
-Trạng thái nguồn 23, 24, 25, 26. Mỗi lần bấm chuyển một trạng thái, giữ English Notes nguyên văn.
+## Slide 23. Serverless AI and Scale to Zero
 
 1. Specialized hardware
 2. Load model weights
 3. Scale to zero
 4. Reload model weights
 
+English Notes đi theo các trạng thái được giữ lại.
 
-## Slide 25. ServerlessLLM: Fast Model Startup
-
-Trạng thái nguồn 27, 28, 29. Mỗi lần bấm chuyển một trạng thái, giữ English Notes nguyên văn.
+## Slide 24. ServerlessLLM: Fast Model Startup
 
 1. ServerlessLLM
 2. Multi-tier loading
 3. Locality-aware scheduling
 
+English Notes đi theo các trạng thái được giữ lại.
 
-## Slide 26. Torpor: Share GPUs Across Models
-
-Trạng thái nguồn 30, 31, 32, 33, 34. Mỗi lần bấm chuyển một trạng thái, giữ English Notes nguyên văn.
+## Slide 25. Torpor: Share GPUs Across Models
 
 1. Torpor
 2. Torpor: model A
@@ -336,10 +319,9 @@ Trạng thái nguồn 30, 31, 32, 33, 34. Mỗi lần bấm chuyển một trạ
 4. GPU provisioning cost
 5. Beyond simple events
 
+English Notes đi theo các trạng thái được giữ lại.
 
-## Slide 27. Rethinking Function Isolation
-
-Trạng thái nguồn 35, 36, 37, 38, 39. Mỗi lần bấm chuyển một trạng thái, giữ English Notes nguyên văn.
+## Slide 26. Rethinking Function Isolation
 
 1. Repeated S3 transfers
 2. Combine components
@@ -347,73 +329,61 @@ Trạng thái nguồn 35, 36, 37, 38, 39. Mỗi lần bấm chuyển một trạ
 4. Shared address space
 5. Workflow speedup
 
+English Notes đi theo các trạng thái được giữ lại.
 
-## Slide 28. Three Levels of Research
-
-Trạng thái nguồn 40. Mỗi lần bấm chuyển một trạng thái, giữ English Notes nguyên văn.
+## Slide 27. Three Levels of Research
 
 1. Three research levels
 
+English Notes đi theo các trạng thái được giữ lại.
 
-## Slide 29. CIDRE: Wait or Cold Start?
-
-Trạng thái nguồn 41, 42, 43, 44, 45, 46, 47. Mỗi lần bấm chuyển một trạng thái, giữ English Notes nguyên văn.
+## Slide 28. Adaptive Scheduling: Wait or Cold Start?
 
 1. All warm containers busy
 2. Create another container
 3. Wait for a warm container
-4. CIDRE
-5. Cold start ratio
-6. A wrong prediction costs time
-7. Adaptive scheduling
+4. A wrong prediction costs time
+5. Adaptive scheduling
 
+English Notes đi theo các trạng thái được giữ lại.
 
-## Slide 30. DataFlower: Trigger on Data Readiness
-
-Trạng thái nguồn 48, 49, 50. Mỗi lần bấm chuyển một trạng thái, giữ English Notes nguyên văn.
+## Slide 29. Control Flow vs. Data Flow
 
 1. Control-flow
 2. Data-flow
-3. DataFlower results
 
+English Notes đi theo các trạng thái được giữ lại.
 
-## Slide 31. Data Locality vs. Load Balancing
-
-Trạng thái nguồn 51, 52, 53, 54. Mỗi lần bấm chuyển một trạng thái, giữ English Notes nguyên văn.
+## Slide 30. Data Locality vs. Load Balancing
 
 1. Schedule near data
 2. Everyone wants the same worker
 3. Load balancing becomes a problem
 4. Balance three objectives
 
+English Notes đi theo các trạng thái được giữ lại.
 
-## Slide 32. Function Fusion: Selective Grouping
-
-Trạng thái nguồn 55, 56, 57, 58, 59. Mỗi lần bấm chuyển một trạng thái, giữ English Notes nguyên văn.
+## Slide 31. Adaptive Function Fusion
 
 1. Separate functions: scale independently
 2. What if we fuse everything?
-3. FUSIONIZE++
-4. Cheaper, but much slower
-5. Find a better grouping
+3. Find a better grouping
 
+English Notes đi theo các trạng thái được giữ lại.
 
-## Slide 33. AdaFuse: Adapt to Workload Changes
+## Slide 32. Adapting Function Groups to Workload
 
-Trạng thái nguồn 60, 61, 62. Mỗi lần bấm chuyển một trạng thái, giữ English Notes nguyên văn.
+1. Adapt grouping to workload
 
-1. From FUSIONIZE++ to AdaFuse
-2. Adapt grouping to workload
-3. Less resource allocation
+English Notes đi theo các trạng thái được giữ lại.
 
-
-## Slide 34. From Autoscaling to Intelligent Execution
-
-Trạng thái nguồn 63, 64. Mỗi lần bấm chuyển một trạng thái, giữ English Notes nguyên văn.
+## Slide 33. From Autoscaling to Intelligent Execution
 
 1. VM, containers and serverless coexist
 2. From automatic scaling to intelligent execution
 
-## Slide 35. Thank you for your listening
+English Notes đi theo các trạng thái được giữ lại.
+
+## Slide 34. Thank you for your listening
 
 Trang cảm ơn kết thúc bài trình bày.

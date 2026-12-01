@@ -515,7 +515,8 @@
     "notes_language": "en",
     "notes_fidelity": "edited to omit paper discussion",
     "animation_fidelity": "original keyed scenes and timing",
-    "editorial_scope": "Diagrams and research ideas; paper introduction and experiment results omitted by user request."
+    "editorial_scope": "Diagrams and research ideas; paper introduction and experiment results omitted by user request.",
+    "hide_source_caption": true
   },
   {
     "folder": "39-intelligent-execution",
