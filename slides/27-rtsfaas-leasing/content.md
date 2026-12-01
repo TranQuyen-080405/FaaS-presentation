@@ -2,14 +2,13 @@
 
 ### Ý nghĩa và mạch lập luận
 
-Giải thích vì sao cache gần worker cần đi cùng cơ chế điều phối quyền truy cập. RDMA giảm chi phí của đường dữ liệu, còn affinity-aware leasing kết hợp quan hệ function–data với quản lý truy cập đồng thời trong transactional stateful workflows.
+Giải thích worker-local cache qua hai cơ chế RDMA và affinity-aware leasing, sau đó nối sang hướng hỗ trợ stateful serverless.
 
 ### Nội dung trên slide
 
 - RTSFaaS
 - RDMA
 - Affinity-aware leasing
-- Higher throughput
 - Towards stateful serverless
 
 ### Speaker Script
@@ -36,8 +35,6 @@ To explain this in more detail, let me give a quick example.
 
 Worker 1 holds cache A, which contains data that workers 2 and 3 need to execute their functions. RDMA is the hardware-supported mechanism that allows workers 2 and 3 to access worker 1's memory directly. Leasing, on the other hand, grants exclusive access rights, controls who can read or write the data, and helps coordinate scheduling and load balancing when multiple workers are involved.
 
-With these mechanisms, the system achieves up to five times the throughput of Boki and twenty times that of Beldi in the reported experiments.
-
 So, one direction for serverless is to support stateful applications more efficiently, rather than focusing only on stateless functions.
 
 ### Điều khiển diagram và figure
@@ -48,9 +45,7 @@ Bấm 1 — trạng thái nguồn 13: RDMA. English Notes: đoạn 3, 4, 5.
 
 Bấm 2 — trạng thái nguồn 14: Affinity-aware leasing. English Notes: đoạn 6, 7, 8, 9, 10, 11.
 
-Bấm 3 — trạng thái nguồn 15: Higher throughput. English Notes: đoạn 12.
-
-Bấm 4 — trạng thái nguồn 16: Towards stateful serverless. English Notes: đoạn 13.
+Bấm 3 — trạng thái nguồn 16: Towards stateful serverless. English Notes: đoạn 12.
 
 ### Nguồn và phạm vi
 

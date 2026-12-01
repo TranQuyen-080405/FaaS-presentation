@@ -359,95 +359,6 @@
     ]
   },
   {
-    "sourceIndex": 14,
-    "scene": {
-      "title": "Higher throughput",
-      "topic": "Stateful & Data-centric Serverless",
-      "part": "PART 6",
-      "els": [
-        {
-          "id": "main",
-          "x": 81,
-          "y": 132,
-          "w": 1278,
-          "h": 270,
-          "cls": "shape",
-          "html": "",
-          "size": 0
-        },
-        {
-          "id": "hero",
-          "x": 110,
-          "y": 142,
-          "w": 1220,
-          "h": 250,
-          "cls": "white",
-          "html": "Higher throughput",
-          "size": 83
-        },
-        {
-          "id": "metric0",
-          "x": 100,
-          "y": 430,
-          "w": 550,
-          "h": 138,
-          "cls": "blueText",
-          "html": "5×",
-          "size": 122
-        },
-        {
-          "id": "metric1",
-          "x": 790,
-          "y": 430,
-          "w": 550,
-          "h": 138,
-          "cls": "blueText",
-          "html": "20×",
-          "size": 122
-        },
-        {
-          "id": "label0",
-          "x": 100,
-          "y": 572,
-          "w": 550,
-          "h": 90,
-          "cls": "dark",
-          "html": "vs. Boki",
-          "size": 43
-        },
-        {
-          "id": "label1",
-          "x": 790,
-          "y": 572,
-          "w": 550,
-          "h": 90,
-          "cls": "dark",
-          "html": "vs. Beldi",
-          "size": 43
-        },
-        {
-          "id": "evidence",
-          "x": 81,
-          "y": 746,
-          "w": 1260,
-          "h": 30,
-          "cls": "source",
-          "html": "Up to · reported experiment · <a href=\"https://www.usenix.org/conference/atc25/presentation/zhao-jianjun\" target=\"_blank\" rel=\"noopener\">[3] Zhao et al. · USENIX ATC 2025 ↗</a>",
-          "size": 0
-        }
-      ],
-      "sources": [
-        "rt"
-      ],
-      "compare": "",
-      "context": ""
-    },
-    "note": "With these mechanisms, the system achieves up to five times the throughput of Boki and twenty times that of Beldi in the reported experiments.",
-    "paragraphs": [
-      12
-    ]
-  },
-  {
     "sourceIndex": 15,
     "scene": {
       "title": "Towards stateful serverless",
@@ -523,7 +434,7 @@
     },
     "note": "So, one direction for serverless is to support stateful applications more efficiently, rather than focusing only on stateless functions.",
     "paragraphs": [
-      13
+      12
     ]
   }
 ]

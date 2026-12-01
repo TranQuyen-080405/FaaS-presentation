@@ -455,14 +455,14 @@
       11,
       12,
       13,
-      14,
       15
     ],
     "page": 21,
-    "reveal_stages": 5,
+    "reveal_stages": 4,
     "notes_language": "en",
     "notes_fidelity": "verbatim",
-    "animation_fidelity": "original keyed scenes and timing"
+    "animation_fidelity": "original keyed scenes and timing",
+    "editorial_scope": "Higher throughput comparison with Boki/Beldi omitted by user request."
   },
   {
     "folder": "28-specialized-orchestration",

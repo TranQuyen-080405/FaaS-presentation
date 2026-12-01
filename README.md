@@ -53,6 +53,6 @@ Slide 17 gộp fee/rounding và cold-start billing: hiện fee/rounding trước
 
 Roadmap ở trang 2 tóm tắt ba phần, hiện đủ trong một khung hình. Trang 34 là Thank you for your listening. Số trang tiếp tục tính theo slide, không theo animation.
 
-Part 3 giữ trang mở đầu ở trang 18, sau đó là 15 slide nội dung từ trang 19–33 với 54 trạng thái animation. Trang 21 cũ (From Stateless Functions to Data Locality) được bỏ. Các trang 28, 29, 31, 32 chỉ giữ diagram và ý tưởng nghiên cứu; bỏ phần giới thiệu/kết quả của CIDRE, DataFlower, FUSIONIZE++ và AdaFuse. Nguồn tham khảo vẫn đặt ở chân slide.
+Part 3 giữ trang mở đầu ở trang 18, sau đó là 15 slide nội dung từ trang 19–33 với 53 trạng thái animation. Trang 21 cũ (From Stateless Functions to Data Locality) được bỏ. Các trang 28, 29, 31, 32 chỉ giữ diagram và ý tưởng nghiên cứu; bỏ phần giới thiệu/kết quả của CIDRE, DataFlower, FUSIONIZE++ và AdaFuse. Nguồn tham khảo vẫn đặt ở chân slide.
 
 Notes hiện theo đúng trạng thái đang xem. Hai đoạn dẫn nhắc bài báo đã được chỉnh trong tiếng Anh để khớp nội dung còn lại; các notes được giữ khác không đổi. Bấm N xem notes; C so sánh; R phát lại; A bật/tắt chuyển động. Quyết định biên tập nằm ở qa/part3-exact/editorial.json.

@@ -35,18 +35,9 @@
     "flows": []
   },
   {
-    "cue": "Higher throughput",
-    "paragraphs": [
-      12
-    ],
-    "focus": "",
-    "idle": [],
-    "flows": []
-  },
-  {
     "cue": "Towards stateful serverless",
     "paragraphs": [
-      13
+      12
     ],
     "focus": "",
     "idle": [],
