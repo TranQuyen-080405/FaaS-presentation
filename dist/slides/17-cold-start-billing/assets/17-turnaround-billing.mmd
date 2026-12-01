@@ -1,0 +1,5 @@
+flowchart LR
+ I["Initialization"] --> E["Request execution"] --> K["Keep-alive"]
+ T["Turnaround billing"] -.-> I
+ T -.-> E
+ X["Execution billing"] -.-> E

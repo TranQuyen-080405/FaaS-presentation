@@ -1,0 +1,338 @@
+[
+  {
+    "sourceIndex": 22,
+    "scene": {
+      "title": "Specialized hardware",
+      "topic": "AI & Heterogeneous Computing",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 270,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 110,
+          "y": 142,
+          "w": 1220,
+          "h": 250,
+          "cls": "white",
+          "html": "Specialized hardware",
+          "size": 88
+        },
+        {
+          "id": "left-point",
+          "x": 92,
+          "y": 458,
+          "w": 590,
+          "h": 204,
+          "cls": "dark",
+          "html": "CPU",
+          "size": 55
+        },
+        {
+          "id": "right-point",
+          "x": 758,
+          "y": 458,
+          "w": 590,
+          "h": 204,
+          "cls": "dark",
+          "html": "GPU / Accelerators",
+          "size": 55
+        },
+        {
+          "id": "arrow",
+          "x": 657,
+          "y": 500,
+          "w": 126,
+          "h": 70,
+          "cls": "arrow",
+          "html": "→",
+          "size": 73
+        },
+        {
+          "id": "caption",
+          "x": 100,
+          "y": 706,
+          "w": 1240,
+          "h": 33,
+          "cls": "muted",
+          "html": "From general-purpose to heterogeneous computing",
+          "size": 23
+        }
+      ],
+      "sources": [],
+      "compare": "",
+      "context": ""
+    },
+    "note": "Another limitation identified in the two 2019 papers was support for specialized hardware resources.\n\nNow, let's consider serverless in the context of an AI workload.",
+    "paragraphs": [
+      1,
+      2
+    ]
+  },
+  {
+    "sourceIndex": 23,
+    "scene": {
+      "title": "Load model weights",
+      "topic": "AI & Heterogeneous Computing",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 218,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 105,
+          "y": 140,
+          "w": 1230,
+          "h": 202,
+          "cls": "white",
+          "html": "Serving an LLM",
+          "size": 83
+        },
+        {
+          "id": "weights",
+          "x": 128,
+          "y": 444,
+          "w": 325,
+          "h": 164,
+          "cls": "soft",
+          "html": "<strong>Model weights</strong><small>Tens of GB</small>",
+          "size": 43,
+          "delay": 0
+        },
+        {
+          "id": "gpu",
+          "x": 1000,
+          "y": 444,
+          "w": 310,
+          "h": 164,
+          "cls": "tile",
+          "html": "<strong>GPU memory</strong><small>Inference ready</small>",
+          "size": 43,
+          "delay": 0
+        },
+        {
+          "id": "weight-path",
+          "x": 468,
+          "y": 485,
+          "w": 520,
+          "h": 70,
+          "cls": "arrow-svg",
+          "html": "<svg viewBox=\"0 0 300 70\" preserveAspectRatio=\"none\"><path d=\"M12 35H285M285 35l-20 -14M285 35l-20 14\"/><circle r=\"6\" cy=\"35\"><animate attributeName=\"cx\" values=\"12;285\" dur=\"1.7s\" repeatCount=\"indefinite\"/></circle></svg>",
+          "size": 0
+        },
+        {
+          "id": "ai-middle",
+          "x": 476,
+          "y": 425,
+          "w": 488,
+          "h": 55,
+          "cls": "blueText",
+          "html": "Load weights",
+          "size": 38
+        },
+        {
+          "id": "weight-note",
+          "x": 130,
+          "y": 641,
+          "w": 1180,
+          "h": 65,
+          "cls": "dark",
+          "html": "Before inference can begin",
+          "size": 43
+        }
+      ],
+      "sources": [],
+      "compare": "gpu-load",
+      "context": ""
+    },
+    "note": "Suppose we want to deploy a large language model using a serverless approach.\n\nEvery time we start a new instance, we may need to load tens of gigabytes of model weights into GPU memory.",
+    "paragraphs": [
+      3,
+      4
+    ]
+  },
+  {
+    "sourceIndex": 24,
+    "scene": {
+      "title": "Scale to zero",
+      "topic": "AI & Heterogeneous Computing",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 218,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 105,
+          "y": 140,
+          "w": 1230,
+          "h": 202,
+          "cls": "white",
+          "html": "Serving an LLM",
+          "size": 83
+        },
+        {
+          "id": "weights",
+          "x": 128,
+          "y": 444,
+          "w": 325,
+          "h": 164,
+          "cls": "soft",
+          "html": "<strong>Model weights</strong><small>Tens of GB</small>",
+          "size": 43,
+          "delay": 0
+        },
+        {
+          "id": "gpu",
+          "x": 1000,
+          "y": 444,
+          "w": 310,
+          "h": 164,
+          "cls": "soft",
+          "html": "<strong>GPU</strong><small>Released</small>",
+          "size": 43,
+          "delay": 0
+        },
+        {
+          "id": "ai-middle",
+          "x": 477,
+          "y": 462,
+          "w": 486,
+          "h": 105,
+          "cls": "dark",
+          "html": "Scale to zero",
+          "size": 49
+        },
+        {
+          "id": "weight-note",
+          "x": 130,
+          "y": 641,
+          "w": 1180,
+          "h": 65,
+          "cls": "dark",
+          "html": "No active requests",
+          "size": 45
+        }
+      ],
+      "sources": [],
+      "compare": "gpu-load",
+      "context": ""
+    },
+    "note": "When there are no requests, the system can release the GPU to avoid paying for idle resources.",
+    "paragraphs": [
+      5
+    ]
+  },
+  {
+    "sourceIndex": 25,
+    "scene": {
+      "title": "Reload model weights",
+      "topic": "AI & Heterogeneous Computing",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 218,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 105,
+          "y": 140,
+          "w": 1230,
+          "h": 202,
+          "cls": "white",
+          "html": "Serving an LLM",
+          "size": 83
+        },
+        {
+          "id": "weights",
+          "x": 128,
+          "y": 444,
+          "w": 325,
+          "h": 164,
+          "cls": "soft",
+          "html": "<strong>Model weights</strong><small>Tens of GB</small>",
+          "size": 43,
+          "delay": 0
+        },
+        {
+          "id": "gpu",
+          "x": 1000,
+          "y": 444,
+          "w": 310,
+          "h": 164,
+          "cls": "tile",
+          "html": "<strong>GPU memory</strong><small>Loading…</small>",
+          "size": 43,
+          "delay": 0
+        },
+        {
+          "id": "weight-path",
+          "x": 468,
+          "y": 485,
+          "w": 520,
+          "h": 70,
+          "cls": "arrow-svg",
+          "html": "<svg viewBox=\"0 0 300 70\" preserveAspectRatio=\"none\"><path d=\"M12 35H285M285 35l-20 -14M285 35l-20 14\"/><circle r=\"6\" cy=\"35\"><animate attributeName=\"cx\" values=\"12;285\" dur=\"1.7s\" repeatCount=\"indefinite\"/></circle></svg>",
+          "size": 0
+        },
+        {
+          "id": "ai-middle",
+          "x": 476,
+          "y": 425,
+          "w": 488,
+          "h": 55,
+          "cls": "blueText",
+          "html": "Reload weights",
+          "size": 38
+        },
+        {
+          "id": "weight-note",
+          "x": 130,
+          "y": 641,
+          "w": 1180,
+          "h": 65,
+          "cls": "dark",
+          "html": "Cold start: model loading overhead",
+          "size": 43
+        }
+      ],
+      "sources": [],
+      "compare": "gpu-load",
+      "context": ""
+    },
+    "note": "As a result, scale-to-zero may no longer be as effective: repeatedly releasing resources and reloading tens of gigabytes of model weights can lead to recurring cold starts.",
+    "paragraphs": [
+      6
+    ]
+  }
+]

@@ -17,7 +17,9 @@ Slide Billing Overheads gộp fee/rounding và cold-start billing: hiện phần
 
 Part 3 giữ slide mở đầu và các trạng thái nguồn còn lại sau chỉnh sửa nội dung theo yêu cầu. Số trang chỉ tăng khi đổi slide chủ đề. C: so sánh; R: phát lại; A: bật/tắt chuyển động.
 
-Part 3 giữ trang mở đầu và 53 trạng thái trong 15 slide nội dung. Trang 21 cũ được bỏ; các trang 28, 29, 31, 32 tập trung vào diagram và ý tưởng nghiên cứu, bỏ phần giới thiệu/kết quả thực nghiệm của các bài báo.
+Part 3 giữ trang mở đầu và 48 trạng thái trong 14 slide nội dung. Trang 21 cũ được bỏ; các trang 27, 28, 30, 31 tập trung vào diagram và ý tưởng nghiên cứu, bỏ phần giới thiệu/kết quả thực nghiệm của các bài báo.
+
+Đã bỏ toàn bộ trang Torpor (trang 25 trước chỉnh sửa), gồm các trạng thái và notes của trang đó.
 
 ## Slide 01 — Serverless Functions: From Concept to Reality
 
@@ -1095,51 +1097,7 @@ English Notes theo các trạng thái được giữ lại từ Serverless_Prese
 
 [ServerlessLLM: Low-Latency Serverless Inference for Large Language Models](https://www.usenix.org/conference/osdi24/presentation/fu)
 
-## Slide 25 — Torpor: Share GPUs Across Models
-
-### Ý nghĩa và mạch lập luận
-
-Giải thích cách chia sẻ GPU giữa nhiều model bằng late binding và model swapping. Model ở host memory, GPU chỉ giữ model cần cho request; kết quả pilot được dùng để minh họa ý nghĩa chi phí trong điều kiện được báo cáo.
-
-### Nội dung trên slide
-
-- Torpor
-- Torpor: model A
-- Torpor: model B
-- GPU provisioning cost
-- Beyond simple events
-
-### Speaker Script
-
-In 2025, Torpor took another step toward addressing the cost of GPUs.
-
-Torpor keeps multiple models in main memory and loads the required model onto the GPU only when a request arrives.
-
-This allows multiple models to share a GPU instead of requiring a dedicated GPU for every model.
-
-In a pilot deployment, the system reduced GPU provisioning costs for users by 70 percent.
-
-So, serverless is gradually expanding beyond simple event-processing tasks toward more complex workloads such as AI.
-
-### Điều khiển diagram và figure
-
-Khi vào slide — trạng thái nguồn 30: Torpor. English Notes: đoạn 1.
-
-Bấm 1 — trạng thái nguồn 31: Torpor: model A. English Notes: đoạn 2.
-
-Bấm 2 — trạng thái nguồn 32: Torpor: model B. English Notes: đoạn 3.
-
-Bấm 3 — trạng thái nguồn 33: GPU provisioning cost. English Notes: đoạn 4.
-
-Bấm 4 — trạng thái nguồn 34: Beyond simple events. English Notes: đoạn 5.
-
-### Nguồn và phạm vi
-
-English Notes theo các trạng thái được giữ lại từ Serverless_Presentation_part3.html. Các phần giới thiệu paper và kết quả thực nghiệm đã được lược bỏ theo yêu cầu; lời nói được chỉnh tương ứng ở những đoạn chuyển ý có nhắc tên paper. Giữ chuyển động theo khóa đối tượng, các phần xuất hiện hoặc rời khỏi hình, vị trí của function và model, luồng dữ liệu, timeline và biểu đồ. Chỉ điều chỉnh template, kiểu chữ, màu, khung và tỷ lệ bố trí để khớp bộ hiện tại.
-
-[Torpor: GPU-Enabled Serverless Computing for Low-Latency, Resource-Efficient Inference](https://www.usenix.org/conference/atc25/presentation/yu)
-
-## Slide 26 — Rethinking Function Isolation
+## Slide 25 — Rethinking Function Isolation
 
 ### Ý nghĩa và mạch lập luận
 
@@ -1147,7 +1105,7 @@ Tách ranh giới logic giữa các function khỏi yêu cầu phải dùng nh�
 
 ### Nội dung trên slide
 
-- Repeated S3 transfers
+- Repeated external storage transfers
 - Combine components
 - AlloyStack
 - Shared address space
@@ -1157,7 +1115,7 @@ Tách ranh giới logic giữa các function khỏi yêu cầu phải dùng nh�
 
 The final direction concerns how we organize functions.
 
-One problem we face here is the need to repeatedly transfer data between components through S3.
+One problem we face here is the need to repeatedly transfer data between components through external storage.
 
 Eventually, they chose to combine the processing components.
 
@@ -1173,7 +1131,7 @@ This opens up another direction: functions do not necessarily need separate exec
 
 ### Điều khiển diagram và figure
 
-Khi vào slide — trạng thái nguồn 35: Repeated S3 transfers. English Notes: đoạn 1, 2.
+Khi vào slide — trạng thái nguồn 35: Repeated external storage transfers. English Notes: đoạn 1, 2.
 
 Bấm 1 — trạng thái nguồn 36: Combine components. English Notes: đoạn 3, 4.
 
@@ -1189,7 +1147,7 @@ English Notes theo các trạng thái được giữ lại từ Serverless_Prese
 
 [AlloyStack: A Library Operating System for Serverless Workflow Applications](https://doi.org/10.1145/3689031.3717490)
 
-## Slide 27 — Three Levels of Research
+## Slide 26 — Three Levels of Research
 
 ### Ý nghĩa và mạch lập luận
 
@@ -1217,7 +1175,7 @@ English Notes theo các trạng thái được giữ lại từ Serverless_Prese
 
 [Concurrency-Informed Orchestration for Serverless Functions](https://doi.org/10.1145/3676641.3716253); [DataFlower: Exploiting the Data-flow Paradigm for Serverless Workflow Orchestration](https://doi.org/10.1145/3623278.3624755); [FUSIONIZE++: Improving Serverless Application Performance Using Dynamic Task Inlining and Infrastructure Optimization](https://arxiv.org/abs/2311.04875)
 
-## Slide 28 — Adaptive Scheduling: Wait or Cold Start?
+## Slide 27 — Adaptive Scheduling: Wait or Cold Start?
 
 ### Ý nghĩa và mạch lập luận
 
@@ -1265,7 +1223,7 @@ English Notes theo các trạng thái được giữ lại từ Serverless_Prese
 
 [Concurrency-Informed Orchestration for Serverless Functions](https://doi.org/10.1145/3676641.3716253)
 
-## Slide 29 — Control Flow vs. Data Flow
+## Slide 28 — Control Flow vs. Data Flow
 
 ### Ý nghĩa và mạch lập luận
 
@@ -1296,7 +1254,7 @@ English Notes theo các trạng thái được giữ lại từ Serverless_Prese
 
 [DataFlower: Exploiting the Data-flow Paradigm for Serverless Workflow Orchestration](https://doi.org/10.1145/3623278.3624755)
 
-## Slide 30 — Data Locality vs. Load Balancing
+## Slide 29 — Data Locality vs. Load Balancing
 
 ### Ý nghĩa và mạch lập luận
 
@@ -1335,7 +1293,7 @@ English Notes theo các trạng thái được giữ lại từ Serverless_Prese
 
 [Towards High-Performance Transactional Stateful Serverless Workflows with Affinity-Aware Leasing](https://www.usenix.org/conference/atc25/presentation/zhao-jianjun); [DataFlower: Exploiting the Data-flow Paradigm for Serverless Workflow Orchestration](https://doi.org/10.1145/3623278.3624755)
 
-## Slide 31 — Adaptive Function Fusion
+## Slide 30 — Adaptive Function Fusion
 
 ### Ý nghĩa và mạch lập luận
 
@@ -1371,7 +1329,7 @@ English Notes theo các trạng thái được giữ lại từ Serverless_Prese
 
 [FUSIONIZE++: Improving Serverless Application Performance Using Dynamic Task Inlining and Infrastructure Optimization](https://arxiv.org/abs/2311.04875)
 
-## Slide 32 — Adapting Function Groups to Workload
+## Slide 31 — Adapting Function Groups to Workload
 
 ### Ý nghĩa và mạch lập luận
 
@@ -1397,7 +1355,7 @@ English Notes theo các trạng thái được giữ lại từ Serverless_Prese
 
 [AdaFuse: Adaptive Function Fusion for Dynamic Serverless Workflows](https://doi.org/10.1145/3859287); [FUSIONIZE++: Improving Serverless Application Performance Using Dynamic Task Inlining and Infrastructure Optimization](https://arxiv.org/abs/2311.04875)
 
-## Slide 33 — From Autoscaling to Intelligent Execution
+## Slide 32 — From Autoscaling to Intelligent Execution
 
 ### Ý nghĩa và mạch lập luận
 
@@ -1428,7 +1386,7 @@ English Notes theo các trạng thái được giữ lại từ Serverless_Prese
 
 [Cloud Programming Simplified: A Berkeley View on Serverless Computing](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2019/EECS-2019-3.html); [Serverless Computing: One Step Forward, Two Steps Back](https://www.vldb.org/cidrdb/2019/serverless-computing-one-step-forward-two-steps-back.html); [DataFlower: Exploiting the Data-flow Paradigm for Serverless Workflow Orchestration](https://doi.org/10.1145/3623278.3624755); [AdaFuse: Adaptive Function Fusion for Dynamic Serverless Workflows](https://doi.org/10.1145/3859287)
 
-## Slide 34 — Thank you for your listening
+## Slide 33 — Thank you for your listening
 
 ### Ý nghĩa và mạch lập luận
 

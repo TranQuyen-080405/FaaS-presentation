@@ -1,0 +1,537 @@
+[
+  {
+    "sourceIndex": 34,
+    "scene": {
+      "title": "Repeated S3 transfers",
+      "topic": "Rethinking Function Isolation",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 218,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 105,
+          "y": 140,
+          "w": 1230,
+          "h": 202,
+          "cls": "white",
+          "html": "Repeated S3 transfers",
+          "size": 76
+        },
+        {
+          "id": "iso-f0",
+          "x": 110,
+          "y": 485,
+          "w": 150,
+          "h": 120,
+          "cls": "fn",
+          "html": "F1",
+          "size": 58,
+          "delay": 0
+        },
+        {
+          "id": "iso-f1",
+          "x": 640,
+          "y": 485,
+          "w": 150,
+          "h": 120,
+          "cls": "fn",
+          "html": "F2",
+          "size": 58,
+          "delay": 0
+        },
+        {
+          "id": "iso-f2",
+          "x": 1170,
+          "y": 485,
+          "w": 150,
+          "h": 120,
+          "cls": "fn",
+          "html": "F3",
+          "size": 58,
+          "delay": 0
+        },
+        {
+          "id": "iso-store0",
+          "x": 330,
+          "y": 478,
+          "w": 150,
+          "h": 134,
+          "cls": "soft",
+          "html": "S3",
+          "size": 44,
+          "delay": 0
+        },
+        {
+          "id": "iso-e0",
+          "x": 260,
+          "y": 518,
+          "w": 65,
+          "h": 50,
+          "cls": "edge",
+          "html": "<svg viewBox=\"0 0 100 30\"><path d=\"M5 15H91m-12-10 12 10-12 10\"/><circle cx=\"8\" cy=\"15\" r=\"4\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "iso-e20",
+          "x": 480,
+          "y": 518,
+          "w": 130,
+          "h": 50,
+          "cls": "edge",
+          "html": "<svg viewBox=\"0 0 100 30\"><path d=\"M5 15H91m-12-10 12 10-12 10\"/><circle cx=\"8\" cy=\"15\" r=\"4\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "iso-store1",
+          "x": 860,
+          "y": 478,
+          "w": 150,
+          "h": 134,
+          "cls": "soft",
+          "html": "S3",
+          "size": 44,
+          "delay": 0
+        },
+        {
+          "id": "iso-e1",
+          "x": 790,
+          "y": 518,
+          "w": 65,
+          "h": 50,
+          "cls": "edge",
+          "html": "<svg viewBox=\"0 0 100 30\"><path d=\"M5 15H91m-12-10 12 10-12 10\"/><circle cx=\"8\" cy=\"15\" r=\"4\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "iso-e21",
+          "x": 1010,
+          "y": 518,
+          "w": 130,
+          "h": 50,
+          "cls": "edge",
+          "html": "<svg viewBox=\"0 0 100 30\"><path d=\"M5 15H91m-12-10 12 10-12 10\"/><circle cx=\"8\" cy=\"15\" r=\"4\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "caption",
+          "x": 100,
+          "y": 706,
+          "w": 1240,
+          "h": 33,
+          "cls": "muted",
+          "html": "Prime Video case · conceptual data path",
+          "size": 23
+        }
+      ],
+      "sources": [],
+      "compare": "isolation",
+      "context": ""
+    },
+    "note": "The final direction concerns how we organize functions.\n\nOne problem we face here is the need to repeatedly transfer data between components through S3.",
+    "paragraphs": [
+      1,
+      2
+    ]
+  },
+  {
+    "sourceIndex": 35,
+    "scene": {
+      "title": "Combine components",
+      "topic": "Rethinking Function Isolation",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 218,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 105,
+          "y": 140,
+          "w": 1230,
+          "h": 202,
+          "cls": "white",
+          "html": "Combine components",
+          "size": 76
+        },
+        {
+          "id": "iso-group",
+          "x": 270,
+          "y": 404,
+          "w": 900,
+          "h": 242,
+          "cls": "fusiongroup",
+          "html": "ONE PROCESSING COMPONENT",
+          "size": 24
+        },
+        {
+          "id": "iso-f0",
+          "x": 380,
+          "y": 485,
+          "w": 150,
+          "h": 120,
+          "cls": "fn",
+          "html": "F1",
+          "size": 58,
+          "delay": 0
+        },
+        {
+          "id": "iso-f1",
+          "x": 640,
+          "y": 485,
+          "w": 150,
+          "h": 120,
+          "cls": "fn",
+          "html": "F2",
+          "size": 58,
+          "delay": 0
+        },
+        {
+          "id": "iso-f2",
+          "x": 900,
+          "y": 485,
+          "w": 150,
+          "h": 120,
+          "cls": "fn",
+          "html": "F3",
+          "size": 58,
+          "delay": 0
+        },
+        {
+          "id": "iso-e0",
+          "x": 533,
+          "y": 518,
+          "w": 104,
+          "h": 50,
+          "cls": "edge",
+          "html": "<svg viewBox=\"0 0 100 30\"><path d=\"M5 15H91m-12-10 12 10-12 10\"/><circle cx=\"8\" cy=\"15\" r=\"4\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "iso-e1",
+          "x": 793,
+          "y": 518,
+          "w": 104,
+          "h": 50,
+          "cls": "edge",
+          "html": "<svg viewBox=\"0 0 100 30\"><path d=\"M5 15H91m-12-10 12 10-12 10\"/><circle cx=\"8\" cy=\"15\" r=\"4\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "caption",
+          "x": 100,
+          "y": 706,
+          "w": 1240,
+          "h": 33,
+          "cls": "muted",
+          "html": "Fewer transfers between components",
+          "size": 23
+        }
+      ],
+      "sources": [],
+      "compare": "isolation",
+      "context": ""
+    },
+    "note": "Eventually, they chose to combine the processing components.\n\nBut can we reduce communication overhead while still retaining the benefits of serverless?",
+    "paragraphs": [
+      3,
+      4
+    ]
+  },
+  {
+    "sourceIndex": 36,
+    "scene": {
+      "title": "AlloyStack",
+      "topic": "Rethinking Function Isolation",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": -36,
+          "y": 233,
+          "w": 620,
+          "h": 480,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title-bg",
+          "x": 590,
+          "y": 65,
+          "w": 850,
+          "h": 125,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title",
+          "x": 610,
+          "y": 73,
+          "w": 810,
+          "h": 109,
+          "cls": "white",
+          "html": "2025: AlloyStack",
+          "size": 46
+        },
+        {
+          "id": "paper-sub",
+          "x": 610,
+          "y": 202,
+          "w": 810,
+          "h": 50,
+          "cls": "dark",
+          "html": "EuroSys 2025",
+          "size": 32
+        },
+        {
+          "id": "paper-alloy",
+          "x": 70,
+          "y": 281,
+          "w": 535,
+          "h": 405,
+          "cls": "paper",
+          "html": "<img alt=\"Original research paper excerpt supplied by the presenter\" src=\"assets/part3-papers/alloy.webp\">",
+          "size": 0
+        },
+        {
+          "id": "paper-point",
+          "x": 655,
+          "y": 296,
+          "w": 690,
+          "h": 345,
+          "cls": "dark",
+          "html": "Shared address space<br><br>Memory protection",
+          "size": 58
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "<a href=\"https://doi.org/10.1145/3689031.3717490\" target=\"_blank\" rel=\"noopener\">[7] You et al. · EuroSys 2025 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "alloy"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    "note": "In 2025, AlloyStack introduced an interesting approach.",
+    "paragraphs": [
+      5
+    ]
+  },
+  {
+    "sourceIndex": 37,
+    "scene": {
+      "title": "Shared address space",
+      "topic": "Rethinking Function Isolation",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 218,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 105,
+          "y": 140,
+          "w": 1230,
+          "h": 202,
+          "cls": "white",
+          "html": "Shared address space",
+          "size": 76
+        },
+        {
+          "id": "iso-group",
+          "x": 270,
+          "y": 404,
+          "w": 900,
+          "h": 242,
+          "cls": "fusiongroup",
+          "html": "SHARED ADDRESS SPACE · MEMORY PROTECTION",
+          "size": 24
+        },
+        {
+          "id": "iso-f0",
+          "x": 380,
+          "y": 485,
+          "w": 150,
+          "h": 120,
+          "cls": "fn",
+          "html": "F1",
+          "size": 58,
+          "delay": 0
+        },
+        {
+          "id": "iso-f1",
+          "x": 640,
+          "y": 485,
+          "w": 150,
+          "h": 120,
+          "cls": "fn",
+          "html": "F2",
+          "size": 58,
+          "delay": 0
+        },
+        {
+          "id": "iso-f2",
+          "x": 900,
+          "y": 485,
+          "w": 150,
+          "h": 120,
+          "cls": "fn",
+          "html": "F3",
+          "size": 58,
+          "delay": 0
+        },
+        {
+          "id": "iso-e0",
+          "x": 533,
+          "y": 518,
+          "w": 104,
+          "h": 50,
+          "cls": "edge",
+          "html": "<svg viewBox=\"0 0 100 30\"><path d=\"M5 15H91m-12-10 12 10-12 10\"/><circle cx=\"8\" cy=\"15\" r=\"4\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "iso-e1",
+          "x": 793,
+          "y": 518,
+          "w": 104,
+          "h": 50,
+          "cls": "edge",
+          "html": "<svg viewBox=\"0 0 100 30\"><path d=\"M5 15H91m-12-10 12 10-12 10\"/><circle cx=\"8\" cy=\"15\" r=\"4\"/></svg>",
+          "size": 0
+        },
+        {
+          "id": "caption",
+          "x": 100,
+          "y": 706,
+          "w": 1240,
+          "h": 33,
+          "cls": "muted",
+          "html": "Logical separation ≠ separate address spaces",
+          "size": 23
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "Conceptual workflow · <a href=\"https://doi.org/10.1145/3689031.3717490\" target=\"_blank\" rel=\"noopener\">[7] You et al. · EuroSys 2025 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "alloy"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    "note": "Instead of running functions in the same workflow in completely separate address spaces, AlloyStack allows them to share an address space while using memory protection mechanisms.",
+    "paragraphs": [
+      6
+    ]
+  },
+  {
+    "sourceIndex": 38,
+    "scene": {
+      "title": "Workflow speedup",
+      "topic": "Rethinking Function Isolation",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 270,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 110,
+          "y": 142,
+          "w": 1220,
+          "h": 250,
+          "cls": "white",
+          "html": "Workflow speedup",
+          "size": 88
+        },
+        {
+          "id": "speed",
+          "x": 140,
+          "y": 418,
+          "w": 1160,
+          "h": 166,
+          "cls": "blueText",
+          "html": "78.3×",
+          "size": 150
+        },
+        {
+          "id": "speed-caption",
+          "x": 140,
+          "y": 588,
+          "w": 1160,
+          "h": 72,
+          "cls": "dark",
+          "html": "Up to · tested workflows",
+          "size": 48
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "<a href=\"https://doi.org/10.1145/3689031.3717490\" target=\"_blank\" rel=\"noopener\">[7] You et al. · EuroSys 2025 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "alloy"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    "note": "In some of the tested workflows, the system achieved a speedup of up to 78.3 times.\n\nThis opens up another direction: functions do not necessarily need separate execution environments just because they are defined as separate functions.",
+    "paragraphs": [
+      7,
+      8
+    ]
+  }
+]

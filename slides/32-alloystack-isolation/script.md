@@ -6,7 +6,7 @@ Tách ranh giới logic giữa các function khỏi yêu cầu phải dùng nh�
 
 ### Nội dung trên slide
 
-- Repeated S3 transfers
+- Repeated external storage transfers
 - Combine components
 - AlloyStack
 - Shared address space
@@ -16,7 +16,7 @@ Tách ranh giới logic giữa các function khỏi yêu cầu phải dùng nh�
 
 The final direction concerns how we organize functions.
 
-One problem we face here is the need to repeatedly transfer data between components through S3.
+One problem we face here is the need to repeatedly transfer data between components through external storage.
 
 Eventually, they chose to combine the processing components.
 
@@ -32,7 +32,7 @@ This opens up another direction: functions do not necessarily need separate exec
 
 ### Điều khiển diagram và figure
 
-Khi vào slide — trạng thái nguồn 35: Repeated S3 transfers. English Notes: đoạn 1, 2.
+Khi vào slide — trạng thái nguồn 35: Repeated external storage transfers. English Notes: đoạn 1, 2.
 
 Bấm 1 — trạng thái nguồn 36: Combine components. English Notes: đoạn 3, 4.
 

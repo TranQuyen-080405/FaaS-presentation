@@ -1,8 +1,8 @@
 # Serverless Functions: From Concept to Reality
 
-Bản offline Reveal.js gồm **1 slide giới thiệu nhóm + 1 roadmap + 3 slide mở đầu part + 28 slide nội dung + 1 slide Thank you for your listening** theo ba phần: 7 slide Understanding Serverless Computing, 6 slide Cost Analysis & Architectural Trade-offs, 15 slide Future Directions & Open Research Problems.
+Bản offline Reveal.js gồm **1 slide giới thiệu nhóm + 1 roadmap + 3 slide mở đầu part + 27 slide nội dung + 1 slide Thank you for your listening** theo ba phần: 7 slide Understanding Serverless Computing, 6 slide Cost Analysis & Architectural Trade-offs, 14 slide Future Directions & Open Research Problems.
 
-Mở [index.html](index.html) bằng Edge/Chrome. Right/Space/PageDown hiện ý tiếp theo, Left/PageUp lùi. N mở speaker notes, F bật fullscreen. Print / PDF mở bản in đủ 34 trang.
+Mở [index.html](index.html) bằng Edge/Chrome. Right/Space/PageDown hiện ý tiếp theo, Left/PageUp lùi. N mở speaker notes, F bật fullscreen. Print / PDF mở bản in đủ 33 trang.
 
 [slides/manifest.json](slides/manifest.json) xác định thứ tự. [slides/content-map.json](slides/content-map.json) ánh xạ slide đang dùng sang các mục nội dung gốc.
 
@@ -10,23 +10,23 @@ Mỗi thư mục mới có slide.html, script.md, content.md, animation.json, st
 
 Sau chỉnh sửa, chạy python build.py rồi python build.py --check. index.html và script.md ở gốc là bản tổng hợp tự sinh. Chỉnh file nguồn trong slides/.
 
-## Deploy static site
+## Deploy HTML trực tiếp lên Render Static Site
 
-Chạy lệnh sau để tạo thư mục chứa các file cần publish:
+Render phục vụ trực tiếp `index.html` và các tài nguyên trong repository. Trong màn hình tạo Static Site, nhập:
 
-```sh
-python build.py --dist
-```
+- **Name:** `faas-presentation` hoặc tên còn trống khác.
+- **Project / Environment:** để trống.
+- **Branch:** `main`.
+- **Root Directory:** để trống vì `index.html` nằm ở gốc repository.
+- **Build Command:** `echo "Static HTML ready"`.
+- **Publish Directory:** `./`.
+- **Environment Variables:** để trống.
 
-Trong trang cấu hình deploy, nhập:
+Commit và push các file lên GitHub, sau đó bấm **Deploy Static Site**. Lệnh `echo` chỉ in thông báo; Render phục vụ HTML có sẵn, không cần chạy Python, Node.js hay server.
 
-- **Build command:** `python build.py --dist`
-- **Publish directory / Output directory:** `dist`
-- **Root directory:** để trống nếu repository này là thư mục gốc của site.
+Khi chỉnh các file nguồn trong `slides/` hoặc `shared/`, chạy `python build.py` trên máy rồi commit và push `index.html`, `script.md` cùng các file nguồn đã sửa để cập nhật site.
 
-`dist/` chứa `index.html`, CSS, JavaScript, hình ảnh và Reveal.js; không cần Node.js hay `npm install`. Thư mục này được tạo lại mỗi lần build và được bỏ qua trong Git. Nếu dịch vụ chỉ nhận upload, chạy lệnh build trên máy rồi upload nội dung của `dist/`.
-
-Xem thử bản deploy trên máy bằng `python -m http.server 8000 --directory dist`, sau đó mở `http://localhost:8000`.
+Xem thử trên máy bằng cách mở `index.html`, hoặc chạy `python -m http.server 8000` tại thư mục gốc rồi mở `http://localhost:8000`.
 
 Các duration là gợi ý diễn tập. Bản đầy đủ không mặc định bằng 15 phút. [Bản gộp 15 phút](../docs/presentation-content/BAN_GOP_15_PHUT.md).
 
@@ -51,8 +51,10 @@ Toàn bộ chữ hiển thị trên slide dùng tiếng Anh. Part 1–2 giữ l�
 Slide 17 gộp fee/rounding và cold-start billing: hiện fee/rounding trước, bấm một lần thu nhỏ sang trái và thêm cold-start billing bên phải.
 
 
-Roadmap ở trang 2 tóm tắt ba phần, hiện đủ trong một khung hình. Trang 34 là Thank you for your listening. Số trang tiếp tục tính theo slide, không theo animation.
+Roadmap ở trang 2 tóm tắt ba phần, hiện đủ trong một khung hình. Trang 33 là Thank you for your listening. Số trang tiếp tục tính theo slide, không theo animation.
 
-Part 3 giữ trang mở đầu ở trang 18, sau đó là 15 slide nội dung từ trang 19–33 với 53 trạng thái animation. Trang 21 cũ (From Stateless Functions to Data Locality) được bỏ. Các trang 28, 29, 31, 32 chỉ giữ diagram và ý tưởng nghiên cứu; bỏ phần giới thiệu/kết quả của CIDRE, DataFlower, FUSIONIZE++ và AdaFuse. Nguồn tham khảo vẫn đặt ở chân slide.
+Part 3 giữ trang mở đầu ở trang 18, sau đó là 14 slide nội dung từ trang 19–32 với 48 trạng thái animation. Trang 21 cũ (From Stateless Functions to Data Locality) được bỏ. Các trang 27, 28, 30, 31 chỉ giữ diagram và ý tưởng nghiên cứu; bỏ phần giới thiệu/kết quả của CIDRE, DataFlower, FUSIONIZE++ và AdaFuse. Nguồn tham khảo vẫn đặt ở chân slide.
 
 Notes hiện theo đúng trạng thái đang xem. Hai đoạn dẫn nhắc bài báo đã được chỉnh trong tiếng Anh để khớp nội dung còn lại; các notes được giữ khác không đổi. Bấm N xem notes; C so sánh; R phát lại; A bật/tắt chuyển động. Quyết định biên tập nằm ở qa/part3-exact/editorial.json.
+
+Đã bỏ toàn bộ trang Torpor (trang 25 trước chỉnh sửa), gồm các trạng thái và notes của trang đó.

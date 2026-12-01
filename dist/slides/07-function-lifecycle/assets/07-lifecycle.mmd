@@ -1,0 +1,3 @@
+flowchart LR
+ I["Initialization / cold start"] --> E["Request execution"] --> K["Keep-alive"] --> S["Shutdown"]
+ K -->|Request mới, environment được reuse| E

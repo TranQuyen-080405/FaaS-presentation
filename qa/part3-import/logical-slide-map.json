@@ -105,14 +105,14 @@
       11,
       12,
       13,
-      14,
       15
     ],
     "page": 21,
-    "reveal_stages": 5,
+    "reveal_stages": 4,
     "notes_language": "en",
     "notes_fidelity": "verbatim",
-    "animation_fidelity": "original keyed scenes and timing"
+    "animation_fidelity": "original keyed scenes and timing",
+    "editorial_scope": "Higher throughput comparison with Boki/Beldi omitted by user request."
   },
   {
     "folder": "28-specialized-orchestration",
@@ -224,41 +224,6 @@
     "animation_fidelity": "original keyed scenes and timing"
   },
   {
-    "folder": "31-torpor-gpu-sharing",
-    "section": "part3-07",
-    "part": 3,
-    "role": "content",
-    "title": "Torpor: Share GPUs Across Models",
-    "sources": "[Torpor: GPU-Enabled Serverless Computing for Low-Latency, Resource-Efficient Inference](https://www.usenix.org/conference/atc25/presentation/yu)",
-    "references": [
-      {
-        "title": "Torpor: GPU-Enabled Serverless Computing for Low-Latency, Resource-Efficient Inference",
-        "url": "https://www.usenix.org/conference/atc25/presentation/yu",
-        "year": 2025
-      }
-    ],
-    "assets": [
-      "original-scenes.json"
-    ],
-    "source_images": [
-      "assets/part3-papers/tor.webp"
-    ],
-    "source_file": "Serverless_Presentation_part3.html",
-    "source_sha256": "3cedb824bb5398987935ae5b1ee399ebcdb00053627ac16270c02ba242850edd",
-    "source_scene_indices": [
-      29,
-      30,
-      31,
-      32,
-      33
-    ],
-    "page": 25,
-    "reveal_stages": 5,
-    "notes_language": "en",
-    "notes_fidelity": "verbatim",
-    "animation_fidelity": "original keyed scenes and timing"
-  },
-  {
     "folder": "32-alloystack-isolation",
     "section": "part3-08",
     "part": 3,
@@ -287,10 +252,10 @@
       37,
       38
     ],
-    "page": 26,
+    "page": 25,
     "reveal_stages": 5,
     "notes_language": "en",
-    "notes_fidelity": "verbatim",
+    "notes_fidelity": "Source English Notes with user-requested external storage terminology.",
     "animation_fidelity": "original keyed scenes and timing"
   },
   {
@@ -330,7 +295,7 @@
     "source_scene_indices": [
       39
     ],
-    "page": 27,
+    "page": 26,
     "reveal_stages": 1,
     "notes_language": "en",
     "notes_fidelity": "verbatim",
@@ -365,7 +330,7 @@
       45,
       46
     ],
-    "page": 28,
+    "page": 27,
     "reveal_stages": 5,
     "notes_language": "en",
     "notes_fidelity": "verbatim",
@@ -398,7 +363,7 @@
       47,
       48
     ],
-    "page": 29,
+    "page": 28,
     "reveal_stages": 2,
     "notes_language": "en",
     "notes_fidelity": "edited to omit paper discussion",
@@ -439,7 +404,7 @@
       52,
       53
     ],
-    "page": 30,
+    "page": 29,
     "reveal_stages": 4,
     "notes_language": "en",
     "notes_fidelity": "verbatim",
@@ -472,7 +437,7 @@
       55,
       58
     ],
-    "page": 31,
+    "page": 30,
     "reveal_stages": 3,
     "notes_language": "en",
     "notes_fidelity": "verbatim",
@@ -510,7 +475,7 @@
     "source_scene_indices": [
       60
     ],
-    "page": 32,
+    "page": 31,
     "reveal_stages": 1,
     "notes_language": "en",
     "notes_fidelity": "edited to omit paper discussion",
@@ -562,7 +527,7 @@
       62,
       63
     ],
-    "page": 33,
+    "page": 32,
     "reveal_stages": 2,
     "notes_language": "en",
     "notes_fidelity": "verbatim",

@@ -1,4 +1,4 @@
-# Nguồn hình của bản 34 slide
+# Nguồn hình của bản 33 slide
 
 Mỗi thư mục slide có content.md, script.md và assets/. Các hình PNG nguồn được giữ nguyên. Các sơ đồ tổng quan part là bản tóm tắt các nội dung trong project. Biểu đồ billable resources thể hiện các hệ số mean trong [Demystifying Serverless Costs on Public Platforms: Bridging Billing, Architecture, and OS Scheduling](https://dl.acm.org/doi/10.1145/3767295.3769374) §2.3; Figure 2–3 gốc vẫn được giữ trong assets.
 
@@ -168,60 +168,54 @@ Giữ trang mở đầu Part 3: tiêu đề bên trái và diagram nhỏ bên ph
 
 [ServerlessLLM: Low-Latency Serverless Inference for Large Language Models](https://www.usenix.org/conference/osdi24/presentation/fu)
 
-## Slide 25. Torpor: Share GPUs Across Models
-
-[Dữ liệu diagram và các trạng thái](slides/31-torpor-gpu-sharing/assets/original-scenes.json).
-
-[Torpor: GPU-Enabled Serverless Computing for Low-Latency, Resource-Efficient Inference](https://www.usenix.org/conference/atc25/presentation/yu)
-
-## Slide 26. Rethinking Function Isolation
+## Slide 25. Rethinking Function Isolation
 
 [Dữ liệu diagram và các trạng thái](slides/32-alloystack-isolation/assets/original-scenes.json).
 
 [AlloyStack: A Library Operating System for Serverless Workflow Applications](https://doi.org/10.1145/3689031.3717490)
 
-## Slide 27. Three Levels of Research
+## Slide 26. Three Levels of Research
 
 [Dữ liệu diagram và các trạng thái](slides/33-research-levels/assets/original-scenes.json).
 
 [Concurrency-Informed Orchestration for Serverless Functions](https://doi.org/10.1145/3676641.3716253); [DataFlower: Exploiting the Data-flow Paradigm for Serverless Workflow Orchestration](https://doi.org/10.1145/3623278.3624755); [FUSIONIZE++: Improving Serverless Application Performance Using Dynamic Task Inlining and Infrastructure Optimization](https://arxiv.org/abs/2311.04875)
 
-## Slide 28. Adaptive Scheduling: Wait or Cold Start?
+## Slide 27. Adaptive Scheduling: Wait or Cold Start?
 
 [Dữ liệu diagram và các trạng thái](slides/34-cidre-scheduling/assets/original-scenes.json).
 
 [Concurrency-Informed Orchestration for Serverless Functions](https://doi.org/10.1145/3676641.3716253)
 
-## Slide 29. Control Flow vs. Data Flow
+## Slide 28. Control Flow vs. Data Flow
 
 [Dữ liệu diagram và các trạng thái](slides/35-dataflower-orchestration/assets/original-scenes.json).
 
 [DataFlower: Exploiting the Data-flow Paradigm for Serverless Workflow Orchestration](https://doi.org/10.1145/3623278.3624755)
 
-## Slide 30. Data Locality vs. Load Balancing
+## Slide 29. Data Locality vs. Load Balancing
 
 [Dữ liệu diagram và các trạng thái](slides/36-locality-load-balancing/assets/original-scenes.json).
 
 [Towards High-Performance Transactional Stateful Serverless Workflows with Affinity-Aware Leasing](https://www.usenix.org/conference/atc25/presentation/zhao-jianjun); [DataFlower: Exploiting the Data-flow Paradigm for Serverless Workflow Orchestration](https://doi.org/10.1145/3623278.3624755)
 
-## Slide 31. Adaptive Function Fusion
+## Slide 30. Adaptive Function Fusion
 
 [Dữ liệu diagram và các trạng thái](slides/37-selective-function-fusion/assets/original-scenes.json).
 
 [FUSIONIZE++: Improving Serverless Application Performance Using Dynamic Task Inlining and Infrastructure Optimization](https://arxiv.org/abs/2311.04875)
 
-## Slide 32. Adapting Function Groups to Workload
+## Slide 31. Adapting Function Groups to Workload
 
 [Dữ liệu diagram và các trạng thái](slides/38-adafuse-adaptation/assets/original-scenes.json).
 
 [AdaFuse: Adaptive Function Fusion for Dynamic Serverless Workflows](https://doi.org/10.1145/3859287); [FUSIONIZE++: Improving Serverless Application Performance Using Dynamic Task Inlining and Infrastructure Optimization](https://arxiv.org/abs/2311.04875)
 
-## Slide 33. From Autoscaling to Intelligent Execution
+## Slide 32. From Autoscaling to Intelligent Execution
 
 [Dữ liệu diagram và các trạng thái](slides/39-intelligent-execution/assets/original-scenes.json).
 
 [Cloud Programming Simplified: A Berkeley View on Serverless Computing](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2019/EECS-2019-3.html); [Serverless Computing: One Step Forward, Two Steps Back](https://www.vldb.org/cidrdb/2019/serverless-computing-one-step-forward-two-steps-back.html); [DataFlower: Exploiting the Data-flow Paradigm for Serverless Workflow Orchestration](https://doi.org/10.1145/3623278.3624755); [AdaFuse: Adaptive Function Fusion for Dynamic Serverless Workflows](https://doi.org/10.1145/3859287)
 
-## Slide 34. Thank you for your listening
+## Slide 33. Thank you for your listening
 
 Trang cảm ơn kết thúc bài trình bày.

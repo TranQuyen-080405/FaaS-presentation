@@ -1,0 +1,48 @@
+
+/* Diagram reveals and sustained reading cues. Measured geometry is unchanged. */
+:root{--diagram-enter-duration:480ms;--diagram-step-duration:360ms}
+.topic-slide .topic-body{grid-template-rows:360px 80px}
+.topic-slide .topic-visual{height:360px}
+.topic-slide .topic-points{grid-auto-rows:auto;align-content:start;font-size:22px;line-height:29px}
+.topic-slide .topic-points li{min-height:52px}
+.topic-slide .split-body .topic-points{font-size:23px;line-height:32px}
+.topic-slide .split-body .topic-points li{margin:22px 0}
+.topic-slide .cdf-panel figcaption{display:none}
+.topic-slide.present> .slide-inner>header{animation:slide-heading-enter 380ms ease-out both}
+.topic-slide.present .topic-visual,.topic-slide.present .split-body{animation:diagram-enter var(--diagram-enter-duration) ease-out both}
+.topic-slide .diagram-unit.fragment{opacity:0;transform:translateY(8px);transform-box:fill-box;transition:opacity var(--diagram-step-duration) ease,transform var(--diagram-step-duration) ease}
+.topic-slide .diagram-unit.fragment.visible{opacity:1;transform:none}
+.topic-slide .diagram-edge.fragment,.topic-slide .diagram-label.fragment,.topic-slide .chart-series.fragment,.topic-slide .figure-panel.fragment{transform:none;transition:opacity var(--diagram-step-duration) ease}
+.topic-slide[data-visual-kind="chart"] .diagram-unit.fragment{transform:none}
+.topic-slide .diagram-unit:not(.fragment).is-muted{opacity:.84}
+.topic-slide .diagram-unit.fragment.visible.is-muted{opacity:.84}
+.topic-slide:not([data-visual-kind="chart"]) .diagram-unit.is-active>.diagram-shape{stroke-width:3}
+.topic-slide .reading-outline{fill:none;stroke:var(--compute);stroke-width:2.5;pointer-events:none}
+.topic-slide .figure-reading-outline{fill:none;stroke:var(--compute);stroke-width:3;pointer-events:none}
+.motion-enabled section.present .hold-active{animation-duration:var(--hold-duration,6500ms);animation-delay:var(--hold-delay,0ms);animation-timing-function:ease-in-out;animation-iteration-count:infinite}
+.motion-enabled section.present .hold-kind-outline,.motion-enabled section.present .hold-kind-frame{animation-name:hold-outline}
+.motion-enabled section.present .hold-kind-request{animation-name:hold-request}
+.motion-enabled section.present .hold-kind-table{animation-name:hold-table}
+.motion-enabled section.present .hold-kind-curve{animation-name:hold-curve}
+.motion-enabled section.present .hold-kind-quota{animation-name:hold-quota}
+.topic-slide .figure-column.is-active{background:var(--compute-fill)}
+.topic-slide .diagram-edge{stroke-linejoin:round}
+.topic-slide .metric-highlight.fragment{transition:opacity var(--diagram-step-duration) ease}
+@keyframes slide-heading-enter{from{opacity:.3;transform:translateY(4px)}to{opacity:1;transform:none}}
+@keyframes diagram-enter{from{opacity:.15;transform:translateY(7px)}to{opacity:1;transform:none}}
+@keyframes hold-outline{0%,100%{stroke-opacity:.55}45%{stroke-opacity:1}}
+@keyframes hold-request{0%,100%{stroke-opacity:.45;stroke-width:2}40%{stroke-opacity:1;stroke-width:3.5}}
+@keyframes hold-table{0%,100%{background-color:transparent}40%{background-color:#eef3ff}}
+@keyframes hold-curve{0%,100%{stroke-opacity:.76}45%{stroke-opacity:1}}
+@keyframes hold-quota{0%,100%{stroke-opacity:.35}45%{stroke-opacity:1}}
+@media(prefers-reduced-motion:reduce){
+ .topic-slide .fragment,.topic-slide.present header,.topic-slide.present .topic-visual,.topic-slide.present .split-body,.hold-active{animation:none!important;transition:none!important;transform:none!important}
+}
+@media print{
+ .topic-slide .fragment{opacity:1!important;visibility:visible!important;transform:none!important}
+ .topic-slide .diagram-unit,.topic-slide .figure-panel,.topic-slide .figure-column{opacity:1!important}
+ .topic-slide header,.topic-slide .topic-visual,.topic-slide .split-body,.hold-active{animation:none!important;transition:none!important;transform:none!important}
+ .motion-packet,.reading-outline,.figure-reading-outline{display:none!important}
+}
+html.print-pdf .fragment{opacity:1!important;visibility:visible!important;transform:none!important}
+html.print-pdf .hold-active,html.print-pdf .topic-visual,html.print-pdf .split-body{animation:none!important}

@@ -1,0 +1,261 @@
+[
+  {
+    "sourceIndex": 47,
+    "scene": {
+      "title": "Control-flow",
+      "topic": "Data-centric Workflow Orchestration",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 218,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 105,
+          "y": 140,
+          "w": 1230,
+          "h": 202,
+          "cls": "white",
+          "html": "Workflow orchestration",
+          "size": 80
+        },
+        {
+          "id": "mode",
+          "x": 90,
+          "y": 375,
+          "w": 1260,
+          "h": 60,
+          "cls": "blueText",
+          "html": "Control-flow",
+          "size": 54
+        },
+        {
+          "id": "label0",
+          "x": 90,
+          "y": 470,
+          "w": 250,
+          "h": 58,
+          "cls": "dark",
+          "html": "Function 1",
+          "size": 37
+        },
+        {
+          "id": "time-track0",
+          "x": 370,
+          "y": 484,
+          "w": 890,
+          "h": 38,
+          "cls": "bartrack",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "label1",
+          "x": 90,
+          "y": 570,
+          "w": 250,
+          "h": 58,
+          "cls": "dark",
+          "html": "Function 2",
+          "size": 37
+        },
+        {
+          "id": "time-track1",
+          "x": 370,
+          "y": 584,
+          "w": 890,
+          "h": 38,
+          "cls": "bartrack",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "time-first",
+          "x": 370,
+          "y": 484,
+          "w": 471.70000000000005,
+          "h": 38,
+          "cls": "timebar",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "time-second",
+          "x": 841.7,
+          "y": 584,
+          "w": 382.7,
+          "h": 38,
+          "cls": "timebar",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "time-note",
+          "x": 100,
+          "y": 675,
+          "w": 1240,
+          "h": 49,
+          "cls": "dark",
+          "html": "Start after predecessor completes",
+          "size": 39
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "Conceptual timeline · <a href=\"https://doi.org/10.1145/3623278.3624755\" target=\"_blank\" rel=\"noopener\">[9] Li et al. · ASPLOS ’23 Vol. 4 (published 2024) ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "df"
+      ],
+      "compare": "dataflow",
+      "context": ""
+    },
+    "note": "Next, let's return to the problem of moving data between functions.\n\nInstead of relying primarily on control flow, we can orchestrate a workflow based on the data flow itself.",
+    "paragraphs": [
+      1,
+      2
+    ]
+  },
+  {
+    "sourceIndex": 48,
+    "scene": {
+      "title": "Data-flow",
+      "topic": "Data-centric Workflow Orchestration",
+      "part": "PART 7",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 218,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 105,
+          "y": 140,
+          "w": 1230,
+          "h": 202,
+          "cls": "white",
+          "html": "Workflow orchestration",
+          "size": 80
+        },
+        {
+          "id": "mode",
+          "x": 90,
+          "y": 375,
+          "w": 1260,
+          "h": 60,
+          "cls": "blueText",
+          "html": "Data-flow",
+          "size": 54
+        },
+        {
+          "id": "label0",
+          "x": 90,
+          "y": 470,
+          "w": 250,
+          "h": 58,
+          "cls": "dark",
+          "html": "Function 1",
+          "size": 37
+        },
+        {
+          "id": "time-track0",
+          "x": 370,
+          "y": 484,
+          "w": 890,
+          "h": 38,
+          "cls": "bartrack",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "label1",
+          "x": 90,
+          "y": 570,
+          "w": 250,
+          "h": 58,
+          "cls": "dark",
+          "html": "Function 2",
+          "size": 37
+        },
+        {
+          "id": "time-track1",
+          "x": 370,
+          "y": 584,
+          "w": 890,
+          "h": 38,
+          "cls": "bartrack",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "time-first",
+          "x": 370,
+          "y": 484,
+          "w": 471.70000000000005,
+          "h": 38,
+          "cls": "timebar",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "time-second",
+          "x": 592.5,
+          "y": 584,
+          "w": 382.7,
+          "h": 38,
+          "cls": "timebar",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "time-note",
+          "x": 100,
+          "y": 675,
+          "w": 1240,
+          "h": 49,
+          "cls": "dark",
+          "html": "Start when required data is ready",
+          "size": 39
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "Conceptual timeline · <a href=\"https://doi.org/10.1145/3623278.3624755\" target=\"_blank\" rel=\"noopener\">[9] Li et al. · ASPLOS ’23 Vol. 4 (published 2024) ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "df"
+      ],
+      "compare": "dataflow",
+      "context": ""
+    },
+    "note": "In suitable cases, the next function can begin processing as soon as its required data is ready, without waiting for the entire data transfer to finish.",
+    "paragraphs": [
+      3
+    ]
+  }
+]

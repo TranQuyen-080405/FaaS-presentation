@@ -15,4 +15,6 @@ Slide Billing Overheads gộp fee/rounding và cold-start billing: hiện phần
 
 Part 3 giữ slide mở đầu và các trạng thái nguồn còn lại sau chỉnh sửa nội dung theo yêu cầu. Số trang chỉ tăng khi đổi slide chủ đề. C: so sánh; R: phát lại; A: bật/tắt chuyển động.
 
-Part 3 giữ trang mở đầu và 53 trạng thái trong 15 slide nội dung. Trang 21 cũ được bỏ; các trang 28, 29, 31, 32 tập trung vào diagram và ý tưởng nghiên cứu, bỏ phần giới thiệu/kết quả thực nghiệm của các bài báo.
+Part 3 giữ trang mở đầu và 48 trạng thái trong 14 slide nội dung. Trang 21 cũ được bỏ; các trang 27, 28, 30, 31 tập trung vào diagram và ý tưởng nghiên cứu, bỏ phần giới thiệu/kết quả thực nghiệm của các bài báo.
+
+Đã bỏ toàn bộ trang Torpor (trang 25 trước chỉnh sửa), gồm các trạng thái và notes của trang đó.

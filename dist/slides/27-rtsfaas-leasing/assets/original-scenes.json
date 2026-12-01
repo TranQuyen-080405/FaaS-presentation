@@ -1,0 +1,440 @@
+[
+  {
+    "sourceIndex": 11,
+    "scene": {
+      "title": "RTSFaaS",
+      "topic": "Stateful & Data-centric Serverless",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": -36,
+          "y": 233,
+          "w": 620,
+          "h": 480,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title-bg",
+          "x": 590,
+          "y": 65,
+          "w": 850,
+          "h": 125,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title",
+          "x": 610,
+          "y": 73,
+          "w": 810,
+          "h": 109,
+          "cls": "white",
+          "html": "2025: RTSFaaS<br>New approach",
+          "size": 46
+        },
+        {
+          "id": "paper-sub",
+          "x": 610,
+          "y": 202,
+          "w": 810,
+          "h": 50,
+          "cls": "dark",
+          "html": "Affinity-aware leasing · RDMA",
+          "size": 32
+        },
+        {
+          "id": "paper-rt",
+          "x": 70,
+          "y": 281,
+          "w": 535,
+          "h": 405,
+          "cls": "paper",
+          "html": "<img alt=\"Original research paper excerpt supplied by the presenter\" src=\"assets/part3-papers/rt.png\">",
+          "size": 0
+        },
+        {
+          "id": "paper-point",
+          "x": 655,
+          "y": 296,
+          "w": 690,
+          "h": 345,
+          "cls": "dark",
+          "html": "Worker-local cache<br><br>Two key mechanisms",
+          "size": 58
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "<a href=\"https://www.usenix.org/conference/atc25/presentation/zhao-jianjun\" target=\"_blank\" rel=\"noopener\">[3] Zhao et al. · USENIX ATC 2025 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "rt"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    "note": "In 2025, a paper on RTSFaaS introduced a different approach.\n\nThe researchers take advantage of caches on workers using two mechanisms: RDMA and affinity-aware leasing.",
+    "paragraphs": [
+      1,
+      2
+    ]
+  },
+  {
+    "sourceIndex": 12,
+    "scene": {
+      "title": "RDMA",
+      "topic": "Stateful & Data-centric Serverless",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": -35,
+          "y": 278,
+          "w": 625,
+          "h": 429,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "mechanism",
+          "x": 20,
+          "y": 294,
+          "w": 550,
+          "h": 394,
+          "cls": "white",
+          "html": "Remote<br>Direct<br>Memory<br>Access",
+          "size": 78
+        },
+        {
+          "id": "paper-title-bg",
+          "x": 820,
+          "y": 65,
+          "w": 620,
+          "h": 125,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title",
+          "x": 835,
+          "y": 73,
+          "w": 590,
+          "h": 109,
+          "cls": "white",
+          "html": "2025: RTSFaaS<br>New approach",
+          "size": 47
+        },
+        {
+          "id": "paper-sub",
+          "x": 775,
+          "y": 203,
+          "w": 645,
+          "h": 47,
+          "cls": "dark",
+          "html": "Affinity-aware leasing · RDMA",
+          "size": 31
+        },
+        {
+          "id": "rdma-desc",
+          "x": 650,
+          "y": 275,
+          "w": 730,
+          "h": 125,
+          "cls": "dark",
+          "html": "Direct memory-to-memory access",
+          "size": 48
+        },
+        {
+          "id": "mem0",
+          "x": 680,
+          "y": 465,
+          "w": 250,
+          "h": 138,
+          "cls": "soft",
+          "html": "RAM A",
+          "size": 42,
+          "delay": 0
+        },
+        {
+          "id": "mem1",
+          "x": 1120,
+          "y": 465,
+          "w": 250,
+          "h": 138,
+          "cls": "soft",
+          "html": "RAM B",
+          "size": 42,
+          "delay": 0
+        },
+        {
+          "id": "rdma-link",
+          "x": 932,
+          "y": 500,
+          "w": 185,
+          "h": 65,
+          "cls": "arrow-svg",
+          "html": "<svg viewBox=\"0 0 300 70\" preserveAspectRatio=\"none\"><path d=\"M12 35H285M285 35l-20 -14M285 35l-20 14\"/><circle r=\"6\" cy=\"35\"><animate attributeName=\"cx\" values=\"12;285\" dur=\"1.7s\" repeatCount=\"indefinite\"/></circle></svg>",
+          "size": 0
+        },
+        {
+          "id": "rdma-note",
+          "x": 640,
+          "y": 625,
+          "w": 755,
+          "h": 58,
+          "cls": "blueText",
+          "html": "Bypasses remote CPU / OS data path",
+          "size": 30
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "Mechanism · conceptual diagram · <a href=\"https://www.usenix.org/conference/atc25/presentation/zhao-jianjun\" target=\"_blank\" rel=\"noopener\">[3] Zhao et al. · USENIX ATC 2025 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "rt"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    "note": "First, RDMA, or Remote Direct Memory Access.\n\nRDMA allows computer A to read from or write directly to the RAM of computer B over a network.\n\nIts advantage is that the data transfer bypasses the remote CPU and operating system's normal data path, allowing direct access to the remote machine's memory.",
+    "paragraphs": [
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "sourceIndex": 13,
+    "scene": {
+      "title": "Affinity-aware leasing",
+      "topic": "Stateful & Data-centric Serverless",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": -35,
+          "y": 278,
+          "w": 625,
+          "h": 429,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "mechanism",
+          "x": 20,
+          "y": 294,
+          "w": 550,
+          "h": 394,
+          "cls": "white",
+          "html": "Affinity-<br>aware<br>leasing",
+          "size": 78
+        },
+        {
+          "id": "paper-title-bg",
+          "x": 820,
+          "y": 65,
+          "w": 620,
+          "h": 125,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "paper-title",
+          "x": 835,
+          "y": 73,
+          "w": 590,
+          "h": 109,
+          "cls": "white",
+          "html": "2025: RTSFaaS<br>New approach",
+          "size": 47
+        },
+        {
+          "id": "paper-sub",
+          "x": 775,
+          "y": 203,
+          "w": 645,
+          "h": 47,
+          "cls": "dark",
+          "html": "Affinity-aware leasing · RDMA",
+          "size": 31
+        },
+        {
+          "id": "aff-desc",
+          "x": 644,
+          "y": 277,
+          "w": 730,
+          "h": 115,
+          "cls": "dark",
+          "html": "Scheduling meets<br>data locality",
+          "size": 48
+        },
+        {
+          "id": "nodeA",
+          "x": 660,
+          "y": 465,
+          "w": 265,
+          "h": 150,
+          "cls": "tile",
+          "html": "<strong>Worker 1</strong><small>Cache A · lease</small>",
+          "size": 38,
+          "delay": 0
+        },
+        {
+          "id": "nodeB",
+          "x": 1110,
+          "y": 465,
+          "w": 265,
+          "h": 150,
+          "cls": "soft",
+          "html": "<strong>Worker 2</strong><small>Request A</small>",
+          "size": 38,
+          "delay": 0
+        },
+        {
+          "id": "aff-link",
+          "x": 925,
+          "y": 505,
+          "w": 185,
+          "h": 65,
+          "cls": "arrow-svg",
+          "html": "<svg viewBox=\"0 0 300 70\" preserveAspectRatio=\"none\"><path d=\"M12 35H285M12 35l20 -14M12 35l20 14\"/><circle r=\"6\" cy=\"35\"><animate attributeName=\"cx\" values=\"285;12\" dur=\"1.7s\" repeatCount=\"indefinite\"/></circle></svg>",
+          "size": 0
+        },
+        {
+          "id": "aff-note",
+          "x": 650,
+          "y": 635,
+          "w": 740,
+          "h": 48,
+          "cls": "blueText",
+          "html": "Prefer workers with strong data affinity",
+          "size": 29
+        },
+        {
+          "id": "evidence",
+          "x": 81,
+          "y": 746,
+          "w": 1260,
+          "h": 30,
+          "cls": "source",
+          "html": "Mechanism · conceptual diagram · <a href=\"https://www.usenix.org/conference/atc25/presentation/zhao-jianjun\" target=\"_blank\" rel=\"noopener\">[3] Zhao et al. · USENIX ATC 2025 ↗</a>",
+          "size": 0
+        }
+      ],
+      "sources": [
+        "rt"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    "note": "The second mechanism is affinity-aware leasing.\n\nThis approach helps schedule requests on workers with the strongest data affinity. If we introduce a third worker, the mechanism helps determine which worker is the best choice.\n\nThe diagram illustrates how the worker that already holds data A is preferred.\n\nTo explain this in more detail, let me give a quick example.\n\n[Draw workers 1, 2, and 3 on the board.]\n\nWorker 1 holds cache A, which contains data that workers 2 and 3 need to execute their functions. RDMA is the hardware-supported mechanism that allows workers 2 and 3 to access worker 1's memory directly. Leasing, on the other hand, grants exclusive access rights, controls who can read or write the data, and helps coordinate scheduling and load balancing when multiple workers are involved.",
+    "paragraphs": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "sourceIndex": 15,
+    "scene": {
+      "title": "Towards stateful serverless",
+      "topic": "Stateful & Data-centric Serverless",
+      "part": "PART 6",
+      "els": [
+        {
+          "id": "main",
+          "x": 81,
+          "y": 132,
+          "w": 1278,
+          "h": 270,
+          "cls": "shape",
+          "html": "",
+          "size": 0
+        },
+        {
+          "id": "hero",
+          "x": 110,
+          "y": 142,
+          "w": 1220,
+          "h": 250,
+          "cls": "white",
+          "html": "Towards stateful serverless",
+          "size": 80
+        },
+        {
+          "id": "left-point",
+          "x": 92,
+          "y": 458,
+          "w": 590,
+          "h": 204,
+          "cls": "dark",
+          "html": "Stateless",
+          "size": 55
+        },
+        {
+          "id": "right-point",
+          "x": 758,
+          "y": 458,
+          "w": 590,
+          "h": 204,
+          "cls": "dark",
+          "html": "Stateful",
+          "size": 55
+        },
+        {
+          "id": "state-l",
+          "x": 95,
+          "y": 608,
+          "w": 580,
+          "h": 53,
+          "cls": "muted",
+          "html": "Function → Remote state",
+          "size": 32
+        },
+        {
+          "id": "state-r",
+          "x": 755,
+          "y": 608,
+          "w": 580,
+          "h": 53,
+          "cls": "blueText",
+          "html": "Function + efficient state access",
+          "size": 32
+        }
+      ],
+      "sources": [
+        "rt"
+      ],
+      "compare": "",
+      "context": ""
+    },
+    "note": "So, one direction for serverless is to support stateful applications more efficiently, rather than focusing only on stateless functions.",
+    "paragraphs": [
+      12
+    ]
+  }
+]

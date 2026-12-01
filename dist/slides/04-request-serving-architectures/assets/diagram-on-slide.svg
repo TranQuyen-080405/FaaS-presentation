@@ -1,0 +1,116 @@
+<svg id="serving-reference" xmlns="http://www.w3.org/2000/svg" width="1152" height="456" viewBox="0 0 1152 456" role="img" aria-labelledby="serving-reference-title serving-reference-desc">
+<title id="serving-reference-title">Three serverless request serving architectures, adapted from EuroSys Figure 7</title><desc id="serving-reference-desc">API long polling, HTTP server, and code/binary execution. Runtime components are blue and user code is green. Dashed frames mark sandboxes. Poll/result and event arrows are opposite directions; the queue can be inside the scaling unit on some platforms.</desc>
+<defs><marker id="serving-reference-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10" fill="none" stroke="#64748b" stroke-width="1.5"/></marker><marker id="serving-reference-blue-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10" fill="none" stroke="#2563eb" stroke-width="1.5"/></marker></defs>
+<style>
+#serving-reference .ref-text{fill:#111827;font:400 22px "Segoe UI",Arial,sans-serif}
+#serving-reference .ref-title{font-weight:600}
+#serving-reference .ref-small{font-size:19px}
+#serving-reference .ref-tiny{font-size:17px}
+#serving-reference .ref-node,#serving-reference .ref-frame{fill:#fff;stroke:#94a3b8;stroke-width:1.8}
+#serving-reference .ref-frame{stroke-width:1.5}
+#serving-reference .ref-node.compute{fill:#eff6ff;stroke:#2563eb}
+#serving-reference .ref-node.handler{fill:#f0fdf4;stroke:#059669}
+#serving-reference .ref-node.shared{fill:#fffaf2;stroke:#b26700}
+#serving-reference .ref-node.fn-blue{fill:#dbeafe;stroke:#2563eb}
+#serving-reference .ref-node.fn-amber{fill:#fef3c7;stroke:#b26700}
+#serving-reference .ref-node.warm{fill:#fff7f7;stroke:#c62828}
+#serving-reference .ref-node.cold{fill:#eff6ff;stroke:#2563eb}
+#serving-reference .ref-text.warm{fill:#b91c1c}
+#serving-reference .ref-text.cold,#serving-reference .ref-text.blue{fill:#1d4ed8}
+#serving-reference .ref-dashed{fill:none;stroke:#64748b;stroke-width:1.8;stroke-dasharray:8 6}
+#serving-reference .ref-edge{fill:none;stroke:#64748b;stroke-width:1.8;stroke-linejoin:round}
+#serving-reference .ref-edge.blue{stroke:#2563eb;stroke-width:2.2}
+#serving-reference .ref-rule{fill:none;stroke:#cbd5e1;stroke-width:1.2}
+#serving-reference .app-1{fill:#eff6ff;stroke:#2563eb}
+#serving-reference .app-2{fill:#f0fdf4;stroke:#059669}
+#serving-reference .app-3{fill:#fff7ed;stroke:#d97706}
+#serving-reference .ref-text.app-key-1{fill:#1d4ed8}
+#serving-reference .ref-text.app-key-2{fill:#047857}
+#serving-reference .ref-text.app-key-3{fill:#b45309}
+</style>
+<rect width="1152" height="456" fill="#fff" aria-hidden="true"/>
+<g class="diagram-unit" data-step="0" >
+<rect x="356" y="0" width="440" height="44" rx="9" class="diagram-shape ref-node " />
+<text x="576" y="22" text-anchor="middle" dominant-baseline="central" class="ref-text " >Controller</text>
+</g>
+<path d="M576 44V58H188V80" class="ref-edge diagram-edge" marker-end="url(#serving-reference-arrow)"/>
+<path class="ref-rule" d="M384 76V454M768 76V454"/>
+<g class="reference-stage diagram-model" data-step="0" data-model="0">
+<g class="diagram-unit" data-step="0" >
+<rect x="32" y="80" width="312" height="48" rx="9" class="diagram-shape ref-node " />
+<text x="188" y="104" text-anchor="middle" dominant-baseline="central" class="ref-text " >Runtime Serving API</text>
+</g>
+<rect x="12" y="198" width="352" height="196" rx="9" class="ref-dashed" />
+<text x="28" y="216" text-anchor="start" dominant-baseline="central" class="ref-text ref-small" >Sandbox</text>
+<g class="diagram-unit" data-step="0" >
+<rect x="32" y="242" width="312" height="48" rx="9" class="diagram-shape ref-node compute" />
+<text x="188" y="266" text-anchor="middle" dominant-baseline="central" class="ref-text " >Function Runtime</text>
+</g>
+<g class="diagram-unit" data-step="0" >
+<rect x="32" y="340" width="312" height="44" rx="9" class="diagram-shape ref-node handler" />
+<text x="188" y="362" text-anchor="middle" dominant-baseline="central" class="ref-text " >User Code / Handler</text>
+</g>
+<path d="M120 242V128" class="ref-edge diagram-edge blue" data-flow="poll-result" marker-end="url(#serving-reference-blue-arrow)"/>
+<path d="M256 128V242" class="ref-edge diagram-edge blue" data-flow="poll-event" marker-end="url(#serving-reference-blue-arrow)"/>
+<text x="105" y="174" text-anchor="end" dominant-baseline="central" class="ref-text ref-small blue" >Poll / result</text>
+<text x="271" y="174" text-anchor="start" dominant-baseline="central" class="ref-text ref-small blue" >Event</text>
+<path d="M120 290V340" class="ref-edge diagram-edge" data-flow="poll-call" marker-end="url(#serving-reference-arrow)"/>
+<path d="M256 340V290" class="ref-edge diagram-edge" data-flow="poll-return" marker-end="url(#serving-reference-arrow)"/>
+<text x="105" y="316" text-anchor="end" dominant-baseline="central" class="ref-text ref-small" >Call</text>
+<text x="271" y="316" text-anchor="start" dominant-baseline="central" class="ref-text ref-small" >Return</text>
+<text x="188" y="416" text-anchor="middle" dominant-baseline="central" class="ref-text ref-title ref-small" >API Long Polling</text>
+<text x="188" y="443" text-anchor="middle" dominant-baseline="central" class="ref-text ref-tiny" >AWS Lambda</text>
+</g>
+<g class="reference-stage diagram-model fragment" data-fragment-index="0" data-step="1" data-model="1">
+<path d="M576 58H576V80" class="ref-edge diagram-edge" marker-end="url(#serving-reference-arrow)"/>
+<g class="diagram-unit" data-step="1" >
+<rect x="420" y="80" width="312" height="48" rx="9" class="diagram-shape ref-node " />
+<text x="576" y="104" text-anchor="middle" dominant-baseline="central" class="ref-text " >Queue / Proxy</text>
+</g>
+<rect x="400" y="198" width="352" height="196" rx="9" class="ref-dashed" />
+<text x="416" y="216" text-anchor="start" dominant-baseline="central" class="ref-text ref-small" >Sandbox</text>
+<g class="diagram-unit" data-step="1" >
+<rect x="420" y="242" width="312" height="48" rx="9" class="diagram-shape ref-node compute" />
+<text x="576" y="266" text-anchor="middle" dominant-baseline="central" class="ref-text " >HTTP Server</text>
+</g>
+<g class="diagram-unit" data-step="1" >
+<rect x="420" y="340" width="312" height="44" rx="9" class="diagram-shape ref-node handler" />
+<text x="576" y="362" text-anchor="middle" dominant-baseline="central" class="ref-text ref-small" >User Code / HTTP Handler</text>
+</g>
+<path d="M508 242V128" class="ref-edge diagram-edge blue" data-flow="http-result" marker-end="url(#serving-reference-blue-arrow)"/>
+<path d="M644 128V242" class="ref-edge diagram-edge blue" data-flow="http-event" marker-end="url(#serving-reference-blue-arrow)"/>
+<text x="493" y="174" text-anchor="end" dominant-baseline="central" class="ref-text ref-small blue" >Response</text>
+<text x="659" y="174" text-anchor="start" dominant-baseline="central" class="ref-text ref-small blue" >Request</text>
+<path d="M508 290V340" class="ref-edge diagram-edge" data-flow="http-call" marker-end="url(#serving-reference-arrow)"/>
+<path d="M644 340V290" class="ref-edge diagram-edge" data-flow="http-return" marker-end="url(#serving-reference-arrow)"/>
+<text x="493" y="316" text-anchor="end" dominant-baseline="central" class="ref-text ref-small" >Call</text>
+<text x="659" y="316" text-anchor="start" dominant-baseline="central" class="ref-text ref-small" >Return</text>
+<text x="576" y="416" text-anchor="middle" dominant-baseline="central" class="ref-text ref-title ref-small" >HTTP Server</text>
+<text x="576" y="443" text-anchor="middle" dominant-baseline="central" class="ref-text ref-tiny" >Azure, GCP, IBM, Knative</text>
+</g>
+<g class="reference-stage diagram-model fragment" data-fragment-index="1" data-step="2" data-model="2">
+<path d="M576 58H964V80" class="ref-edge diagram-edge" marker-end="url(#serving-reference-arrow)"/>
+<g class="diagram-unit" data-step="2" >
+<rect x="808" y="80" width="312" height="48" rx="9" class="diagram-shape ref-node " />
+<text x="964" y="104" text-anchor="middle" dominant-baseline="central" class="ref-text " >Language Runtime</text>
+</g>
+<rect x="788" y="198" width="352" height="196" rx="9" class="ref-dashed" />
+<text x="804" y="216" text-anchor="start" dominant-baseline="central" class="ref-text ref-small" >Sandbox</text>
+<g class="diagram-unit" data-step="2" >
+<rect x="808" y="270" width="312" height="100" rx="9" class="diagram-shape ref-node handler" />
+<text x="964" y="306.5" text-anchor="middle" dominant-baseline="central" class="ref-text " >User Code /</text>
+<text x="964" y="333.5" text-anchor="middle" dominant-baseline="central" class="ref-text " >Compiled Binary</text>
+</g>
+<path d="M896 128V270" class="ref-edge diagram-edge blue" data-flow="binary-execute" marker-end="url(#serving-reference-blue-arrow)"/>
+<path d="M1032 270V128" class="ref-edge diagram-edge blue" data-flow="binary-output" marker-end="url(#serving-reference-blue-arrow)"/>
+<text x="881" y="174" text-anchor="end" dominant-baseline="central" class="ref-text ref-small blue" >Execute</text>
+<text x="1047" y="174" text-anchor="start" dominant-baseline="central" class="ref-text ref-small blue" >Output</text>
+<text x="964" y="416" text-anchor="middle" dominant-baseline="central" class="ref-text ref-title ref-small" >Code / Binary Execution</text>
+<text x="964" y="443" text-anchor="middle" dominant-baseline="central" class="ref-text ref-tiny" >Cloudflare Workers</text>
+</g>
+<g class="reference-stage comparison-cue fragment" data-fragment-index="2" data-step="3" >
+<path d="M38 455H338" fill="none" stroke="#2563eb" stroke-width="2"/>
+<path d="M426 455H726" fill="none" stroke="#2563eb" stroke-width="2"/>
+<path d="M814 455H1114" fill="none" stroke="#2563eb" stroke-width="2"/>
+</g>
+</svg>

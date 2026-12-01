@@ -1,0 +1,282 @@
+/* Shared 1280 x 720 conference theme.
+   Edit slides/<folder>/styles.css for a change to one slide. */
+:root {
+  color-scheme: light;
+  --paper: #f7f9fc;
+  --ink: #111827;
+  --muted: #3e4c5f;
+  --line: #cbd5e1;
+  --line-strong: #64748b;
+  --compute: #1d4ed8;
+  --storage: #0f766e;
+  --network: #6d28d9;
+  --infra: #475569;
+  --overhead: #92400e;
+  --compute-fill: #eef3ff;
+  --storage-fill: #edf6f3;
+  --network-fill: #f3effb;
+  --infra-fill: #eef2f7;
+  --overhead-fill: #fff4df;
+  --font: "Segoe UI", Arial, sans-serif;
+  --mono: Consolas, "Liberation Mono", monospace;
+  --slide-transition-duration: 400ms;
+  --fragment-transition-duration: 350ms;
+  --flow-animation-duration: 450ms;
+}
+
+* { box-sizing: border-box; }
+html, body { width: 100%; height: 100%; margin: 0; }
+body {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) 48px;
+  background: #e9eef5;
+  color: var(--ink);
+  font: 16px var(--font);
+}
+[hidden] { display: none !important; }
+button {
+  color: var(--ink);
+  font: 400 14px var(--font);
+  cursor: pointer;
+  background: none;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  padding: 8px 12px;
+}
+button:hover { background: var(--infra-fill); }
+button[aria-expanded="true"], button[aria-pressed="true"] {
+  color: var(--compute);
+  background: var(--compute-fill);
+}
+button:disabled { color: var(--muted); opacity: .5; cursor: default; }
+button:focus-visible, a:focus-visible, [tabindex]:focus-visible {
+  outline: 2px solid var(--compute);
+  outline-offset: 4px;
+}
+.svg-defs { position: absolute; overflow: hidden; pointer-events: none; }
+.workspace {
+  min-width: 0;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+.workspace.notes-open { grid-template-columns: minmax(0, 1fr) 384px; }
+.presentation { min-width: 0; min-height: 0; position: relative; }
+.reveal { color: var(--ink); background: var(--paper); font: 24px var(--font); }
+.reveal .slides { text-align: left; }
+.reveal .slides section.deck-slide {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  background: var(--paper);
+}
+.reveal .slides section.deck-slide,
+.reveal.fade .slides section.deck-slide {
+  transition-duration: var(--slide-transition-duration);
+}
+.slide-inner {
+  width: 1280px;
+  height: 720px;
+  padding: 40px 64px;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-template-rows: 96px 456px 40px;
+  gap: 24px;
+}
+.slide-inner > header, .slide-inner > .diagram, .slide-footer { grid-column: 1 / -1; }
+.reveal h1 {
+  margin: 0;
+  color: var(--ink);
+  font: 600 48px/56px var(--font);
+  letter-spacing: -1.2px;
+  text-transform: none;
+}
+.reveal h2 { color: var(--ink); text-transform: none; }
+.reveal p { margin: 0; }
+.reveal .lede {
+  margin-top: 8px;
+  color: var(--muted);
+  font: 400 26px/32px var(--font);
+}
+.diagram { width: 100%; height: 456px; min-width: 0; margin: 0; }
+.diagram > svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.slide-footer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 64px;
+  align-items: center;
+  column-gap: 24px;
+  border-top: 1px solid var(--line);
+  padding-top: 8px;
+}
+.slide-footer p { color: var(--muted); font: 400 13px/15px var(--font); }
+.slide-footer strong { color: var(--ink); font-weight: 600; }
+.slide-footer a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--line-strong); }
+.slide-footer a:hover { color: var(--ink); }
+.page-number { color: var(--ink); font: 500 14px/16px var(--mono); white-space: nowrap; text-align: right; }
+.reveal .progress { height: 3px; color: var(--compute); background: var(--line); }
+.reveal .progress span { transition: width 350ms ease; }
+.reveal .slide-background { background-color: transparent; }
+
+/* Semantic components: compute / storage / network / infrastructure / overhead. */
+svg text { fill: var(--ink); font: 400 22px var(--font); }
+svg .node-label { font-size: 22px; }
+svg .group-title { font-size: 24px; font-weight: 600; }
+svg .small-label { fill: var(--muted); font-size: 18px; }
+svg .eyebrow { fill: var(--muted); font-size: 16px; letter-spacing: 1px; }
+svg .matrix-axis, svg .flow-label { fill: var(--muted); font-size: 16px; }
+svg .callout { font-size: 22px; font-weight: 500; }
+.node { transition: opacity var(--fragment-transition-duration) ease; }
+.node > rect, .node > path, .node > ellipse {
+  fill: var(--infra-fill);
+  stroke: currentColor;
+  stroke-width: 2;
+}
+.node.compute { color: var(--compute); }
+.node.compute > rect { fill: var(--compute-fill); }
+.node.storage { color: var(--storage); }
+.node.storage > rect, .node.storage > path, .node.storage > ellipse { fill: var(--storage-fill); }
+.node.network { color: var(--network); }
+.node.network > rect { fill: var(--network-fill); }
+.node.neutral { color: var(--line-strong); }
+.node.is-muted { opacity: .82; }
+.node.is-active > rect, .node.is-active > path, .node.is-active > ellipse { stroke-width: 3; }
+.motion-packet { fill: var(--network); stroke: var(--paper); stroke-width: 1.5; pointer-events: none; }
+.motion-packet.control-packet { fill: var(--infra); }
+.is-emphasized.boundary, .is-emphasized.serverless-boundary { stroke-width: 3; }
+.is-emphasized.cdf-curve { stroke-width: 3.5; }
+/* Semantic motion continues while explaining the current stage. Labels stay fixed. */
+.motion-enabled .present .activity-segment.is-emphasized {
+  animation: activity-signal 4.8s linear infinite;
+  animation-delay: var(--activity-delay, 0s);
+}
+.motion-enabled .present .timeline-point.is-emphasized {
+  animation: milestone-focus 2.8s ease-in-out infinite;
+}
+@keyframes activity-signal {
+  0%, 24% { fill-opacity: 1; stroke-opacity: 1; stroke-width: 3; }
+  34%, 90% { fill-opacity: .35; stroke-opacity: .55; stroke-width: 2; }
+  100% { fill-opacity: 1; stroke-opacity: 1; stroke-width: 3; }
+}
+@keyframes milestone-focus {
+  0%, 100% { stroke: var(--paper); stroke-width: 3; }
+  50% { stroke: var(--compute); stroke-width: 5; }
+}
+.technical-icon { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+svg .compute-text { fill: var(--compute); color: var(--compute); }
+svg .storage-text { fill: var(--storage); color: var(--storage); }
+svg .network-text { fill: var(--network); color: var(--network); }
+svg .infra-text { fill: var(--infra); color: var(--infra); }
+svg .overhead-text { fill: var(--overhead); color: var(--overhead); }
+.technical-icon.compute-text, .technical-icon.infra-text { fill: none; }
+.boundary { fill: none; stroke: var(--line-strong); stroke-width: 2; }
+.boundary-line { fill: none; stroke: var(--line-strong); stroke-width: 2; stroke-dasharray: 7 6; }
+.divider { fill: none; stroke: var(--line); stroke-width: 1; }
+.structure { fill: none; stroke: var(--line-strong); stroke-width: 2; }
+.flow {
+  fill: none;
+  stroke: var(--network);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+  marker-end: url(#arrow-network);
+}
+.event-flow { stroke-dasharray: 7 6; }
+.muted-flow, .control-flow { stroke: var(--line-strong); marker-end: url(#arrow-muted); }
+.control-flow { stroke-dasharray: 4 6; }
+.reveal .slides .fragment { transition-duration: var(--fragment-transition-duration); }
+.fragment.current-fragment .flow.trace:not(.event-flow):not(.control-flow) {
+  stroke-dasharray: 1;
+  animation: draw-flow var(--flow-animation-duration) ease-out both;
+}
+.fragment.current-fragment .event-flow, .fragment.current-fragment .control-flow {
+  animation: reveal-flow var(--flow-animation-duration) ease-out both;
+}
+@keyframes draw-flow {
+  from { stroke-dashoffset: 1; opacity: .2; }
+  to { stroke-dashoffset: 0; opacity: 1; }
+}
+@keyframes reveal-flow { from { opacity: .2; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .motion-packet { display: none !important; }
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 0 16px;
+  background: var(--paper);
+  border-top: 1px solid var(--line);
+}
+/* Fullscreen gives the complete viewport to the 16:9 canvas; F / Esc exits. */
+html:fullscreen body { grid-template-rows: minmax(0, 1fr); }
+html:fullscreen .toolbar { display: none; }
+.navigation-controls, .view-controls { display: flex; align-items: center; gap: 8px; }
+.step-status { font-size: 12px; color: var(--muted); margin-left: 8px; }
+kbd { font: 11px var(--mono); color: var(--muted); margin-left: 4px; }
+.notes-panel {
+  min-width: 0;
+  min-height: 0;
+  border-left: 1px solid var(--line);
+  background: var(--paper);
+  display: flex;
+  flex-direction: column;
+}
+.notes-header { display: flex; align-items: flex-start; gap: 16px; justify-content: space-between; padding: 24px 24px 16px; border-bottom: 1px solid var(--line); }
+.notes-header h2 { margin: 8px 0 0; font-size: 20px; line-height: 1.4; font-weight: 600; }
+.ui-label { color: var(--muted); font-size: 12px; }
+.notes-content { overflow: auto; padding: 8px 24px 24px; font: 400 17px/1.75 var(--font); }
+.notes-content p { margin: 16px 0; }
+.reading-cue { padding: 16px 24px; border-bottom: 1px solid var(--line); font: 400 14px/1.5 var(--font); }
+.reading-cue strong { color: var(--compute); font-weight: 600; }
+.reading-cue p { margin: 8px 0 0; }
+.reading-cue .next-cue { color: var(--muted); font-size: 13px; }
+.notes-content p { border-left: 3px solid transparent; padding-left: 12px; }
+.notes-content p.is-reading { border-left-color: var(--compute); background: var(--compute-fill); }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.toast { position: fixed; bottom: 64px; left: 50%; transform: translateX(-50%); max-width: min(600px, 90vw); background: var(--infra-fill); border: 1px solid var(--line-strong); padding: 16px; font-size: 15px; z-index: 30; }
+.no-script { position: fixed; inset: auto 24px 72px; padding: 24px; background: var(--infra-fill); border: 1px solid var(--line); }
+@media (max-width: 1100px) {
+  .workspace.notes-open { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) minmax(180px, 35vh); }
+  .notes-panel { border-left: 0; border-top: 1px solid var(--line); }
+  .notes-header { padding: 16px 24px; }
+}
+@media (max-width: 680px) {
+  .toolbar { padding: 0 4px; gap: 0; }
+  .toolbar button { font-size: 12px; padding: 8px; }
+  .navigation-controls, .view-controls { gap: 0; }
+  .toolbar kbd, .step-status { display: none; }
+}
+
+/* Reveal creates one landscape print page per slide with ?print-pdf. */
+html.print-pdf body { display: block; background: var(--paper); }
+html.print-pdf .workspace { display: block; }
+html.print-pdf .presentation { position: static; }
+html.print-pdf .toolbar, html.print-pdf .notes-panel, html.print-pdf .toast { display: none !important; }
+html.print-pdf .fragment { opacity: 1 !important; visibility: visible !important; transform: none !important; }
+html.print-pdf .flow { animation: none !important; stroke-dashoffset: 0 !important; stroke-dasharray: none; }
+html.print-pdf .event-flow { stroke-dasharray: 7 6; }
+html.print-pdf .control-flow { stroke-dasharray: 4 6; }
+html.print-pdf .node { opacity: 1 !important; }
+html.print-pdf .motion-packet { display: none !important; }
+html.print-pdf * { animation: none !important; }
+html.print-pdf .node > rect, html.print-pdf .node > path, html.print-pdf .node > ellipse { stroke-width: 2; }
+@media print {
+  @page { size: 320mm 180mm; margin: 0; }
+  html, body { background: var(--paper); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .toolbar, .notes-panel, .toast, .sr-only, .no-script, .reveal .progress { display: none !important; }
+  .fragment { opacity: 1 !important; visibility: visible !important; animation: none !important; }
+  .motion-packet { display: none !important; }
+  * { animation: none !important; }
+  .flow { animation: none !important; stroke-dasharray: none; stroke-dashoffset: 0 !important; }
+  .event-flow { stroke-dasharray: 7 6; }
+  .control-flow { stroke-dasharray: 4 6; }
+  .slide-footer a { border: 0; }
+}
+
+/* Full paper titles link to their publication pages; source details stay in the script. */
+.slide-footer.reference-footer{position:absolute;left:64px;right:64px;bottom:24px;min-height:40px;padding-top:8px;align-items:end}
+.slide-footer.reference-footer .slide-references{font-size:13px;line-height:15px;margin:0}
+.reference-footer .reference-entry{display:block}
+.reference-footer .reference-entry a{border-bottom:0;text-decoration:underline;text-decoration-color:var(--line-strong);text-underline-offset:2px}

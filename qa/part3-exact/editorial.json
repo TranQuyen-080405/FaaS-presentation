@@ -7,6 +7,12 @@
     8,
     9,
     10,
+    14,
+    29,
+    30,
+    31,
+    32,
+    33,
     43,
     44,
     49,
@@ -17,13 +23,36 @@
   ],
   "note_overrides": {
     "47": "Next, let's return to the problem of moving data between functions.\n\nInstead of relying primarily on control flow, we can orchestrate a workflow based on the data flow itself.",
-    "60": "Function groupings can adapt as the workload changes, while also considering the transition between configurations.\n\nThe research problem is how to automatically fuse and split functions in response to changing workloads."
+    "60": "Function groupings can adapt as the workload changes, while also considering the transition between configurations.\n\nThe research problem is how to automatically fuse and split functions in response to changing workloads.",
+    "34": "The final direction concerns how we organize functions.\n\nOne problem we face here is the need to repeatedly transfer data between components through external storage."
   },
   "meaning_overrides": {
     "34-cidre-scheduling": "So sánh tạo một container mới với chờ warm container sắp rảnh. Diagram làm rõ chi phí cold start, rủi ro dự đoán sai và bài toán cân bằng waiting time, cold start, lượng tài nguyên duy trì; bỏ phần giới thiệu paper và số liệu thực nghiệm.",
     "35-dataflower-orchestration": "Dùng hai timeline để so sánh điều phối theo control flow với điều phối theo data flow. Giữ chuyển động cho thấy function tiếp theo có thể bắt đầu khi input cần thiết sẵn sàng; bỏ phần giới thiệu và kết quả của bài báo.",
     "37-selective-function-fusion": "Từ các function tách rời, thử gom toàn bộ rồi chuyển sang grouping có chọn lọc. Mạch hình đặt câu hỏi nên nhóm function nào để cân nhắc giao tiếp và khả năng scale; bỏ phần giới thiệu bài báo và các tỷ lệ cost/latency của benchmark.",
-    "38-adafuse-adaptation": "Giữ diagram grouping để đặt bài toán thích nghi khi workload thay đổi và cân nhắc việc chuyển giữa các cấu hình. Bỏ phần giới thiệu AdaFuse, kết quả cấp phát tài nguyên và khẳng định thực nghiệm."
+    "38-adafuse-adaptation": "Giữ diagram grouping để đặt bài toán thích nghi khi workload thay đổi và cân nhắc việc chuyển giữa các cấu hình. Bỏ phần giới thiệu AdaFuse, kết quả cấp phát tài nguyên và khẳng định thực nghiệm.",
+    "27-rtsfaas-leasing": "Giải thích worker-local cache qua hai cơ chế RDMA và affinity-aware leasing, sau đó nối sang hướng hỗ trợ stateful serverless."
   },
-  "reason": "User requested removing the old slide 21 and paper introductions/results from the four research slides, keeping diagrams and research ideas."
+  "reason": "User requested removing the old slide 21 and paper introductions/results from the four research slides, keeping diagrams and research ideas.",
+  "removed_slides": [
+    {
+      "original_page": 21,
+      "folder": "26-stateful-data-locality"
+    },
+    {
+      "original_page": 25,
+      "folder": "31-torpor-gpu-sharing",
+      "reason": "User requested removing the whole Torpor slide, including all scenes and notes."
+    }
+  ],
+  "scene_overrides": {
+    "34": {
+      "title": "Repeated external storage transfers",
+      "element_html": {
+        "hero": "Repeated external storage transfers",
+        "iso-store0": "External storage",
+        "iso-store1": "External storage"
+      }
+    }
+  }
 }

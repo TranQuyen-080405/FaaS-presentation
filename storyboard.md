@@ -1,6 +1,6 @@
 # Storyboard và animation theo kịch bản
 
-Bản 34 slide: 1 bìa, 1 roadmap, 3 slide mở đầu part, 28 slide nội dung và 1 slide Thank you for your listening. Slide mở đầu part hiện trọn sơ đồ trong một nhịp; đa số slide nội dung có bốn nhịp. Slide 7 có hai lần bấm; slide 15 gộp ba chủ đề với ba lần bấm và 13 đoạn lời nói.
+Bản 33 slide: 1 bìa, 1 roadmap, 3 slide mở đầu part, 28 slide nội dung và 1 slide Thank you for your listening. Slide mở đầu part hiện trọn sơ đồ trong một nhịp; đa số slide nội dung có bốn nhịp. Slide 7 có hai lần bấm; slide 15 gộp ba chủ đề với ba lần bấm và 13 đoạn lời nói.
 
 ## Slide 1. Serverless Functions: From Concept to Reality
 
@@ -278,10 +278,9 @@ English Notes đi theo các trạng thái được giữ lại.
 1. RTSFaaS
 2. RDMA
 3. Affinity-aware leasing
-4. Higher throughput
-5. Towards stateful serverless
+4. Towards stateful serverless
 
-English Notes đi theo các trạng thái được giữ lại.
+Giữ cơ chế và hướng stateful serverless, bỏ phần đánh giá thông lượng.
 
 ## Slide 22. Specialized FaaS Orchestration
 
@@ -311,19 +310,9 @@ English Notes đi theo các trạng thái được giữ lại.
 
 English Notes đi theo các trạng thái được giữ lại.
 
-## Slide 25. Torpor: Share GPUs Across Models
+## Slide 25. Rethinking Function Isolation
 
-1. Torpor
-2. Torpor: model A
-3. Torpor: model B
-4. GPU provisioning cost
-5. Beyond simple events
-
-English Notes đi theo các trạng thái được giữ lại.
-
-## Slide 26. Rethinking Function Isolation
-
-1. Repeated S3 transfers
+1. Repeated external storage transfers
 2. Combine components
 3. AlloyStack
 4. Shared address space
@@ -331,13 +320,13 @@ English Notes đi theo các trạng thái được giữ lại.
 
 English Notes đi theo các trạng thái được giữ lại.
 
-## Slide 27. Three Levels of Research
+## Slide 26. Three Levels of Research
 
 1. Three research levels
 
 English Notes đi theo các trạng thái được giữ lại.
 
-## Slide 28. Adaptive Scheduling: Wait or Cold Start?
+## Slide 27. Adaptive Scheduling: Wait or Cold Start?
 
 1. All warm containers busy
 2. Create another container
@@ -347,14 +336,14 @@ English Notes đi theo các trạng thái được giữ lại.
 
 English Notes đi theo các trạng thái được giữ lại.
 
-## Slide 29. Control Flow vs. Data Flow
+## Slide 28. Control Flow vs. Data Flow
 
 1. Control-flow
 2. Data-flow
 
 English Notes đi theo các trạng thái được giữ lại.
 
-## Slide 30. Data Locality vs. Load Balancing
+## Slide 29. Data Locality vs. Load Balancing
 
 1. Schedule near data
 2. Everyone wants the same worker
@@ -363,7 +352,7 @@ English Notes đi theo các trạng thái được giữ lại.
 
 English Notes đi theo các trạng thái được giữ lại.
 
-## Slide 31. Adaptive Function Fusion
+## Slide 30. Adaptive Function Fusion
 
 1. Separate functions: scale independently
 2. What if we fuse everything?
@@ -371,19 +360,19 @@ English Notes đi theo các trạng thái được giữ lại.
 
 English Notes đi theo các trạng thái được giữ lại.
 
-## Slide 32. Adapting Function Groups to Workload
+## Slide 31. Adapting Function Groups to Workload
 
 1. Adapt grouping to workload
 
 English Notes đi theo các trạng thái được giữ lại.
 
-## Slide 33. From Autoscaling to Intelligent Execution
+## Slide 32. From Autoscaling to Intelligent Execution
 
 1. VM, containers and serverless coexist
 2. From automatic scaling to intelligent execution
 
 English Notes đi theo các trạng thái được giữ lại.
 
-## Slide 34. Thank you for your listening
+## Slide 33. Thank you for your listening
 
 Trang cảm ơn kết thúc bài trình bày.

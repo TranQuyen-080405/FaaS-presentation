@@ -1,0 +1,17 @@
+<svg id="part-03-diagram" xmlns="http://www.w3.org/2000/svg" width="432" height="360" viewBox="0 0 432 360" role="img" aria-labelledby="part-03-diagram-title part-03-diagram-desc">
+<title id="part-03-diagram-title">Modern Serverless Optimization</title><desc id="part-03-diagram-desc">Provider / Scheduling and User / Configuration → Cost / Latency.</desc>
+<defs><marker id="part-03-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10" fill="none" stroke="#0f766e" stroke-width="1.5"/></marker></defs><style>#part-03-diagram text{fill:#111827;font:400 22px "Segoe UI",Arial,sans-serif}
+#part-03-diagram .mini-label{fill:#475569;font-size:18px}#part-03-diagram .small-label{fill:#475569;font-size:17px}
+#part-03-diagram .diagram-shape{fill:#fff;stroke:#94a3b8;stroke-width:1.8}
+#part-03-diagram .accent .diagram-shape{fill:#edf6f3;stroke:#0f766e}
+#part-03-diagram .compute .diagram-shape{fill:#eff6ff;stroke:#2563eb}
+#part-03-diagram .handler .diagram-shape{fill:#edf6f3;stroke:#0f766e}
+#part-03-diagram .part-sandbox{fill:none;stroke:#64748b;stroke-width:1.6;stroke-dasharray:7 6}
+#part-03-diagram .part-edge{fill:none;stroke:#0f766e;stroke-width:2;stroke-linejoin:round}
+</style>
+<g class="diagram-unit compute"><rect x="8" y="66" width="196" height="76" rx="10" class="diagram-shape"/><text x="106.0" y="91.0" text-anchor="middle" dominant-baseline="central" class="">Provider</text><text x="106.0" y="119.0" text-anchor="middle" dominant-baseline="central" class="mini-label">Scheduling</text></g>
+<g class="diagram-unit handler"><rect x="228" y="66" width="196" height="76" rx="10" class="diagram-shape"/><text x="326.0" y="91.0" text-anchor="middle" dominant-baseline="central" class="">User</text><text x="326.0" y="119.0" text-anchor="middle" dominant-baseline="central" class="mini-label">Configuration</text></g>
+<path d="M106 142V210H216V266" class="part-edge" data-flow="part-03-provider" marker-end="url(#part-03-arrow)"/>
+<path d="M326 142V210H216V266" class="part-edge" data-flow="part-03-user" marker-end="url(#part-03-arrow)"/>
+<g class="diagram-unit accent"><rect x="74" y="266" width="284" height="64" rx="10" class="diagram-shape"/><text x="216.0" y="298.0" text-anchor="middle" dominant-baseline="central" class="">Cost / Latency</text></g>
+</svg>

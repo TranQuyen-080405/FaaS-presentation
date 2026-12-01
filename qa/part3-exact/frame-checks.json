@@ -2,113 +2,53 @@
   "frames": [
     {
       "width": 1280,
-      "index": 40,
-      "slide": 28
+      "index": 34,
+      "slide": 25
     },
     {
       "width": 1280,
-      "index": 41,
-      "slide": 28
+      "index": 35,
+      "slide": 25
     },
     {
       "width": 1280,
-      "index": 42,
-      "slide": 28
+      "index": 36,
+      "slide": 25
     },
     {
       "width": 1280,
-      "index": 45,
-      "slide": 28
+      "index": 37,
+      "slide": 25
     },
     {
       "width": 1280,
-      "index": 46,
-      "slide": 28
-    },
-    {
-      "width": 1280,
-      "index": 47,
-      "slide": 29
-    },
-    {
-      "width": 1280,
-      "index": 48,
-      "slide": 29
-    },
-    {
-      "width": 1280,
-      "index": 54,
-      "slide": 31
-    },
-    {
-      "width": 1280,
-      "index": 55,
-      "slide": 31
-    },
-    {
-      "width": 1280,
-      "index": 58,
-      "slide": 31
-    },
-    {
-      "width": 1280,
-      "index": 60,
-      "slide": 32
+      "index": 38,
+      "slide": 25
     },
     {
       "width": 1920,
-      "index": 40,
-      "slide": 28
+      "index": 34,
+      "slide": 25
     },
     {
       "width": 1920,
-      "index": 41,
-      "slide": 28
+      "index": 35,
+      "slide": 25
     },
     {
       "width": 1920,
-      "index": 42,
-      "slide": 28
+      "index": 36,
+      "slide": 25
     },
     {
       "width": 1920,
-      "index": 45,
-      "slide": 28
+      "index": 37,
+      "slide": 25
     },
     {
       "width": 1920,
-      "index": 46,
-      "slide": 28
-    },
-    {
-      "width": 1920,
-      "index": 47,
-      "slide": 29
-    },
-    {
-      "width": 1920,
-      "index": 48,
-      "slide": 29
-    },
-    {
-      "width": 1920,
-      "index": 54,
-      "slide": 31
-    },
-    {
-      "width": 1920,
-      "index": 55,
-      "slide": 31
-    },
-    {
-      "width": 1920,
-      "index": 58,
-      "slide": 31
-    },
-    {
-      "width": 1920,
-      "index": 60,
-      "slide": 32
+      "index": 38,
+      "slide": 25
     }
   ],
   "failures": [],

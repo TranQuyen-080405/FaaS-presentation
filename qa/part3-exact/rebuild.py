@@ -32,7 +32,12 @@ def element(e):
 for g in groups:
  d=R/'slides'/g['folder'];old=(d/'slide.html').read_text(encoding='utf-8');sid=re.search(r'<section[^>]* id="([^"]+)"',old)[1];duration=re.search(r'data-duration="(\d+)"',old)[1]
  refs=re.search(r'<footer[\s\S]*?</footer>',old)[0]
- scenes=[D['slides'][i] for i in g['source_scene_indices']];notes=[editorial.get('note_overrides',{}).get(str(i),D['notes'][i]) for i in g['source_scene_indices']]
+ scenes=[json.loads(json.dumps(D['slides'][i])) for i in g['source_scene_indices']];notes=[editorial.get('note_overrides',{}).get(str(i),D['notes'][i]) for i in g['source_scene_indices']]
+ for original_index,scene in zip(g['source_scene_indices'],scenes):
+  override=editorial.get('scene_overrides',{}).get(str(original_index),{})
+  if 'title' in override:scene['title']=override['title']
+  for element_ in scene['els']:
+   if element_['id'] in override.get('element_html',{}):element_['html']=override['element_html'][element_['id']]
  plans=[];paragraphs=[];scene_rows=[]
  for i,(scene,note) in enumerate(zip(scenes,notes)):
   pp=re.split(r'\n\s*\n',note.strip());indices=list(range(len(paragraphs)+1,len(paragraphs)+len(pp)+1));paragraphs+=pp

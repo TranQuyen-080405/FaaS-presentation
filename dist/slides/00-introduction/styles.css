@@ -1,0 +1,14 @@
+/* Opening cover: typography and team, on the same 12-column / 8 px grid. */
+#introduction .layout-cover { grid-template-rows: 64px 320px 120px 64px; }
+#introduction .cover-course { display: flex; align-items: flex-start; justify-content: space-between; }
+#introduction .course-name { font-size: 26px; line-height: 32px; font-weight: 500; }
+#introduction .cover-kicker { font-size: 16px; line-height: 32px; letter-spacing: 2px; color: var(--muted); }
+#introduction .cover-title { grid-column: 1 / -1; align-self: center; }
+#introduction .cover-label { color: var(--compute); font-size: 18px; line-height: 24px; letter-spacing: 1.5px; margin-bottom: 24px; }
+#introduction h1 { font-size: 52px; line-height: 64px; letter-spacing: -1.2px; }
+#introduction h1 span { color: var(--compute); }
+#introduction .cover-members { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; align-items: center; border-top: 2px solid var(--compute); }
+#introduction .cover-members h2 { font-size: 28px; line-height: 40px; font-weight: 500; margin: 0 0 8px; }
+#introduction .cover-members p { font: 400 20px/24px var(--mono); color: var(--muted); }
+#introduction .slide-footer { align-self: end; height: 40px; }
+#introduction h1 strong { font-weight: 700; }

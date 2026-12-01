@@ -4,7 +4,6 @@
 Edit slides/<folder>/slide.html, styles.css and script.md, then run:
     python build.py
     python build.py --check
-    python build.py --dist
 """
 
 import argparse
@@ -12,7 +11,6 @@ import html
 import json
 import posixpath
 import re
-import shutil
 import sys
 from html.parser import HTMLParser
 from pathlib import Path
@@ -184,38 +182,9 @@ def assemble():
     return {ROOT / "index.html": page, ROOT / "script.md": combined_script}, len(order), total_duration
 
 
-def export_static():
-    """Copy the presentation's runtime files into the publish directory."""
-    destination = ROOT / "dist"
-    # Never follow a redirected output folder when cleaning a previous build.
-    if destination.is_symlink() or destination.resolve() != destination:
-        raise ValueError("dist must be a regular directory inside the project")
-    if destination.exists():
-        shutil.rmtree(destination)
-    destination.mkdir()
-
-    for filename in ("index.html", "styles.css", "presentation.js", "part3-scenes.js"):
-        shutil.copy2(ROOT / filename, destination / filename)
-    for folder in ("assets", "vendor"):
-        shutil.copytree(ROOT / folder, destination / folder)
-
-    # Keep relative stylesheet/image URLs intact without publishing slide sources.
-    for source in sorted(SLIDES.rglob("*")):
-        relative = source.relative_to(SLIDES)
-        if source.is_file() and (source.suffix == ".css" or "assets" in relative.parts):
-            target = destination / "slides" / relative
-            target.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copy2(source, target)
-
-    count = sum(path.is_file() for path in destination.rglob("*"))
-    print(f"Static site ready: dist/ ({count} files). Publish directory: dist")
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    mode = parser.add_mutually_exclusive_group()
-    mode.add_argument("--check", action="store_true", help="Check generated files without writing them")
-    mode.add_argument("--dist", action="store_true", help="Build the deck and export a static site to dist/")
+    parser.add_argument("--check", action="store_true", help="Check generated files without writing them")
     args = parser.parse_args()
     try:
         outputs, count, duration = assemble()
@@ -230,8 +199,6 @@ def main():
             for path in stale:
                 path.write_text(outputs[path], encoding="utf-8", newline="\n")
             print(f"Built index.html and script.md: {count} slides, {duration // 60}:{duration % 60:02}.")
-            if args.dist:
-                export_static()
         return 0
     except (OSError, ValueError, KeyError, TypeError) as error:
         print(f"Build failed: {error}", file=sys.stderr)
